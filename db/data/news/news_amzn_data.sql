@@ -69,6 +69,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-
 1e06e42b-1b68-11f1-81ad-4e1771dbb352:1-55,
 1eaf0098-ce62-11f0-b5ae-ea70e161eee1:1-66,
 1f0b03c0-6881-11f1-95ad-c222d71ab53c:1-58,
+1f400565-ebcb-11f1-b3f1-6efc4da19020:1-47,
 1fc0ff7d-20eb-11f1-b779-42a1b6b9df9c:1-64,
 1fdd96e2-95fc-11f1-b95e-3a49634fe4fb:1-52,
 200788ae-de18-11f0-8eae-c636a90bc413:1-66,
@@ -425,7 +426,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -434,7 +435,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
 
 LOCK TABLES `NEWS_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'the premium team','A lower price tag doesnâ€™t make a stock a bargain by default. As Warren Buffettâ€™s quote reminds us, the key word is â€œqualityâ€ â€” some stocks are marked down for a reason.\nBy The Premium Team â€“ Nov 27, 2...','2026-11-27',0.19988,'Black Friday Stock Deals: 7 Bargains Our Analysts Are Watching Now','https://www.fool.com/investing/2026/11/27/black-friday-stock-deals-7-bargains-our-analysts-are-watching-now/',4),(2,'robert izquierdo','Federal defense AI software or wafer-scale AI hardware: which stock belongs in your portfolio as 2027 approaches?\nBy Robert Izquierdo â€“ Updated Nov 27, 2026 at 1:51PM EST\n10 stocks we like better than...','2026-11-27',0.88688,'BigBear.ai vs. Cerebras Systems: Which Artificial Intelligence Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/11/27/bigbear-ai-vs-cerebras-systems-which-artificial-intelligence-stock-is-a-better-buy-for-2027/',4),(3,'sara appino','Two ad-tech stocks, one with explosive growth and sky-high margins, the other a conservative bet on connected TV, with very different balance sheets.\nBy Sara Appino â€“ Updated Nov 27, 2026 at 12:56PM E...','2026-11-27',0.80018,'AppLovin vs. Magnite: Which Technology Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/11/27/applovin-vs-magnite-which-technology-stock-is-a-better-buy-for-2027/',4),(4,'daniel sparks','All three stocks sit far below their record closes, and one has lost over half its value.\nBy Daniel Sparks â€“ Nov 27, 2026 at 12:37PM EST\n10 stocks we like better than Netflix â€º\nNovember has been tough...','2026-11-27',0.88434,'The Best 3 Stocks to Buy in December to Hold Into 2027','https://www.fool.com/investing/2026/11/27/the-best-3-stocks-to-buy-in-december-to-hold-into-2027/',4),(5,'sara appino','UiPath is profitable and growing at a steady pace, though rivals are crowding into AI agents. C3.ai is rebuilding under its founder, but its sales are shrinking and it still loses money.\nBy Sara Appin...','2026-11-27',0.8004,'C3.ai vs. UiPath: Which Technology Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/11/27/c3ai-vs-uipath-which-technology-stock-is-a-better-buy-for-2027/',4),(6,'maham fatima','Join Premium â€” 33% OFF: $9.99Â (was $14.99)Â Â Monthly Research Reports Â· Ad-free browsing Â· 30-day money back guarantee\nJoin Premium â€” 33% OFF: $9.99Â (was $14.99)Â Â Monthly Research Reports Â· Ad-free bro...','2026-11-27',0.92002,'10 Strong Buy Stocks to Buy and Hold For The Next 5 Years','https://www.insidermonkey.com/news/10-strong-buy-stocks-to-buy-and-hold-for-the-next-5-years-1869676/',4),(7,'tmf breakfast news','Wall Streetâ€™s clearance rack is open. Our analysts pick four bargains.\nBy TMF Breakfast News â€“ Nov 27, 2026 at 7:30AM EST\nItâ€™s Black Friday, and millions of shoppers will hit stores and websites for t...','2026-11-27',0.19986,'Breakfast News: Black Friday â€” Stocks on Sale!','https://www.fool.com/investing/breakfast-news/2026/11/27/breakfast-news/',4);
+INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'david beren','Read: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive Guide to Retirement Income helps with, and ...','2026-11-28',-0.15288,'Billionaire Rob Citroneâ€™s Discovery Capital More Than Doubled Its Amazon Stake to $114 Million','https://247wallst.com/investing/2026/11/28/billionaire-rob-citrones-discovery-capital-more-than-doubled-its-amazon-stake-to-114-million/',40),(2,'prosper junior bakiny','The FCC just handed SpaceX a first-of-its-kind authorization.\nBy Prosper Junior Bakiny â€“ Nov 28, 2026 at 11:01AM EST\n10 stocks we like better than Space Exploration Technologies â€º\nSpace Exploration Te...','2026-11-28',0.67818,'Fantastic News for SpaceX Stock Investors!','https://www.fool.com/investing/2026/11/28/fantastic-news-for-spacex-stock-investors/',4),(3,'faizan farooque','Please enable JS and disable any ad blocker...','2026-11-28',-0.50404,'Black Friday shoppers send retailers a troubling 82% warning','https://www.thestreet.com/retail/black-friday-shoppers-send-retailers-a-troubling-82-warning',4);
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -448,4 +449,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-28  8:32:40
+-- Dump completed on 2026-11-29  8:02:54
