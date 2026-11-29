@@ -75,6 +75,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-
 20489412-e3f0-11f1-a56b-2e90db941af0:1-55,
 20c06783-e326-11f1-a99c-aafe46a5cb2e:1-54,
 20fb13a4-ed06-11f0-825a-92cd93f56f25:1-57,
+217041e8-eb06-11f1-9dfb-6682f90f5948:1-59,
 218080e0-e52a-11f0-876d-4e0608c41fb5:1-60,
 21bc4812-c153-11f1-8864-d6b831ac9055:1-60,
 21e65c21-f1bd-11f0-b2ba-26a083d12637:1-65,
@@ -184,7 +185,6 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-
 6ba0ba61-3c6f-11f1-b53a-de9ca26f7eb3:1-52,
 6bd6b872-11fa-11f1-acd7-ea2ebe98ee02:1-63,
 6bd76e91-c038-11f0-9c58-4e4de1a36d45:1-70,
-6c2185c5-ea36-11f1-8e03-96ad080618f9:1-305,
 6cc42c0c-0a1f-11f1-b244-06ec095b9eb2:1-62,
 6d9f8713-8fb8-11f1-9650-7a48b512b4f2:1-60,
 6dcd5546-5276-11f1-b2f4-76bca0a1d7e0:1-68,
@@ -210,10 +210,12 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-
 7ea7e381-8328-11f1-b8b8-96747405fa8d:1-56,
 7f26ad24-8d5f-11f1-a639-92b3db3904e4:1-57,
 7f8ebcfd-7760-11f1-835f-664968cefd55:1-64,
+811d2b20-ebc0-11f1-9828-12b9a252f838:1-66,
 81fe94ab-7e72-11f1-94b8-f249d1504fe8:1-58,
 825f8d4b-5f10-11f1-b492-721bbb5d74b6:1-58,
 836bfed5-5fd6-11f1-a3eb-967da11ffcac:1-63,
 848134d1-1068-11f1-bdc4-324e140e5083:1-61,
+84a34d88-ea42-11f1-9c86-e22a1ec28e9a:1-61,
 851aa780-8bc9-11f1-889a-a65ca6347c26:1-60,
 854ef346-f286-11f0-b70f-aade11d83d85:1-62,
 870d9090-7a81-11f1-8afc-0e1b5be6c51e:1-63,
@@ -424,7 +426,7 @@ CREATE TABLE `REDDIT_GOOG_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=40 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -433,6 +435,7 @@ CREATE TABLE `REDDIT_GOOG_DATA` (
 
 LOCK TABLES `REDDIT_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_GOOG_DATA` DISABLE KEYS */;
+INSERT INTO `REDDIT_GOOG_DATA` VALUES (1,'wallstreetbets','1y80dq1','19tcai3e2r3oj','2026-11-29',380,0,'Heâ€™s in chip rental business now'),(2,'wallstreetbets','1y80dq1','19tcapo435mqp','2026-11-29',84,0.5106,'Iâ€™ll wait until Google confirms that.  I always saw that commitment as a way to hold the pump on GOOGâ€™s SPCX bags until the main lockup ends at the end of the year.  '),(3,'wallstreetbets','1y80dq1','19tcajztc4f39','2026-11-29',194,0,'i guess hes pivoting away from trying to be a frontier lab himself. seems noone wants to use grok. '),(4,'wallstreetbets','1y80dq1','19tcat2uvs9cx','2026-11-29',42,0,'How does SpaceX have so much extra data center capacity, I thought they were THE AI company.'),(5,'wallstreetbets','1y80dq1','19tcc2m99yzj8','2026-11-29',16,-0.5106,'Only reason he has this capacity is because xAIâ€™s game is a failure, which is 25 trillion of the 27 trillion investment thesis'),(6,'wallstreetbets','1y80dq1','19tcayjj0hcgx','2026-11-29',23,0,'Musk is a K addicted clown '),(7,'wallstreetbets','1y80dq1','19tcakum6sqxs','2026-11-29',9,0,'Isnâ€™t Google making its own ai chips?'),(8,'wallstreetbets','1y80dq1','19tcbg8ddsdpd','2026-11-29',19,0,'He also said we\'d have FSD by now'),(9,'wallstreetbets','1y80dq1','19tcamjv3f4v4','2026-11-29',20,0,'Ai capacity is at 92 percent. End user is using less than 20 percent of that capacity. '),(10,'wallstreetbets','1y80dq1','19tcb1kwaxlk1','2026-11-29',8,-0.296,'Does he ever stop trying to manipulate markets?'),(11,'wallstreetbets','1y80dq1','19tcaxoe9jfc2','2026-11-29',9,0.5095,'Iâ€™m so glad none of my money is tied to his suckcess. '),(12,'wallstreetbets','1y80dq1','19tcaweqwu9uq','2026-11-29',3,0,'tryna pump his stocks lol'),(13,'wallstreetbets','1y80dq1','19tcasfdsmxyb','2026-11-29',8,-0.2263,'â€œElon Musk says â€¦â€ I stopped right there '),(14,'wallstreetbets','1y80dq1','19tcao0qzj0pv','2026-11-29',6,-0.5994,'In space, no one can hear regards scream... '),(15,'wallstreetbets','1y80dq1','19tcaxgbdm3qd','2026-11-29',24,-0.7124,'Googler here - Not happening. Nice attempt to pump the shitty SPCX stock though'),(16,'wallstreetbets','1y80dq1','19tcchnml8qjp','2026-11-29',2,-0.4019,'Yah well hes a fraud '),(17,'wallstreetbets','1y80dq1','19tcfbmnsdoio','2026-11-29',2,0,'Isnt google massively invested in space x '),(18,'wallstreetbets','1y80dq1','19tcgcqg74481','2026-11-29',2,-0.6486,'grok\'s getting wrecked in court cases\n\nprolly looking to dump the insane amount of hardware he has that\'s rapidly going out of date'),(19,'wallstreetbets','1y80dq1','19tchnbje5bvo','2026-11-29',2,0,'Musk says a lot of things.'),(20,'wallstreetbets','1y80dq1','19tcapcqcb8td','2026-11-29',4,-0.4588,'Sell it to Iran '),(21,'wallstreetbets','1y80dq1','19tcba2xrbvxh','2026-11-29',4,0,'GOOGL and SPCX puts.  \n\n\nhttps://preview.redd.it/f8psjm273g4i1.jpeg?width=642&format=pjpg&auto=webp&s=3aef4ab33c14afc1a4d070726f997a4d67b8abaf'),(22,'wallstreetbets','1y80dq1','19tcaoq3afz37','2026-11-29',3,-0.594,'In space? Or are they just renting out all of the expensive GPU:s they bought in ordinary data centers?'),(23,'wallstreetbets','1y80dq1','19tcbfpxes0v4','2026-11-29',2,0,'https://preview.redd.it/a3ynhqgt3g4i1.png?width=1080&format=png&auto=webp&s=6de37d2f880ef8e44b76d7b957ab275761936eea\n\n'),(24,'wallstreetbets','1y80dq1','19tcdlurbjhb5','2026-11-29',2,0,'https://preview.redd.it/4b4gqy5icg4i1.jpeg?width=805&format=pjpg&auto=webp&s=00cb335d34ed765e168b214fb7660973492aa167'),(25,'wallstreetbets','1y80dq1','19tcc7ykta89x','2026-11-29',1,0,'\"Musk says\" oh man have I heard that one before. I\'ll wait for other more reliable sources to confirm. '),(26,'wallstreetbets','1y80dq1','19tcclj94wzts','2026-11-29',1,0.7088,'So the month to month leases are being extended because their data center projects have been delayed. Good for Elon being the only(?) frontier lab that has a business model that is net positive per compute hour!'),(27,'wallstreetbets','1y80dq1','19tcdli05gf34','2026-11-29',1,0,'Wouldnâ€™t this be a sec form disclosure?  '),(28,'wallstreetbets','1y80dq1','19tce5texvhwj','2026-11-29',1,0.2023,'Nice way to say I have too much compute. Watch Meta do the same. Muse is useless, blocked by anything useful.'),(29,'wallstreetbets','1y80dq1','19tce8fhgpqaq','2026-11-29',1,0.0772,'Elon desperately trying to pump up his stocks for a merger. '),(30,'wallstreetbets','1y80dq1','19tcfqf15th7p','2026-11-29',1,-0.0521,'Even people who like Elon wouldn\'t trust him '),(31,'wallstreetbets','1y80dq1','19tci3af9dfms','2026-11-29',1,-0.212,'How is this the case when google is renting out google clouds? Is google buying data center space from spaceX to then rent back out?? '),(32,'wallstreetbets','1y80dq1','19tcizkhv2k4j','2026-11-29',1,0,'â€œFunding securedâ€'),(33,'wallstreetbets','1y80dq1','19tcj2ari0nky','2026-11-29',1,0.6423,'So musk can\'t figure out how to use AI data centers that he already owns here on earth but wants to make a million more for space?   Good plan '),(34,'wallstreetbets','1y80dq1','19tcjtzd0d9ia','2026-11-29',1,0,'https://preview.redd.it/okyr3npe1h4i1.jpeg?width=1079&format=pjpg&auto=webp&s=6867d1ee6c7486459fe77ee0fd1fbe08f4f8d828'),(35,'wallstreetbets','1y80dq1','19tcatot4wti8','2026-11-29',1,0.6705,'This is bullish for Google. Me and my hundreds of GOOG shares will not hear otherwise'),(36,'wallstreetbets','1y80dq1','19tcammglmauc','2026-11-29',0,-0.1027,'Two negative free cash flow companies give money to each other '),(37,'wallstreetbets','1y80dq1','19tcazl1gu4bl','2026-11-29',0,0.3612,'Feels like a backdoor circular financing arrangement '),(38,'wallstreetbets','1y80dq1','19tchyko7j7tx','2026-11-29',0,0.5423,'will he put the neoclouds out of business or buy them out?'),(39,'wallstreetbets','1y80dq1','19tcam57j45sw','2026-11-29',-3,-0.6397,'So just a shitty nazi themed msp now? They gonna do colo soon too?');
 /*!40000 ALTER TABLE `REDDIT_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -446,4 +449,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-27  7:55:02
+-- Dump completed on 2026-11-29  6:47:01
