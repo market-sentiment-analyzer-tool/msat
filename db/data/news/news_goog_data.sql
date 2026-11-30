@@ -312,6 +312,7 @@ c9fdb8de-eb73-11f0-80f6-1a19854944b6:1-64,
 cb59b483-387e-11f1-95a5-ca583d9a29ad:1-65,
 ccdc1e89-b320-11f1-9bfe-4604b2af8e78:1-57,
 cd400dad-c2e3-11f1-bf15-16d2b1f41f4b:1-58,
+cdbe386f-ec9d-11f1-8a9b-769114f2248d:1-52,
 ce2f4350-c607-11f1-b268-a6ffcdc2a51d:1-58,
 ce6d09a3-c219-11f1-9941-faf3f641b6a1:1-60,
 cee13d33-bd62-11f1-8963-6a64e6075f7d:1-54,
@@ -426,7 +427,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -435,7 +436,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'dulan lokuwithana','...','2026-11-28',0,'Elon Musk says Google willing to rent more compute from SpaceX','https://seekingalpha.com/news/4677117-musk-says-google-willing-rent-spacex-compute?feed_item_type=news',40),(2,'marc guberti','Alphabet, Amazon, and Penguin Solutions are investments you can set and forget.\nBy Marc Guberti â€“ Nov 28, 2026 at 7:35AM EST\n10 stocks we like better than Amazon â€º\nNow is one of the best times to buy ...','2026-11-28',0.78802,'3 Tech Stocks to Buy and Hold for 10 Years','https://www.fool.com/investing/2026/11/28/3-tech-stocks-to-buy-and-hold-for-10-years/',4),(3,'financialcontent','NEW YORK, NY - November 27, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against Alphabet Inc. (â€œAlphabetâ€ or the â€œCompanyâ€) (NASDAQ: GOOGL, G...','2026-11-27',0.4346,'Kaplan Fox Reminds Investors of the December 1, 2026 Deadline in the Securities Class Action Against Alphabet Inc. (NASDAQ: GOOGL, GOOG)','https://www.financialcontent.com/article/newmediawire-2026-11-27-kaplan-fox-reminds-investors-of-the-december-1-2026-deadline-in-the-securities-class-action-against-alphabet-inc-nasdaq-googl-goog',4),(4,'the premium team','A lower price tag doesnâ€™t make a stock a bargain by default. As Warren Buffettâ€™s quote reminds us, the key word is â€œqualityâ€ â€” some stocks are marked down for a reason.\nBy The Premium Team â€“ Nov 27, 2...','2026-11-27',0.19988,'Black Friday Stock Deals: 7 Bargains Our Analysts Are Watching Now','https://www.fool.com/investing/2026/11/27/black-friday-stock-deals-7-bargains-our-analysts-are-watching-now/',4),(5,'financialcontent','NEW YORK, NY / ACCESS Newswire / November 27, 2026 / Levi & Korsinsky, LLP alerts investors in Alphabet Inc. (NASDAQ:GOOGL, GOOG) to a pending securities class action on behalf of persons and entities...','2026-11-27',0.18376,'GOOGL/GOOG UPCOMING DEADLINE: Levi & Korsinsky Alerts Alphabet Inc. Stockholders of Securities Class Action - Contact the Firm','https://www.financialcontent.com/article/accwirecq-2026-11-27-googlgoog-upcoming-deadline-levi-and-korsinsky-alerts-alphabet-inc-stockholders-of-securities-class-action-contact-the-firm',4),(6,'oakoff investments','...','2026-11-27',0.43384,'Alphabet: Buy The AI Spending Dip','https://seekingalpha.com/article/4972490-alphabet-buy-ai-spending-dip',4),(7,'jeremy salvucci','Please enable JS and disable any ad blocker...','2026-11-27',0.06364,'How much GOOGL stock does Alphabet CEO Sundar Pichai own?','https://www.thestreet.com/personalities/how-much-alphabet-googl-stock-does-sundar-pichai-own',40);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'trevor jennewine','Wall Street see substantial upside in Western Digital Stock as artificial intelligence spending drives demand for data storage.\nBy Trevor Jennewine â€“ Nov 29, 2026 at 4:12AM EST\n10 stocks we like bette...','2026-11-29',0.1999,'Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)','https://www.fool.com/investing/2026/11/29/stanley-druckenmiller-sell-alphabet-stock-buy-ai-stock-soar-112/',4),(2,'dulan lokuwithana','...','2026-11-28',0,'Elon Musk says Google willing to rent more compute from SpaceX','https://seekingalpha.com/news/4677117-musk-says-google-willing-rent-spacex-compute?feed_item_type=news',40);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -449,4 +450,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-29  8:02:54
+-- Dump completed on 2026-11-30  9:10:56

@@ -312,6 +312,7 @@ c9fdb8de-eb73-11f0-80f6-1a19854944b6:1-64,
 cb59b483-387e-11f1-95a5-ca583d9a29ad:1-65,
 ccdc1e89-b320-11f1-9bfe-4604b2af8e78:1-57,
 cd400dad-c2e3-11f1-bf15-16d2b1f41f4b:1-58,
+cdbe386f-ec9d-11f1-8a9b-769114f2248d:1-52,
 ce2f4350-c607-11f1-b268-a6ffcdc2a51d:1-58,
 ce6d09a3-c219-11f1-9941-faf3f641b6a1:1-60,
 cee13d33-bd62-11f1-8963-6a64e6075f7d:1-54,
@@ -426,7 +427,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -435,7 +436,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
 
 LOCK TABLES `NEWS_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'david beren','Read: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive Guide to Retirement Income helps with, and ...','2026-11-28',-0.15288,'Billionaire Rob Citroneâ€™s Discovery Capital More Than Doubled Its Amazon Stake to $114 Million','https://247wallst.com/investing/2026/11/28/billionaire-rob-citrones-discovery-capital-more-than-doubled-its-amazon-stake-to-114-million/',40),(2,'prosper junior bakiny','The FCC just handed SpaceX a first-of-its-kind authorization.\nBy Prosper Junior Bakiny â€“ Nov 28, 2026 at 11:01AM EST\n10 stocks we like better than Space Exploration Technologies â€º\nSpace Exploration Te...','2026-11-28',0.67818,'Fantastic News for SpaceX Stock Investors!','https://www.fool.com/investing/2026/11/28/fantastic-news-for-spacex-stock-investors/',4),(3,'faizan farooque','Please enable JS and disable any ad blocker...','2026-11-28',-0.50404,'Black Friday shoppers send retailers a troubling 82% warning','https://www.thestreet.com/retail/black-friday-shoppers-send-retailers-a-troubling-82-warning',4);
+INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'david beren','Read: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive Guide to Retirement Income helps with, and ...','2026-11-29',0.62126,'Billionaire Stephen Mandelâ€™s Lone Pine Opened a $1.39 Billion Amazon Stake That Ranks as Its Largest','https://247wallst.com/investing/2026/11/29/billionaire-stephen-mandels-lone-pine-opened-a-1-39-billion-amazon-stake-that-ranks-as-its-largest/',40),(2,'adria cimino','These three companies approach AI in different ways.\nBy Adria Cimino â€“ Nov 29, 2026 at 8:05AM EST\n10 stocks we like better than Palantir Technologies â€º\nThe stock market has delivered impressive gains ...','2026-11-29',0.58128,'Prediction: A Year-End Rally Will Be Driven by These 3 Artificial Intelligence (AI) Stocks','https://www.fool.com/investing/2026/11/29/prediction-a-year-end-rally-will-be-driven-by-these-3-artificial-intelligence-ai-stocks/',4),(3,'jake fitzgerald',' Money Talks desk. Editor: Jake FitzGerald.\nRead: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive...','2026-11-29',-0.6893,'â€˜You Can Tell Theyâ€™re Lying If Their Mouth Is Movingâ€™: Ramsey Tells Amazon Driver to Settle $24,000 in Debt for Pennies','https://247wallst.com/personal-finance/2026/11/29/you-can-tell-theyre-lying-if-their-mouth-is-moving-ramsey-tells-amazon-driver-to-settle-24000-in-debt-for-pennies/',40),(4,'donna armstrong','...','2026-11-29',0.2368,'Narwhal Capital Management Sells 5,500 Shares of Amazon.com, Inc. $AMZN','https://www.thelincolnianonline.com/2026/11/29/narwhal-capital-management-sells-5500-shares-of-amazon-com-inc-amzn.html',2),(5,'logan wallace','...','2026-11-29',0.2368,'10,753 Amazon.com, Inc. $AMZN Shares Acquired by Kinsale Capital Group Inc.','https://www.tickerreport.com/banking-finance/13677818/10753-amazon-com-inc-amzn-shares-acquired-by-kinsale-capital-group-inc.html',2),(6,'alanna baker','...','2026-11-29',0.2368,'Mesirow Financial Investment Management Inc. Acquires 9,088 Shares of Amazon.com, Inc. $AMZN','https://www.thelincolnianonline.com/2026/11/29/mesirow-financial-investment-management-inc-acquires-9088-shares-of-amazon-com-inc-amzn.html',2);
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -449,4 +450,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-29  8:02:54
+-- Dump completed on 2026-11-30  9:10:56
