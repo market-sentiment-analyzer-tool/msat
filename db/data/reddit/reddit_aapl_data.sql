@@ -69,6 +69,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-
 1e06e42b-1b68-11f1-81ad-4e1771dbb352:1-55,
 1eaf0098-ce62-11f0-b5ae-ea70e161eee1:1-66,
 1f0b03c0-6881-11f1-95ad-c222d71ab53c:1-58,
+1f400565-ebcb-11f1-b3f1-6efc4da19020:1-47,
 1fc0ff7d-20eb-11f1-b779-42a1b6b9df9c:1-64,
 1fdd96e2-95fc-11f1-b95e-3a49634fe4fb:1-52,
 200788ae-de18-11f0-8eae-c636a90bc413:1-66,
@@ -210,7 +211,6 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-
 7ea7e381-8328-11f1-b8b8-96747405fa8d:1-56,
 7f26ad24-8d5f-11f1-a639-92b3db3904e4:1-57,
 7f8ebcfd-7760-11f1-835f-664968cefd55:1-64,
-811d2b20-ebc0-11f1-9828-12b9a252f838:1-66,
 81fe94ab-7e72-11f1-94b8-f249d1504fe8:1-58,
 825f8d4b-5f10-11f1-b492-721bbb5d74b6:1-58,
 836bfed5-5fd6-11f1-a3eb-967da11ffcac:1-63,
@@ -257,6 +257,7 @@ a4afabc4-63bf-11f1-bc9f-127066ed37e2:1-55,
 a5f538fa-e977-11f1-8785-7edcf10cc71e:1-58,
 a6182a4d-fd8a-11f0-a095-26efd5cfe332:1-63,
 a6509fc6-750b-11f1-ac59-4a0beac2bdd2:1-57,
+a874f22f-ec8f-11f1-a67e-e24bcc1d95a7:1-329,
 a881b65b-d9b3-11f1-ac6c-4e826f60b3d2:1-46,
 a8d50815-d4f3-11f1-bfa0-4adb8d36038b:1-55,
 a9b8493d-d1c9-11f1-bec4-baf5600171d8:1-58,
@@ -426,7 +427,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=11 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -435,6 +436,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
 
 LOCK TABLES `REDDIT_AAPL_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` DISABLE KEYS */;
+INSERT INTO `REDDIT_AAPL_DATA` VALUES (1,'AAPL','1y89aap','19tcxpew091oj','2026-11-29',10,0.5859,'So itâ€™s less than 1% upside. Wow incredible analysis. '),(2,'AAPL','1y89aap','19td5yb8wvs91','2026-11-29',5,0,'$400'),(3,'AAPL','1y89aap','19tehora3v0sh','2026-11-30',3,-0.7003,'Just want to keep it  going up and not be hit with a down slide, especially how the whole market has been too many trading on fear.'),(4,'AAPL','1y89aap','19tdk3hchi30k','2026-11-29',1,0.7351,' 35-40 pe yes its buy zone my ass lmfao '),(5,'AAPL','1y89aap','19te9nis8sekk','2026-11-30',1,0.7693,'30 times forward pe for high single digit growth.. buybacks wil be less accretive the higher it goes'),(6,'AAPL','1y89aap','19td7id4tp7sw','2026-11-29',-1,0.2023,'AAPL may planning to split 4:1 once reaching 400'),(7,'AAPL','1y89aap','19tderk304eyr','2026-11-29',-1,0.4588,'$345-$350 is the sweet spot.'),(8,'ValueInvesting','1y8l2k6','19tdu9dxj9npe','2026-11-29',6,0.5423,'Yeh i will buy it in 20-30 p/e. '),(9,'ValueInvesting','1y8l2k6','19teghqfkntxh','2026-11-30',1,0.959,'I found the answer to your State Aid question in Apple\'s March 29, 2025 10-Q, under Liquidity and Capital Resources. Apple confirms that $15.4B was released from escrow to Ireland during the first six months of FY2025, fully settling the obligation.Adding that extraordinary payment back to your FY2025 FCF as an illustrative adjustment would bring it to around $114.2B, reducing the shareholder payout ratio from roughly 107% to 93%.\n\nYour buyback observation is interesting too. Note 11 of the FY2026 10-K shows 296.7M shares repurchased and 55.7M net shares issued, leaving a net reduction of 241M shares. That\'s another useful way to see how much of the repurchase activity translated into an actual reduction in shares outstanding.'),(10,'ValueInvesting','1y8l2k6','19tdqn88mgll1','2026-11-29',-11,-0.9287,'I just don\'t understand why people overpay for Apple, doesn\'t make sense overpaying for underwhelming tech. \n\nIt\'s not Nvidia there\'s not much competition or like Coca Cola it\'s entirely unique product.\n\nThere\'s so much competition but no one can kill them. \n\nAre people stupid?');
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -448,4 +450,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-29  6:47:01
+-- Dump completed on 2026-11-30  7:41:54
