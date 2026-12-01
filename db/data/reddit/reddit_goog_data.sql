@@ -49,6 +49,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-
 1339cb9c-9918-11f1-9fe8-728839851b48:1-62,
 134f9f2f-bb02-11f1-9ede-d22304aa37ad:1-50,
 1479504d-04a1-11f1-bffc-2ac52c41f950:1-62,
+154b294e-ed9b-11f1-8981-fe4af450ea8f:1-417,
 16898804-a81f-11f1-99a7-029547650963:1-49,
 176bed3d-cdda-11f1-9b27-321341f5fcde:1-61,
 176f76e9-bc49-11f0-b398-3ac28be51465:1-71,
@@ -257,7 +258,6 @@ a4afabc4-63bf-11f1-bc9f-127066ed37e2:1-55,
 a5f538fa-e977-11f1-8785-7edcf10cc71e:1-58,
 a6182a4d-fd8a-11f0-a095-26efd5cfe332:1-63,
 a6509fc6-750b-11f1-ac59-4a0beac2bdd2:1-57,
-a874f22f-ec8f-11f1-a67e-e24bcc1d95a7:1-329,
 a881b65b-d9b3-11f1-ac6c-4e826f60b3d2:1-46,
 a8d50815-d4f3-11f1-bfa0-4adb8d36038b:1-55,
 a9b8493d-d1c9-11f1-bec4-baf5600171d8:1-58,
@@ -313,6 +313,7 @@ c9fdb8de-eb73-11f0-80f6-1a19854944b6:1-64,
 cb59b483-387e-11f1-95a5-ca583d9a29ad:1-65,
 ccdc1e89-b320-11f1-9bfe-4604b2af8e78:1-57,
 cd400dad-c2e3-11f1-bf15-16d2b1f41f4b:1-58,
+cdbe386f-ec9d-11f1-8a9b-769114f2248d:1-52,
 ce2f4350-c607-11f1-b268-a6ffcdc2a51d:1-58,
 ce6d09a3-c219-11f1-9941-faf3f641b6a1:1-60,
 cee13d33-bd62-11f1-8963-6a64e6075f7d:1-54,
@@ -427,7 +428,7 @@ CREATE TABLE `REDDIT_GOOG_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -436,7 +437,6 @@ CREATE TABLE `REDDIT_GOOG_DATA` (
 
 LOCK TABLES `REDDIT_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `REDDIT_GOOG_DATA` VALUES (1,'investing','1y8urrk','19te6qz0054f7','2026-11-30',3,0,'Yahoo finance, although I\'m not it does regional allocations.'),(2,'investing','1y8urrk','19teaoo2skzoi','2026-11-30',2,0,'What is a regional allocation? Look and feel, I dropped Yahoo for Google ');
 /*!40000 ALTER TABLE `REDDIT_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -450,4 +450,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-30  7:41:54
+-- Dump completed on 2026-12-01 15:40:35

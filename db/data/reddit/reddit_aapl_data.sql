@@ -49,6 +49,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-
 1339cb9c-9918-11f1-9fe8-728839851b48:1-62,
 134f9f2f-bb02-11f1-9ede-d22304aa37ad:1-50,
 1479504d-04a1-11f1-bffc-2ac52c41f950:1-62,
+154b294e-ed9b-11f1-8981-fe4af450ea8f:1-417,
 16898804-a81f-11f1-99a7-029547650963:1-49,
 176bed3d-cdda-11f1-9b27-321341f5fcde:1-61,
 176f76e9-bc49-11f0-b398-3ac28be51465:1-71,
@@ -257,7 +258,6 @@ a4afabc4-63bf-11f1-bc9f-127066ed37e2:1-55,
 a5f538fa-e977-11f1-8785-7edcf10cc71e:1-58,
 a6182a4d-fd8a-11f0-a095-26efd5cfe332:1-63,
 a6509fc6-750b-11f1-ac59-4a0beac2bdd2:1-57,
-a874f22f-ec8f-11f1-a67e-e24bcc1d95a7:1-329,
 a881b65b-d9b3-11f1-ac6c-4e826f60b3d2:1-46,
 a8d50815-d4f3-11f1-bfa0-4adb8d36038b:1-55,
 a9b8493d-d1c9-11f1-bec4-baf5600171d8:1-58,
@@ -313,6 +313,7 @@ c9fdb8de-eb73-11f0-80f6-1a19854944b6:1-64,
 cb59b483-387e-11f1-95a5-ca583d9a29ad:1-65,
 ccdc1e89-b320-11f1-9bfe-4604b2af8e78:1-57,
 cd400dad-c2e3-11f1-bf15-16d2b1f41f4b:1-58,
+cdbe386f-ec9d-11f1-8a9b-769114f2248d:1-52,
 ce2f4350-c607-11f1-b268-a6ffcdc2a51d:1-58,
 ce6d09a3-c219-11f1-9941-faf3f641b6a1:1-60,
 cee13d33-bd62-11f1-8963-6a64e6075f7d:1-54,
@@ -427,7 +428,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=11 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -436,7 +437,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
 
 LOCK TABLES `REDDIT_AAPL_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` DISABLE KEYS */;
-INSERT INTO `REDDIT_AAPL_DATA` VALUES (1,'AAPL','1y89aap','19tcxpew091oj','2026-11-29',10,0.5859,'So itâ€™s less than 1% upside. Wow incredible analysis. '),(2,'AAPL','1y89aap','19td5yb8wvs91','2026-11-29',5,0,'$400'),(3,'AAPL','1y89aap','19tehora3v0sh','2026-11-30',3,-0.7003,'Just want to keep it  going up and not be hit with a down slide, especially how the whole market has been too many trading on fear.'),(4,'AAPL','1y89aap','19tdk3hchi30k','2026-11-29',1,0.7351,' 35-40 pe yes its buy zone my ass lmfao '),(5,'AAPL','1y89aap','19te9nis8sekk','2026-11-30',1,0.7693,'30 times forward pe for high single digit growth.. buybacks wil be less accretive the higher it goes'),(6,'AAPL','1y89aap','19td7id4tp7sw','2026-11-29',-1,0.2023,'AAPL may planning to split 4:1 once reaching 400'),(7,'AAPL','1y89aap','19tderk304eyr','2026-11-29',-1,0.4588,'$345-$350 is the sweet spot.'),(8,'ValueInvesting','1y8l2k6','19tdu9dxj9npe','2026-11-29',6,0.5423,'Yeh i will buy it in 20-30 p/e. '),(9,'ValueInvesting','1y8l2k6','19teghqfkntxh','2026-11-30',1,0.959,'I found the answer to your State Aid question in Apple\'s March 29, 2025 10-Q, under Liquidity and Capital Resources. Apple confirms that $15.4B was released from escrow to Ireland during the first six months of FY2025, fully settling the obligation.Adding that extraordinary payment back to your FY2025 FCF as an illustrative adjustment would bring it to around $114.2B, reducing the shareholder payout ratio from roughly 107% to 93%.\n\nYour buyback observation is interesting too. Note 11 of the FY2026 10-K shows 296.7M shares repurchased and 55.7M net shares issued, leaving a net reduction of 241M shares. That\'s another useful way to see how much of the repurchase activity translated into an actual reduction in shares outstanding.'),(10,'ValueInvesting','1y8l2k6','19tdqn88mgll1','2026-11-29',-11,-0.9287,'I just don\'t understand why people overpay for Apple, doesn\'t make sense overpaying for underwhelming tech. \n\nIt\'s not Nvidia there\'s not much competition or like Coca Cola it\'s entirely unique product.\n\nThere\'s so much competition but no one can kill them. \n\nAre people stupid?');
+INSERT INTO `REDDIT_AAPL_DATA` VALUES (1,'AAPL','1y9po55','19tg0qbnqgpes','2026-12-01',8,0.2177,'Long time Apple investor. Continue to DCA   \nwhen the stock is in the red. Bought more today and up over 6 figures. Ignore the noise and just buy. I think the stock will reach $400 -$$425. '),(2,'AAPL','1y9po55','19tgid6nnfxk3','2026-12-01',2,0.9926,'Buy the dips - don\'t try to time the market, but when you have the cash and its down 10 bucks buy some shares. I am looking for a $400+ share price by next Christmas and $550-700 and probably a stock split by 2030.\n\nApple just needs to keep the annual revenue growing. Over the last 15 years (2011-2026) revenue grew 342%. Thatâ€™s a CAGR of 10.4% - over that same time period of 15 years, the stock price grew 2400%.\n\nCook\'s hardware philosophy was iterative. But his true strength as we all know was supply chain management. Apple needs to keep managing its supply chain agreesively and growing services now that Cook has stepped back.\n\nIterative hardware is dependable but boring â€“ I would like to see Apple push to add new features a harder â€“ I upgraded from an iphone12 pro max to an 18 pro max this fall. Reasons â€“ new battery, satellite comms, USB-C and the camera. All the other â€œfeaturesâ€ are nice â€“ but they are not, â€œI want that NOW!â€.\n\nI would like to see more defense M&A purchases such as Masimo. I would like to see more offensive M&A purchases such as WOOP, Spotify, Netflix. I had hoped when Intel was doing rather poorly at the beginning of the year that Apple would purchase them as their private foundry.\n\nTernus\'s goals for new / different hardware, adding new services, pushing Siri growth / monetization, and a more aggressive M&A approach will hopefully continue this trend.'),(3,'AAPL','1y9po55','19tg8c26gbfdx','2026-12-01',1,0,'Couldnâ€™t it get a 50 P/E.  Why is Costco and Walmart there and not apple?  I dunno.'),(4,'AAPL','1y9po55','19tge7sqidm01','2026-12-01',1,0,'given current market trajectories, and what we know of the pipeline, my longterm price target on AAPL is a million trillion gazillion dollars.'),(5,'AAPL','1y9po55','19tfzcy7n1j8g','2026-12-01',-7,0.5994,'I think Appleâ€™s been making borderline the same products for the past 10+ years. I personally donâ€™t think enough has advanced in their products to justify a 5 trillion dollar market cap. I just purchased an iPhone 18 pro max, I upgraded from my iPhone 13 Pro Max and I can barely notice a difference. Even the cameras seem extremely similar. I personally donâ€™t think the advancements weâ€™re seeing in Apple are large enough to justify the stocks cost. Iâ€™d imagine weâ€™ll see a pretty hefty pull back in the stocks price, probably close to around $290 within the next few months '),(6,'AAPL','1y9po55','19tfyfmyb0hb6','2026-12-01',-3,0.9538,'Big upgrade cycle this year, but iPad and Mac will fall off a cliff. Still service revenue will only grow along with profits. I see an even bigger stock buyback coming and another engineered 20% stock appreciation.   ');
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -450,4 +451,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-30  7:41:54
+-- Dump completed on 2026-12-01 15:40:35

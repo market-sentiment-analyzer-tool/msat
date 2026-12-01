@@ -49,6 +49,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-
 1339cb9c-9918-11f1-9fe8-728839851b48:1-62,
 134f9f2f-bb02-11f1-9ede-d22304aa37ad:1-50,
 1479504d-04a1-11f1-bffc-2ac52c41f950:1-62,
+154b294e-ed9b-11f1-8981-fe4af450ea8f:1-417,
 16898804-a81f-11f1-99a7-029547650963:1-49,
 176bed3d-cdda-11f1-9b27-321341f5fcde:1-61,
 176f76e9-bc49-11f0-b398-3ac28be51465:1-71,
@@ -257,7 +258,6 @@ a4afabc4-63bf-11f1-bc9f-127066ed37e2:1-55,
 a5f538fa-e977-11f1-8785-7edcf10cc71e:1-58,
 a6182a4d-fd8a-11f0-a095-26efd5cfe332:1-63,
 a6509fc6-750b-11f1-ac59-4a0beac2bdd2:1-57,
-a874f22f-ec8f-11f1-a67e-e24bcc1d95a7:1-329,
 a881b65b-d9b3-11f1-ac6c-4e826f60b3d2:1-46,
 a8d50815-d4f3-11f1-bfa0-4adb8d36038b:1-55,
 a9b8493d-d1c9-11f1-bec4-baf5600171d8:1-58,
@@ -313,6 +313,7 @@ c9fdb8de-eb73-11f0-80f6-1a19854944b6:1-64,
 cb59b483-387e-11f1-95a5-ca583d9a29ad:1-65,
 ccdc1e89-b320-11f1-9bfe-4604b2af8e78:1-57,
 cd400dad-c2e3-11f1-bf15-16d2b1f41f4b:1-58,
+cdbe386f-ec9d-11f1-8a9b-769114f2248d:1-52,
 ce2f4350-c607-11f1-b268-a6ffcdc2a51d:1-58,
 ce6d09a3-c219-11f1-9941-faf3f641b6a1:1-60,
 cee13d33-bd62-11f1-8963-6a64e6075f7d:1-54,
@@ -427,7 +428,7 @@ CREATE TABLE `REDDIT_MSFT_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=15 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -436,6 +437,7 @@ CREATE TABLE `REDDIT_MSFT_DATA` (
 
 LOCK TABLES `REDDIT_MSFT_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_MSFT_DATA` DISABLE KEYS */;
+INSERT INTO `REDDIT_MSFT_DATA` VALUES (1,'ValueInvesting','1y9e26b','19tfdop39tmao','2026-11-30',9,0.2283,'MSFT is a classic enterprise software provider and hyperscaler with little consumer market and not in the top 4 of AI.  \n\nThis seems like a precarious spot long term.'),(2,'ValueInvesting','1y9e26b','19tfnb3npnnds','2026-11-30',3,0.7691,'Dear OP,\n\nYou should keep going with your excellent analysis:\n\nA. Do you think the capex is gonna be the same same as a % of sales or \n\nB. Do you think it will normalised in the future to some elevated level ? Any idea when that will be ?'),(3,'ValueInvesting','1y9e26b','19tfnvpgmm8m9','2026-11-30',3,0,'The big fork in the road that changed was Azure.  Happened way before AI'),(4,'ValueInvesting','1y9e26b','19tfrykaezhut','2026-11-30',3,0.9067,'MSFT is interesting because in the hyper ai scenario it loses more than it gains (every white collar worker replaced by AI is one fewer m365 seat) but in a moderate AI scenario it\'s a huge winner. I agree that it\'s not deep value at 490 but I\'ll continue holding and sell a bit into rallies like we saw after earnings.'),(5,'ValueInvesting','1y9e26b','19tfh3j8fav4x','2026-11-30',2,0.4478,'This is the part that sticks with me. Software used to scale by selling the same code again, and now each new customer pulls along concrete and power and chips that wear out. That changes the question from how fast it can grow to how long those assets stay useful. i could be wrong, but it feels more like an operator now, and operators do not get software valuations forever.'),(6,'ValueInvesting','1y9e26b','19tfoyhvjdulc','2026-11-30',2,0.7615,'The CEO seems pretty intent on focusing on ways to deliver AI to the consumer. Whether that works out or not is another story but I enjoyed his interview/vision for the company on a CNBC interview he did a week or so ago.'),(7,'ValueInvesting','1y9e26b','19tg0vlt8g8iq','2026-12-01',2,0.2496,'the useful-life point is the one your whole case leans on. microsoft said about three quarters of q1\'s $45.2b capex went to short-lived cpus and gpus, and they guided q2 capex above $50b. if those assets really turn over in 3-4 years, depreciation catches up and cloud margin is what gives first, not revenue. so the number to watch on jan 27 is microsoft cloud gross margin against how fast depreciation keeps growing. does the margin hold while depreciation keeps climbing?'),(8,'ValueInvesting','1y9e26b','19tg7nge822w4','2026-12-01',2,0,'Microsoft has been operating datacenters for over 10 years now'),(9,'ValueInvesting','1y9e26b','19tfghyy61tsz','2026-11-30',2,-0.8922,'Keep in mind the GPU dep. is calculated over 6 years, but the chips can last longer than that. They may become obsolete at frontier AI training after 1-3 years, but then thereâ€™s inference/running models and all the other azure cloud based needs. I think depreciating chips down to worthless in 6 years is conservative imo'),(10,'ValueInvesting','1y9e26b','19tgc18rga04i','2026-12-01',1,0,'Owning Microsoft stock essentially makes you a boomer larper'),(11,'ValueInvesting','1y9e26b','19tgolyytku90','2026-12-01',1,0.3284,'You really want to own all three of the hyperscalers.  But I do think MSFT is third behind Google and Amazon.'),(12,'ValueInvesting','1y9e26b','19tgt0qcn21ic','2026-12-01',1,0.7219,'Good breakdown. The part I\'d push on is the useful life assumption. If you rerun it with the GPU portion depreciating over 3 to 4 years instead of 6, the earnings picture moves a lot closer to the cash picture you\'re describing, which is probably the more honest way to value it. The other question is how much of that build is backed by contracted commitments versus speculative capacity. If remaining performance obligations keep growing faster than capex, the infrastructure operator framing is less scary than it looks. Did you look at the lease commitments separately? They don\'t show up in capex but they\'re still a claim on future cash.'),(13,'ValueInvesting','1y9e26b','19tgz2ybbszs3','2026-12-01',1,0.9834,'The Oct 28 call never really got into chip life, for what it\'s worth. The closest it came was when Morgan Stanley\'s Adam Wood asked what would drive returns as new AI capacity comes online, and Satya Nadella said \"we have one pool, and we want to get the pool to be as efficient and fungible,\" meaning Azure, Foundry and Copilot all run on the same infrastructure. Amy Hood told UBS\'s Karl Keirstead that Q1 efficiency work let them \"create additional capacity within our existing fleet,\" and in her prepared remarks said each dollar of capex \"has the potential to support more revenue and higher returns over time.\" My read, not theirs: if that shared fleet lets older chips keep getting moved onto whatever work pays best, a 6-year schedule looks less aggressive. If the next few quarters show Azure growth only coming from new capacity, your math holds up better.'),(14,'ValueInvesting','1y9e26b','19tfg2n2gnt42','2026-11-30',1,-0.7344,'I can never for the life of me  consider buying MFST, except for Excel and PowerPoint.. I hate their OS, Cloud and other services. So ass.');
 /*!40000 ALTER TABLE `REDDIT_MSFT_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -449,4 +451,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-30  7:41:54
+-- Dump completed on 2026-12-01 15:40:35
