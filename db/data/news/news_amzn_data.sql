@@ -262,6 +262,7 @@ a8d50815-d4f3-11f1-bfa0-4adb8d36038b:1-55,
 a9b8493d-d1c9-11f1-bec4-baf5600171d8:1-58,
 a9f41daf-71e2-11f1-8ba8-0ec1c576227e:1-56,
 aa633926-9aa9-11f1-92cb-32e94deb5dfc:1-66,
+ab3065c5-eda6-11f1-acda-0ef95b93f299:1-47,
 ab91bbe5-b96c-11f1-84a0-5291d6b4fc54:1-55,
 ac00024e-d704-11f0-9ed7-029d12b41896:1-66,
 ac778608-b2de-11f0-9770-a29135d94770:1-67,
@@ -427,7 +428,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -436,7 +437,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
 
 LOCK TABLES `NEWS_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'david beren','Read: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive Guide to Retirement Income helps with, and ...','2026-11-29',0.62126,'Billionaire Stephen Mandelâ€™s Lone Pine Opened a $1.39 Billion Amazon Stake That Ranks as Its Largest','https://247wallst.com/investing/2026/11/29/billionaire-stephen-mandels-lone-pine-opened-a-1-39-billion-amazon-stake-that-ranks-as-its-largest/',40),(2,'adria cimino','These three companies approach AI in different ways.\nBy Adria Cimino â€“ Nov 29, 2026 at 8:05AM EST\n10 stocks we like better than Palantir Technologies â€º\nThe stock market has delivered impressive gains ...','2026-11-29',0.58128,'Prediction: A Year-End Rally Will Be Driven by These 3 Artificial Intelligence (AI) Stocks','https://www.fool.com/investing/2026/11/29/prediction-a-year-end-rally-will-be-driven-by-these-3-artificial-intelligence-ai-stocks/',4),(3,'jake fitzgerald',' Money Talks desk. Editor: Jake FitzGerald.\nRead: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive...','2026-11-29',-0.6893,'â€˜You Can Tell Theyâ€™re Lying If Their Mouth Is Movingâ€™: Ramsey Tells Amazon Driver to Settle $24,000 in Debt for Pennies','https://247wallst.com/personal-finance/2026/11/29/you-can-tell-theyre-lying-if-their-mouth-is-moving-ramsey-tells-amazon-driver-to-settle-24000-in-debt-for-pennies/',40),(4,'donna armstrong','...','2026-11-29',0.2368,'Narwhal Capital Management Sells 5,500 Shares of Amazon.com, Inc. $AMZN','https://www.thelincolnianonline.com/2026/11/29/narwhal-capital-management-sells-5500-shares-of-amazon-com-inc-amzn.html',2),(5,'logan wallace','...','2026-11-29',0.2368,'10,753 Amazon.com, Inc. $AMZN Shares Acquired by Kinsale Capital Group Inc.','https://www.tickerreport.com/banking-finance/13677818/10753-amazon-com-inc-amzn-shares-acquired-by-kinsale-capital-group-inc.html',2),(6,'alanna baker','...','2026-11-29',0.2368,'Mesirow Financial Investment Management Inc. Acquires 9,088 Shares of Amazon.com, Inc. $AMZN','https://www.thelincolnianonline.com/2026/11/29/mesirow-financial-investment-management-inc-acquires-9088-shares-of-amazon-com-inc-amzn.html',2);
+INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'reuben gregg brewer','One day makes a huge difference, but the real story is a bit more subtle.\nBy Reuben Gregg Brewer â€“ Nov 30, 2026 at 10:00PM EST\n10 stocks we like better than Anthropic â€º\nAnthropic (ANT +2.02%) priced i...','2026-12-01',0.34174,'How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO','https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/',4),(2,'geoffrey seiler','Alphabet and Amazon are two of my favorite AI stocks to buy on this dip.\nBy Geoffrey Seiler â€“ Nov 30, 2026 at 7:43PM EST\n10 stocks we like better than Amazon â€º\nJensen Huang or no Jensen Huang, the mar...','2026-12-01',0.80614,'My 2 Favorite AI Stocks to Buy on the Dip','https://www.fool.com/investing/2026/11/30/my-2-favorite-ai-stocks-to-buy-on-the-dip/',4),(3,'lilly mwogah','InvestingCube chart Â· Yahoo Finance data\nThe S&P 500 rose 0.80% to 7,355.83 late Monday as investors continued buying technology shares following Novemberâ€™s sharp sell-off. Gains across data storage, ...','2026-11-30',0.19986,'S&P 500 Forecast: AI Stocks Lift Index Above 7,350 as November Ends','https://www.investingcube.com/indices/sp-500-forecast-ai-stocks-lift-index-above-7350-as-november-ends/',4),(4,'zerohedge','...','2026-11-30',0.42136,'Nasdaq rallies ahead of Huang hearing and key tech earnings','https://www.bundle.app/en/finance/nasdaq-rallies-ahead-of-huang-hearing-and-key-tech-earnings-6A7AF43A-8D3D-5D43-ACC5-A128818F8B33',2),(5,'leo sun','Vanguardâ€™s S&P 500 ETF (VOO) is still a simple way to build long-term wealth.\nBy Leo Sun â€“ Nov 30, 2026 at 3:15PM EST\n10 stocks we like better than Vanguard S&P 500 ETF â€º\nBuying and selling individual...','2026-11-30',0.19936,'This Is the Simplest ETF Strategy for Building a $1 Million Portfolio Without Picking a Single Individual Stock','https://www.fool.com/investing/2026/11/30/this-is-the-simplest-etf-strategy-for-building-a-1-million-portfolio-without-picking-a-single-individual-stock/',4);
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -450,4 +451,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-30  9:10:56
+-- Dump completed on 2026-12-01 16:46:40

@@ -262,6 +262,7 @@ a8d50815-d4f3-11f1-bfa0-4adb8d36038b:1-55,
 a9b8493d-d1c9-11f1-bec4-baf5600171d8:1-58,
 a9f41daf-71e2-11f1-8ba8-0ec1c576227e:1-56,
 aa633926-9aa9-11f1-92cb-32e94deb5dfc:1-66,
+ab3065c5-eda6-11f1-acda-0ef95b93f299:1-47,
 ab91bbe5-b96c-11f1-84a0-5291d6b4fc54:1-55,
 ac00024e-d704-11f0-9ed7-029d12b41896:1-66,
 ac778608-b2de-11f0-9770-a29135d94770:1-67,
@@ -427,7 +428,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -436,7 +437,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'trevor jennewine','Wall Street see substantial upside in Western Digital Stock as artificial intelligence spending drives demand for data storage.\nBy Trevor Jennewine â€“ Nov 29, 2026 at 4:12AM EST\n10 stocks we like bette...','2026-11-29',0.1999,'Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)','https://www.fool.com/investing/2026/11/29/stanley-druckenmiller-sell-alphabet-stock-buy-ai-stock-soar-112/',4),(2,'dulan lokuwithana','...','2026-11-28',0,'Elon Musk says Google willing to rent more compute from SpaceX','https://seekingalpha.com/news/4677117-musk-says-google-willing-rent-spacex-compute?feed_item_type=news',40);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'robert izquierdo','Heavy trading lifted Alphabet ahead of its Q4 results and updated guidance, with the rally tied to renewed interest in AI names, today, Nov. 30, 2026.\nBy Robert Izquierdo â€“ Nov 30, 2026 at 4:51PM EST\n...','2026-11-30',0.13736,'Stock Market Today, Nov. 30: Alphabet Jumps 7.35% as Investors Rotate Back Into AI-Linked Mega-Caps','https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-alphabet-jumps-7-35-as-investors-rotate-back-into-ai-linked-mega-caps/',4),(2,'financialcontent','NEW YORK, NY - November 30, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against Alphabet Inc. (â€œAlphabetâ€ or the â€œCompanyâ€) (NASDAQ: GOOGL, G...','2026-11-30',0.4349,'Kaplan Fox Advises Investors of Alphabet Inc. (NASDAQ: GOOGL, GOOG) of an Upcoming Securities Class Action Deadline on December 1, 2026','https://www.financialcontent.com/article/newmediawire-2026-11-30-kaplan-fox-advises-investors-of-alphabet-inc-nasdaq-googl-goog-of-an-upcoming-securities-class-action-deadline-on-december-1-2026',4),(3,'lee samaha','The market may be throwing out the baby with the bathwater when it comes to selling AI-related stocks and Alphabet. \nBy Lee Samaha â€“ Nov 30, 2026 at 2:22PM EST\n10 stocks we like better than Alphabet â€º...','2026-11-30',0.48514,'Why Alphabet Stock Popped Today (And Why It Could Win Out in an AI-Related Shakeout)','https://www.fool.com/investing/2026/11/30/why-alphabet-stock-popped-today-and-why-it-could-win-out-in-an-ai-related-shakeout/',4),(4,'andriy blokhin',' \nGetty Images\nOctober 29 was the worst trading day with 12.6% loss for Alphabet Inc. stock (GOOG) (GOOGL) in all the years I have been tracking it. The headline EPS miss ($2.12 vs. $3.01) looked wors...','2026-11-30',-0.18246,'Alphabet: The Market Is Pricing A Search Company, Not A Full AI Stack','https://seekingalpha.com/article/4973177-alphabet-market-pricing-search-company-not-full-ai-stack',8),(5,'geoffrey seiler','Billionaire Lee Ainslie was busy loading up on shares of \"Magnificent Seven\" stocks in Q3. \nBy Geoffrey Seiler â€“ Nov 29, 2026 at 9:45PM EST\n10 stocks we like better than Nvidia â€º\nBillionaire Lee Ainsl...','2026-11-30',0.86516,'Why One Billionaire Tech Investor Was Loading Up on These \"Magnificent Seven\" Stocks','https://www.fool.com/investing/2026/11/29/why-one-billionaire-tech-investor-was-loading-up-on-these-magnificent-seven-stocks/',4);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -450,4 +451,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-30  9:10:56
+-- Dump completed on 2026-12-01 16:46:40
