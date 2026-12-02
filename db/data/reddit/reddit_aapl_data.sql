@@ -49,7 +49,6 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-
 1339cb9c-9918-11f1-9fe8-728839851b48:1-62,
 134f9f2f-bb02-11f1-9ede-d22304aa37ad:1-50,
 1479504d-04a1-11f1-bffc-2ac52c41f950:1-62,
-154b294e-ed9b-11f1-8981-fe4af450ea8f:1-417,
 16898804-a81f-11f1-99a7-029547650963:1-49,
 176bed3d-cdda-11f1-9b27-321341f5fcde:1-61,
 176f76e9-bc49-11f0-b398-3ac28be51465:1-71,
@@ -198,6 +197,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-
 70b6514f-0ae8-11f1-b896-1a143409235e:1-61,
 71d44189-3ba4-11f1-8caf-12e6535e12ae:1-65,
 7220ecd4-e462-11f0-86f2-0e6d86f997a9:1-62,
+72e92b65-ee93-11f1-9b20-fad6af7ab90b:1-209,
 73e06ddb-da29-11f0-b7d1-fe1b9def36da:1-64,
 7517fc30-ccca-11f0-81f9-a2889788757c:1-62,
 751e3724-92d3-11f1-ad16-02c091c15a58:1-58,
@@ -263,6 +263,7 @@ a8d50815-d4f3-11f1-bfa0-4adb8d36038b:1-55,
 a9b8493d-d1c9-11f1-bec4-baf5600171d8:1-58,
 a9f41daf-71e2-11f1-8ba8-0ec1c576227e:1-56,
 aa633926-9aa9-11f1-92cb-32e94deb5dfc:1-66,
+ab3065c5-eda6-11f1-acda-0ef95b93f299:1-47,
 ab91bbe5-b96c-11f1-84a0-5291d6b4fc54:1-55,
 ac00024e-d704-11f0-9ed7-029d12b41896:1-66,
 ac778608-b2de-11f0-9770-a29135d94770:1-67,
@@ -428,7 +429,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=11 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -437,7 +438,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
 
 LOCK TABLES `REDDIT_AAPL_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` DISABLE KEYS */;
-INSERT INTO `REDDIT_AAPL_DATA` VALUES (1,'AAPL','1y9po55','19tg0qbnqgpes','2026-12-01',8,0.2177,'Long time Apple investor. Continue to DCA   \nwhen the stock is in the red. Bought more today and up over 6 figures. Ignore the noise and just buy. I think the stock will reach $400 -$$425. '),(2,'AAPL','1y9po55','19tgid6nnfxk3','2026-12-01',2,0.9926,'Buy the dips - don\'t try to time the market, but when you have the cash and its down 10 bucks buy some shares. I am looking for a $400+ share price by next Christmas and $550-700 and probably a stock split by 2030.\n\nApple just needs to keep the annual revenue growing. Over the last 15 years (2011-2026) revenue grew 342%. Thatâ€™s a CAGR of 10.4% - over that same time period of 15 years, the stock price grew 2400%.\n\nCook\'s hardware philosophy was iterative. But his true strength as we all know was supply chain management. Apple needs to keep managing its supply chain agreesively and growing services now that Cook has stepped back.\n\nIterative hardware is dependable but boring â€“ I would like to see Apple push to add new features a harder â€“ I upgraded from an iphone12 pro max to an 18 pro max this fall. Reasons â€“ new battery, satellite comms, USB-C and the camera. All the other â€œfeaturesâ€ are nice â€“ but they are not, â€œI want that NOW!â€.\n\nI would like to see more defense M&A purchases such as Masimo. I would like to see more offensive M&A purchases such as WOOP, Spotify, Netflix. I had hoped when Intel was doing rather poorly at the beginning of the year that Apple would purchase them as their private foundry.\n\nTernus\'s goals for new / different hardware, adding new services, pushing Siri growth / monetization, and a more aggressive M&A approach will hopefully continue this trend.'),(3,'AAPL','1y9po55','19tg8c26gbfdx','2026-12-01',1,0,'Couldnâ€™t it get a 50 P/E.  Why is Costco and Walmart there and not apple?  I dunno.'),(4,'AAPL','1y9po55','19tge7sqidm01','2026-12-01',1,0,'given current market trajectories, and what we know of the pipeline, my longterm price target on AAPL is a million trillion gazillion dollars.'),(5,'AAPL','1y9po55','19tfzcy7n1j8g','2026-12-01',-7,0.5994,'I think Appleâ€™s been making borderline the same products for the past 10+ years. I personally donâ€™t think enough has advanced in their products to justify a 5 trillion dollar market cap. I just purchased an iPhone 18 pro max, I upgraded from my iPhone 13 Pro Max and I can barely notice a difference. Even the cameras seem extremely similar. I personally donâ€™t think the advancements weâ€™re seeing in Apple are large enough to justify the stocks cost. Iâ€™d imagine weâ€™ll see a pretty hefty pull back in the stocks price, probably close to around $290 within the next few months '),(6,'AAPL','1y9po55','19tfyfmyb0hb6','2026-12-01',-3,0.9538,'Big upgrade cycle this year, but iPad and Mac will fall off a cliff. Still service revenue will only grow along with profits. I see an even bigger stock buyback coming and another engineered 20% stock appreciation.   ');
+INSERT INTO `REDDIT_AAPL_DATA` VALUES (1,'AAPL','1yara27','19ti5tk14eydf','2026-12-02',5,-0.6103,'Warren, you are the apple ðŸŽ of our eyes!   \nRIP! '),(2,'AAPL','1yam8xi','19ti1rxpex8cl','2026-12-02',7,0.8979,'Just hold. We going to make another ath this year. Who cares about Burry. AAPL rewards the long term and loyalty while weak hands buy at higher prices '),(3,'AAPL','1yam8xi','19ti02c8mnzpe','2026-12-02',1,-0.2732,'Not the banks bc they take on too much risk financing AI companies.'),(4,'AAPL','1yam8xi','19tielipig9l0','2026-12-02',1,-0.9118,'If one believes AI will pop then it stands to reason all companies will to some extent drop. Problem is when and that we donâ€™t know although nothing of recent remotely looks like any crash Iâ€™ve experienced. My actual experience goes back to the mid 80s yet Iâ€™ve been through the 80s gas crisis and studied enough of major crashes since the Great Depression to know all overvalued markets get corrected. \n\nWhen the unknown '),(5,'AAPL','1yam8xi','19tiepnul79tw','2026-12-02',1,-0.0516,'Hes expecting a rotation back into AI stocks, or just away from the defensive stocks that were piled into during the recent drawdown.  '),(6,'AAPL','1yam8xi','19thyiqve6bnl','2026-12-02',0,-0.8981,'Freak the fuck out and sell everything?\n\nYour situation is unique so only youâ€™ll know. \n\nMy thesis is there will be more significant volatility due to the uncertainty of the AI buildout. I want cash available for that.\n\nI trimmed half my overweight aapl position today and am watching for another dip on aapl or one of my regular indexes. '),(7,'AAPL','1yam8xi','19thu4ddgmlj7','2026-12-02',-5,0.7783,'I mean the writings on the wall, the stocks up 30% while every other tech stock is crashingâ€¦ canâ€™t just go up forever '),(8,'ValueInvesting','1yb01ge','19tishy3sltvm','2026-12-02',33,0.6249,'That\'s great. I didn\'t expected Apple to do it.'),(9,'ValueInvesting','1yb01ge','19titptz35q4h','2026-12-02',30,0.8591,'American Express and Coke should do this too. It is a great way to pay tribute to the legend, and excellent publicity as well.'),(10,'ValueInvesting','1yb01ge','19tivtu8cq745','2026-12-02',-9,0.4449,'Ya no shit. He\'s a 25 percent owner. The least you can do. ');
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -451,4 +452,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-01 15:40:35
+-- Dump completed on 2026-12-02 21:10:05
