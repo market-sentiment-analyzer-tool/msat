@@ -59,6 +59,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-
 1865a7d7-1452-11f1-ae8b-1ab212f66e2d:1-67,
 187b582f-7052-11f1-8ebf-92df36b1fe48:1-66,
 19b4a178-b213-11f0-a14d-12a03b378155:1-70,
+19e0bcfd-ee9d-11f1-87a6-a27af59d735e:1-58,
 1a1fa346-cf69-11f1-bfd1-e65b7642ac0a:1-57,
 1a5ae995-83f4-11f1-948e-ca2187ea1758:1-51,
 1cc5b5bb-6d35-11f1-b665-ea5a79ca5b97:1-62,
@@ -428,7 +429,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -437,7 +438,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
 
 LOCK TABLES `NEWS_NVDA_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'keithen drury','Nvidia is still undervalued from a historical standpoint.\nBy Keithen Drury â€“ Nov 30, 2026 at 11:05PM EST\n10 stocks we like better than Nvidia â€º\nNvidia (NVDA +3.33%) popped 31% on Nov. 23 -- its best d...','2026-12-01',0.70922,'Nvidia Just Had Its Best Day Since 2003. History Says This Is What Happens Next.','https://www.fool.com/investing/2026/11/30/nvidia-just-had-its-best-day-since-2003-history-says-this-is-what-happens-next/',40),(2,'reuben gregg brewer','One day makes a huge difference, but the real story is a bit more subtle.\nBy Reuben Gregg Brewer â€“ Nov 30, 2026 at 10:00PM EST\n10 stocks we like better than Anthropic â€º\nAnthropic (ANT +2.02%) priced i...','2026-12-01',0.34174,'How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO','https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/',40),(3,'ryne mauck',' The ETF Examiner desk. Editor: Ryne Mauck.\nRead: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive...','2026-12-01',0.5495,'QQQEâ€™s Equal-Weight Nasdaq Gave Up $81,210 on $300,000 Against QQQ Over Five Years','https://247wallst.com/investing/etf/2026/11/30/qqqes-equal-weight-nasdaq-gave-up-81210-on-300000-against-qqq-over-five-years/',4),(4,'newsbreak','Choose your location\n32K\nPosts\n15K\nFollowers\nStocktwits is the best way to find out what is happening right now around the markets, companies and assets you care about.\nWe continue to reimagine financ...','2026-12-01',0.11774,'NVDA Stock Faces A $150 Test, Analyst Warns â€” Here Are The Key Levels To Watch As Jensen Huang Heads To Congress','https://www.newsbreak.com/stocktwits-303303202/5039868733473-nvda-stock-faces-a-150-test-analyst-warns-here-are-the-key-levels-to-watch-as-jensen-huang-heads-to-congress',40);
+INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'danessa lincoln','...','2026-12-02',0.60632,'NVIDIA Corporation $NVDA Shares Purchased by United Asset Strategies Inc.','https://www.themarketsdaily.com/2026/12/02/nvidia-corporation-nvda-shares-purchased-by-united-asset-strategies-inc.html',20),(2,'sean williams','The people who know Nvidia, Alphabet, Oracle, and Meta Platforms best are sending all the wrong signals.\nBy Sean Williams â€“ Dec 2, 2026 at 5:06AM EST\n10 stocks we like better than Nvidia â€º\nOver the la...','2026-12-02',-0.0729,'Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning','https://www.fool.com/investing/2026/12/02/nvidia-alphabet-oracle-and-meta-platforms-rattle-wall-street-with-20-billion-warning/',4),(3,'rishabh mishra','This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i...','2026-12-02',0.33008,'Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed as Trump Hails â€˜Most Significant Bipartisan Victoryâ€™ After Permitting Reform Bill â€” MRVL, OKTA, CRDO in Focus','https://www.benzinga.com/markets/equities/26/12/63780571/stock-market-today-dow-jones-sp-500-futures-trade-mixed-as-trump-hails-most-significant-bipartisan-victory-after-permitting-reform-bill-mrvl-okta-crdo-in-focus',8),(4,'bryan rich','...','2026-12-02',-0.32152,'Washington Weighs A Stake In Nvidia As AI Becomes Too Important To Fail','https://seekingalpha.com/article/4973843-washington-weighs-stake-in-nvidia-ai-becomes-too-important-to-fail',40),(5,'aj tiarsmith','Read: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive Guide to Retirement Income helps with, and ...','2026-12-02',0.13678,'Trump Says He â€œStopped A Market Collapseâ€ By Stepping In For Jensen Huang. Now The White House Is Reportedly Serious About A U.S. Government Stake In Nvidia','https://247wallst.com/investing/2026/12/02/trump-says-he-stopped-a-market-collapse-by-stepping-in-for-jensen-huang-now-the-white-house-is-reportedly-serious-about-a-u-s-government-stake-in-nvidia/',40),(6,'danessa lincoln','...','2026-12-02',-0.60632,'Tradr 1.5X Short NVDA Daily ETF (NASDAQ:NVDS) Stock Crosses Below 200-Day Moving Average â€“ Time to Sell?','https://www.themarketsdaily.com/2026/12/02/tradr-1-5x-short-nvda-daily-etf-nasdaqnvds-stock-crosses-below-200-day-moving-average-time-to-sell.html',20),(7,'caroline horne','...','2026-12-02',-0.51888,'Tradr 1.5X Short NVDA Daily ETF (NASDAQ:NVDS) Shares Cross Below Two Hundred Day Moving Average â€“ Should You Sell?','https://www.thelincolnianonline.com/2026/12/02/tradr-1-5x-short-nvda-daily-etf-nasdaqnvds-shares-cross-below-two-hundred-day-moving-average-should-you-sell.html',20);
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -451,4 +452,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-01 16:46:40
+-- Dump completed on 2026-12-02 22:10:41

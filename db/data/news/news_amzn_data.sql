@@ -59,6 +59,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-
 1865a7d7-1452-11f1-ae8b-1ab212f66e2d:1-67,
 187b582f-7052-11f1-8ebf-92df36b1fe48:1-66,
 19b4a178-b213-11f0-a14d-12a03b378155:1-70,
+19e0bcfd-ee9d-11f1-87a6-a27af59d735e:1-58,
 1a1fa346-cf69-11f1-bfd1-e65b7642ac0a:1-57,
 1a5ae995-83f4-11f1-948e-ca2187ea1758:1-51,
 1cc5b5bb-6d35-11f1-b665-ea5a79ca5b97:1-62,
@@ -428,7 +429,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=10 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -437,7 +438,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
 
 LOCK TABLES `NEWS_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'reuben gregg brewer','One day makes a huge difference, but the real story is a bit more subtle.\nBy Reuben Gregg Brewer â€“ Nov 30, 2026 at 10:00PM EST\n10 stocks we like better than Anthropic â€º\nAnthropic (ANT +2.02%) priced i...','2026-12-01',0.34174,'How Amazon, Alphabet, Microsoft, and Nvidia Stock Has Moved Since the Anthropic IPO','https://www.fool.com/investing/2026/11/30/how-amazon-alphabet-microsoft-and-nvidia-stock-has-moved-since-the-anthropic-ipo/',4),(2,'geoffrey seiler','Alphabet and Amazon are two of my favorite AI stocks to buy on this dip.\nBy Geoffrey Seiler â€“ Nov 30, 2026 at 7:43PM EST\n10 stocks we like better than Amazon â€º\nJensen Huang or no Jensen Huang, the mar...','2026-12-01',0.80614,'My 2 Favorite AI Stocks to Buy on the Dip','https://www.fool.com/investing/2026/11/30/my-2-favorite-ai-stocks-to-buy-on-the-dip/',4),(3,'lilly mwogah','InvestingCube chart Â· Yahoo Finance data\nThe S&P 500 rose 0.80% to 7,355.83 late Monday as investors continued buying technology shares following Novemberâ€™s sharp sell-off. Gains across data storage, ...','2026-11-30',0.19986,'S&P 500 Forecast: AI Stocks Lift Index Above 7,350 as November Ends','https://www.investingcube.com/indices/sp-500-forecast-ai-stocks-lift-index-above-7350-as-november-ends/',4),(4,'zerohedge','...','2026-11-30',0.42136,'Nasdaq rallies ahead of Huang hearing and key tech earnings','https://www.bundle.app/en/finance/nasdaq-rallies-ahead-of-huang-hearing-and-key-tech-earnings-6A7AF43A-8D3D-5D43-ACC5-A128818F8B33',2),(5,'leo sun','Vanguardâ€™s S&P 500 ETF (VOO) is still a simple way to build long-term wealth.\nBy Leo Sun â€“ Nov 30, 2026 at 3:15PM EST\n10 stocks we like better than Vanguard S&P 500 ETF â€º\nBuying and selling individual...','2026-11-30',0.19936,'This Is the Simplest ETF Strategy for Building a $1 Million Portfolio Without Picking a Single Individual Stock','https://www.fool.com/investing/2026/11/30/this-is-the-simplest-etf-strategy-for-building-a-1-million-portfolio-without-picking-a-single-individual-stock/',4);
+INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'kyle jackson','...','2026-12-02',0.2368,'Amazon.com, Inc. $AMZN Shares Purchased by Moors & Cabot Inc.','https://www.watchlistnews.com/amazon-com-inc-amzn-shares-purchased-by-moors-cabot-inc/11329531.html',2),(2,'paula ricardo','...','2026-12-02',0.52776,'SVB Wealth LLC Sells 7,559 Shares of Amazon.com, Inc. $AMZN','https://www.thelincolnianonline.com/2026/12/02/svb-wealth-llc-sells-7559-shares-of-amazon-com-inc-amzn.html',2),(3,'tristan rich','...','2026-12-02',0.2368,'654,282 Amazon.com, Inc. $AMZN Shares Sold by William Blair Investment Management LLC','https://www.themarketsdaily.com/2026/12/02/654282-amazon-com-inc-amzn-shares-sold-by-william-blair-investment-management-llc.html',2),(4,'micah haroldson','...','2026-12-02',0.56024,'Amazon.com, Inc. $AMZN Stake Boosted by Legacy Trust','https://www.watchlistnews.com/amazon-com-inc-amzn-stake-boosted-by-legacy-trust/11329530.html',2),(5,'kyle jackson','...','2026-12-02',0.2368,'Russell Investments Group Ltd. Acquires 399,415 Shares of Amazon.com, Inc. $AMZN','https://www.watchlistnews.com/russell-investments-group-ltd-acquires-399415-shares-of-amazon-com-inc-amzn/11329526.html',2),(6,'defense world staff','...','2026-12-02',0.2368,'Barr E S & Co. Sells 6,657 Shares of Amazon.com, Inc. $AMZN','https://www.defenseworld.net/2026/12/02/barr-e-s-co-sells-6657-shares-of-amazon-com-inc-amzn.html',2),(7,'darius baruo','Price Prediction\nAmazon (AMZN) is trading at $262.36, just above the $259.23 pivot and a cluster of short- and medium-term moving averages, while Reuters reported the company unveiled a new open-weigh...','2026-12-02',0.64472,'Amazon (AMZN) Stock Price Prediction: Shares Hold Above $259 Pivot as Black Friday Bounce Meets New AI Product Push','https://blockchain.news/news/20261202-price-prediction-amzn-shares-hold-above-259-pivot-as',40),(8,'defense world staff','...','2026-12-02',0.2368,'Direxion Daily AMZN Bull 2X ETF (NASDAQ:AMZU) Shares Break Above Two Hundred Day Moving Average â€“ Whatâ€™s Next?','https://www.defenseworld.net/2026/12/02/direxion-daily-amzn-bull-2x-etf-nasdaqamzu-shares-break-above-two-hundred-day-moving-average-whats-next.html',20),(9,'jeffrey neal johnson','...','2026-12-02',0,'Cerebras Is Partnering With NVIDIA Instead of Trying to Replace Itâ€”Hereâ€™s Why','https://www.marketbeat.com/articles/cerebras-is-partnering-with-nvidia-instead-of-trying-to-replace-itheres-why/',2);
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -451,4 +452,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-01 16:46:40
+-- Dump completed on 2026-12-02 22:10:40
