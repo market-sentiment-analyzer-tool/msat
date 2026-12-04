@@ -276,6 +276,7 @@ afdf238a-2669-11f1-a65b-3ac534442c67:1-60,
 b097d7d3-bd13-11f0-9402-66b64fa706e4:1-71,
 b12e4da5-3623-11f1-aecb-2e5737ba007c:1-64,
 b47792e5-444c-11f1-85a9-56a611f4f04e:1-60,
+b4c4d098-ef82-11f1-a4aa-7a5c38d6776f:1-52,
 b78f627f-be29-11f1-b249-8e2c944af315:1-51,
 b797a802-78f7-11f1-93a0-8a31b549f707:1-57,
 b846faed-cab2-11f1-8cbf-b289668d31b3:1-68,
@@ -429,7 +430,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -438,7 +439,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
 
 LOCK TABLES `NEWS_NVDA_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'danessa lincoln','...','2026-12-02',0.60632,'NVIDIA Corporation $NVDA Shares Purchased by United Asset Strategies Inc.','https://www.themarketsdaily.com/2026/12/02/nvidia-corporation-nvda-shares-purchased-by-united-asset-strategies-inc.html',20),(2,'sean williams','The people who know Nvidia, Alphabet, Oracle, and Meta Platforms best are sending all the wrong signals.\nBy Sean Williams â€“ Dec 2, 2026 at 5:06AM EST\n10 stocks we like better than Nvidia â€º\nOver the la...','2026-12-02',-0.0729,'Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning','https://www.fool.com/investing/2026/12/02/nvidia-alphabet-oracle-and-meta-platforms-rattle-wall-street-with-20-billion-warning/',4),(3,'rishabh mishra','This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i...','2026-12-02',0.33008,'Stock Market Today: Dow Jones, S&P 500 Futures Trade Mixed as Trump Hails â€˜Most Significant Bipartisan Victoryâ€™ After Permitting Reform Bill â€” MRVL, OKTA, CRDO in Focus','https://www.benzinga.com/markets/equities/26/12/63780571/stock-market-today-dow-jones-sp-500-futures-trade-mixed-as-trump-hails-most-significant-bipartisan-victory-after-permitting-reform-bill-mrvl-okta-crdo-in-focus',8),(4,'bryan rich','...','2026-12-02',-0.32152,'Washington Weighs A Stake In Nvidia As AI Becomes Too Important To Fail','https://seekingalpha.com/article/4973843-washington-weighs-stake-in-nvidia-ai-becomes-too-important-to-fail',40),(5,'aj tiarsmith','Read: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive Guide to Retirement Income helps with, and ...','2026-12-02',0.13678,'Trump Says He â€œStopped A Market Collapseâ€ By Stepping In For Jensen Huang. Now The White House Is Reportedly Serious About A U.S. Government Stake In Nvidia','https://247wallst.com/investing/2026/12/02/trump-says-he-stopped-a-market-collapse-by-stepping-in-for-jensen-huang-now-the-white-house-is-reportedly-serious-about-a-u-s-government-stake-in-nvidia/',40),(6,'danessa lincoln','...','2026-12-02',-0.60632,'Tradr 1.5X Short NVDA Daily ETF (NASDAQ:NVDS) Stock Crosses Below 200-Day Moving Average â€“ Time to Sell?','https://www.themarketsdaily.com/2026/12/02/tradr-1-5x-short-nvda-daily-etf-nasdaqnvds-stock-crosses-below-200-day-moving-average-time-to-sell.html',20),(7,'caroline horne','...','2026-12-02',-0.51888,'Tradr 1.5X Short NVDA Daily ETF (NASDAQ:NVDS) Shares Cross Below Two Hundred Day Moving Average â€“ Should You Sell?','https://www.thelincolnianonline.com/2026/12/02/tradr-1-5x-short-nvda-daily-etf-nasdaqnvds-shares-cross-below-two-hundred-day-moving-average-should-you-sell.html',20);
+INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'neil patel','Earnings growth and a low valuation could add up to big gains for patient shareholders.\nBy Neil Patel â€“ Dec 3, 2026 at 7:30AM EST\n10 stocks we like better than Nvidia â€º\nNvidia (NVDA -0.76%) closed at ...','2026-12-03',0.38068,'Prediction: Nvidia Will Be Worth $260 by the End of 2027','https://www.fool.com/investing/2026/12/03/prediction-nvidia-will-be-worth-usd260-by-the-end-of-2027/',40),(2,'alex sirois','Read: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive Guide to Retirement Income helps with, and ...','2026-12-03',0.47148,'CoreWeave Has Plummeted 27% Year-to-Date: Following Downward Revisions This Pro Analyst Still Predicts 245% Gains','https://247wallst.com/investing/2026/12/03/coreweave-has-plummeted-27-year-to-date-following-downward-revisions-this-pro-analyst-still-predicts-245-gains/',4),(3,'daniel howley','...','2026-12-03',0,'Nvidia CEO testimony live: Jensen Huang appears before Senate Banking Committee','https://ca.finance.yahoo.com/news/live/nvidia-ceo-testimony-live-jensen-huang-appears-before-senate-banking-committee-120000965.html',20);
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -452,4 +453,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-02 22:10:41
+-- Dump completed on 2026-12-04  1:34:12

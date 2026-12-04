@@ -276,6 +276,7 @@ afdf238a-2669-11f1-a65b-3ac534442c67:1-60,
 b097d7d3-bd13-11f0-9402-66b64fa706e4:1-71,
 b12e4da5-3623-11f1-aecb-2e5737ba007c:1-64,
 b47792e5-444c-11f1-85a9-56a611f4f04e:1-60,
+b4c4d098-ef82-11f1-a4aa-7a5c38d6776f:1-52,
 b78f627f-be29-11f1-b249-8e2c944af315:1-51,
 b797a802-78f7-11f1-93a0-8a31b549f707:1-57,
 b846faed-cab2-11f1-8cbf-b289668d31b3:1-68,
@@ -429,7 +430,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -438,7 +439,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'sean williams','The people who know Nvidia, Alphabet, Oracle, and Meta Platforms best are sending all the wrong signals.\nBy Sean Williams â€“ Dec 2, 2026 at 5:06AM EST\n10 stocks we like better than Nvidia â€º\nOver the la...','2026-12-02',-0.0729,'Nvidia, Alphabet, Oracle, and Meta Platforms Are Rattling Wall Street With This $20 Billion Warning','https://www.fool.com/investing/2026/12/02/nvidia-alphabet-oracle-and-meta-platforms-rattle-wall-street-with-20-billion-warning/',4),(2,'daniel sparks','The cheapest of the three goes for under 6 times earnings after sliding around 71% from its June high.\nBy Daniel Sparks â€“ Dec 1, 2026 at 4:37PM EST\n10 stocks we like better than Sandisk â€º\nAs of this w...','2026-12-01',0.89256,'The Best 3 Tech Stocks to Buy for 2027','https://www.fool.com/investing/2026/12/01/the-best-3-tech-stocks-to-buy-for-2027/',4),(3,'johnny rice','AMD stock jumped after Waymo picked its embedded processors for its robotaxis.\nBy Johnny Rice â€“ Dec 1, 2026 at 1:15PM EST\n10 stocks we like better than Advanced Micro Devices â€º\nAdvanced Micro Devices ...','2026-12-01',0.55118,'Why AMD Stock Is Up Today','https://www.fool.com/investing/2026/12/01/why-amd-stock-is-up-today/',4),(4,'cpa','Bullish commentary from Wall Street sent the AI chipmaker higher.\nBy Danny Vena, CPA â€“ Dec 1, 2026 at 12:32PM EST\n10 stocks we like better than Broadcom â€º\nShares of Broadcom (AVGO -0.44%) charged shar...','2026-12-01',0.1993,'Why Broadcom Stock Rallied Today','https://www.fool.com/investing/2026/12/01/why-broadcom-stock-rallied-today/',4),(5,'financialcontent','NEW YORK, Dec.  01, 2026  (GLOBE NEWSWIRE) -- SueWallSt alerts investors in Alphabet Inc. (NASDAQ: GOOGL, GOOG) that Chief Executive Officer Sundar Pichai and Chief Financial Officer Anat Ashkenazi ar...','2026-12-01',0.09886,'Alphabet Shareholder Alert: Investors With Losses May Seek to Lead the Class Action in Alphabet Inc. Securities Lawsuit - Contact SueWallSt','https://www.financialcontent.com/article/gnwcq-2026-12-1-alphabet-shareholder-alert-investors-with-losses-may-seek-to-lead-the-class-action-in-alphabet-inc-securities-lawsuit-contact-suewallst',4);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'patrick sanders','Broadcom has topped its own AI chip forecast for two consecutive quarters. Here is what could test that streak.\nBy Patrick Sanders â€“ Dec 2, 2026 at 2:01PM EST\n10 stocks we like better than Broadcom â€º\n...','2026-12-02',0.19816,'What to Watch When Broadcom Reports on Dec. 9','https://www.fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9/',4),(2,'ryan vanzo','Expect Berkshire Hathaway to begin deploying its cash pile in 2027.\nBy Ryan Vanzo â€“ Dec 2, 2026 at 12:15PM EST\n10 stocks we like better than Berkshire Hathaway â€º\nWarren Buffett â€” who just passed away ...','2026-12-02',0.19968,'Prediction: Berkshire Will Start Spending Its $377.4 Billion Cash Hoard in 2027. Hereâ€™s Why.','https://www.fool.com/investing/2026/12/02/prediction-berkshire-will-start-spending-its-usd377-4-billion-cash-hoard-in-2027-here-s-why/',4);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -452,4 +453,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-02 22:10:40
+-- Dump completed on 2026-12-04  1:34:12
