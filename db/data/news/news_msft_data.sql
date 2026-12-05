@@ -250,6 +250,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-
 9b44b623-b8a2-11f1-9c33-1af271813d78:1-53,
 9beff6d1-d81d-11f1-a8fa-3eeff9924654:1-53,
 9de1912a-affd-11f1-a041-b637e3ca01a6:1-57,
+9dfff53a-f086-11f1-999f-2ec21e748036:1-46,
 a0cc006c-5e42-11f1-a9fb-e61bef7c8da9:1-62,
 a35b3f3f-1842-11f1-a53c-6e357fc069b2:1-63,
 a3e34ab3-5b1b-11f1-8cfb-22f29ea0a193:1-57,
@@ -430,7 +431,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=10 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -439,7 +440,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
 
 LOCK TABLES `NEWS_MSFT_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'abmn staff','...','2026-12-03',0,'Microsoft Corporation $MSFT Stock Purchased by Bell Bank','https://www.americanbankingnews.com/2026/12/03/microsoft-corporation-msft-stock-purchased-by-bell-bank.html',20),(2,'abmn staff','...','2026-12-03',0.2368,'102,000 Microsoft Corporation $MSFT Shares Sold by Canoe Financial LP','https://www.americanbankingnews.com/2026/12/03/102000-microsoft-corporation-msft-shares-sold-by-canoe-financial-lp.html',20),(3,'abmn staff','...','2026-12-03',0.42136,'1,772 Shares in Microsoft Corporation $MSFT Purchased by Fifth Third Securities Inc.','https://www.americanbankingnews.com/2026/12/03/1772-shares-in-microsoft-corporation-msft-purchased-by-fifth-third-securities-inc.html',20),(4,'abmn staff','...','2026-12-03',0.51888,'Microsoft Corporation $MSFT Stake Increased by Atticus Wealth Management LLC','https://www.americanbankingnews.com/2026/12/03/microsoft-corporation-msft-stake-increased-by-atticus-wealth-management-llc.html',20),(5,'defense world staff','...','2026-12-03',0.52776,'1,264 Microsoft Corporation $MSFT Shares Acquired by Atticus Wealth Management LLC','https://www.defenseworld.net/2026/12/03/1264-microsoft-corporation-msft-shares-acquired-by-atticus-wealth-management-llc.html',20),(6,'brian sozzi','...','2026-12-03',-0.02064,'The NSA just issued a chilling security warning. CrowdStrike, Cloudflare and Palo Alto Networks stocks are soaring','https://ca.finance.yahoo.com/news/the-nsa-just-issued-a-chilling-security-warning-crowdstrike-cloudflare-and-palo-alto-networks-stocks-are-soaring-102536720.html',2),(7,'brian sozzi','...','2026-12-03',0.50952,'Elon Musk just perfectly explained why bitcoin prices have plunged','https://ca.finance.yahoo.com/news/elon-musk-just-perfectly-explained-why-bitcoin-prices-have-plunged-101006041.html',2),(8,'kyle jackson','...','2026-12-03',0.2368,'2,820 Microsoft Corporation $MSFT Shares Sold by Robbins Farley','https://www.watchlistnews.com/2820-microsoft-corporation-msft-shares-sold-by-robbins-farley/11331174.html',20),(9,'joseph griffin','...','2026-12-03',0,'Microsoft Corporation $MSFT Stock: Milestones Administradora de Recursos Ltda. Trims Holdings','https://www.tickerreport.com/banking-finance/13682750/microsoft-corporation-msft-stock-milestones-administradora-de-recursos-ltda-trims-holdings.html',20);
+INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'geoffrey seiler','Nvidia, AMD, Broadcom, SK Hynix, and Cerebras are top AI semiconductor stocks to own heading into 2027.\nBy Geoffrey Seiler â€“ Dec 4, 2026 at 3:06PM EST\n10 stocks we like better than Nvidia â€º\nWhile 2026...','2026-12-04',0.71878,'5 Top AI Semiconductor Stocks to Buy for 2027','https://www.fool.com/investing/2026/12/04/5-top-ai-semiconductor-stocks-to-buy-for-2027/',4),(2,'jack delaney','As nuclear energy gears up to become a more prominent energy source, Constellation, Oklo, and Nano Nuclear are all worth watching.\nBy Jack Delaney â€“ Dec 4, 2026 at 3:05PM EST\n10 stocks we like better ...','2026-12-04',0.41824,'3 Nuclear Energy Stocks to Watch in 2027','https://www.fool.com/investing/2026/12/04/3-nuclear-energy-stocks-to-watch-in-2027/',4),(3,'rttnews',' Microsoft Corp. (MSFT) co-founder Bill Gates has urged the incoming US Congress to make artificial intelligence a top priority, calling for stronger safeguards against potential job losses, cybersecu...','2026-12-04',-0.32328,'Bill Gates Urges US Congress To Prioritize AI Regulation; Warns Of Cybersecurity Threats And Risks','https://www.rttnews.com/3720689/bill-gates-urges-us-congress-to-prioritize-ai-regulation-warns-of-cybersecurity-threats-and-risks.aspx',4),(4,'rebecca mezistrano','Please enable JS and disable any ad blocker...','2026-12-04',0.52836,'More dips ahead? Buy these 6 stocks anyway','https://www.thestreet.com/video/more-dips-ahead-buy-these-6-stock-anyway',4),(5,'julie hung','...','2026-12-04',0.3372,'Morningstar DBRS: Strong Demand Keeps Hyperscalers in Buildout Mode','https://www.morningstar.com/markets/morningstar-dbrs-strong-demand-keeps-hyperscalers-buildout-mode',2),(6,'yahoo finance video','...','2026-12-04',-0.08216,'Bill Gates warns Congress that AI will start to erase jobs soon','https://ca.finance.yahoo.com/video/bill-gates-warns-congress-that-ai-will-start-to-erase-jobs-soon-150443748.html',2);
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -453,4 +454,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-04  1:34:12
+-- Dump completed on 2026-12-05  8:34:52

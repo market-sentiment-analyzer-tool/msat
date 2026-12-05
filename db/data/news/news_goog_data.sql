@@ -250,6 +250,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-
 9b44b623-b8a2-11f1-9c33-1af271813d78:1-53,
 9beff6d1-d81d-11f1-a8fa-3eeff9924654:1-53,
 9de1912a-affd-11f1-a041-b637e3ca01a6:1-57,
+9dfff53a-f086-11f1-999f-2ec21e748036:1-46,
 a0cc006c-5e42-11f1-a9fb-e61bef7c8da9:1-62,
 a35b3f3f-1842-11f1-a53c-6e357fc069b2:1-63,
 a3e34ab3-5b1b-11f1-8cfb-22f29ea0a193:1-57,
@@ -430,7 +431,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -439,7 +440,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'patrick sanders','Broadcom has topped its own AI chip forecast for two consecutive quarters. Here is what could test that streak.\nBy Patrick Sanders â€“ Dec 2, 2026 at 2:01PM EST\n10 stocks we like better than Broadcom â€º\n...','2026-12-02',0.19816,'What to Watch When Broadcom Reports on Dec. 9','https://www.fool.com/investing/2026/12/02/what-to-watch-when-broadcom-reports-on-dec-9/',4),(2,'ryan vanzo','Expect Berkshire Hathaway to begin deploying its cash pile in 2027.\nBy Ryan Vanzo â€“ Dec 2, 2026 at 12:15PM EST\n10 stocks we like better than Berkshire Hathaway â€º\nWarren Buffett â€” who just passed away ...','2026-12-02',0.19968,'Prediction: Berkshire Will Start Spending Its $377.4 Billion Cash Hoard in 2027. Hereâ€™s Why.','https://www.fool.com/investing/2026/12/02/prediction-berkshire-will-start-spending-its-usd377-4-billion-cash-hoard-in-2027-here-s-why/',4);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'matt frankel','Alphabet trades about 30% below its high even as its cloud business grows at a record pace. The math for doubling is more reasonable than it sounds.\nBy Matt Frankel, CFPÂ® â€“ Dec 4, 2026 at 12:21PM EST\n...','2026-12-04',0.6791,'Prediction: This Magnificent Seven Stock Will Double by 2030','https://www.fool.com/investing/2026/12/04/prediction-this-magnificent-seven-stock-will-double-by-2030/',4),(2,'marc guberti','Amazon and Alphabet are two of the largest cloud platforms, but one of them is clearly growing faster than the other. \nBy Marc Guberti â€“ Dec 4, 2026 at 11:45AM EST\n10 stocks we like better than Alphab...','2026-12-04',0.64586,'Amazon vs. Alphabet: Which Is the Better AI Stock to Own for the Next 10 Years?','https://www.fool.com/investing/2026/12/04/amazon-vs-alphabet-which-is-the-better-ai-stock-to-own-for-the-next-10-years/',4),(3,'matt frankel','Companies wonâ€™t buy quantum computers to fix the problem. Theyâ€™ll buy security.\nBy Matt Frankel, CFPÂ® â€“ Dec 4, 2026 at 8:11AM EST\n10 stocks we like better than Palo Alto Networks â€º\nOn Dec.Â 2, the Nati...','2026-12-04',0.17916,'These 3 Cybersecurity Stocks Could Be the Biggest Winners of the Encryption Scare','https://www.fool.com/investing/2026/12/04/these-3-cybersecurity-stocks-could-be-the-biggest-winners-of-the-encryption-scare/',4),(4,'yahoo finance video','...','2026-12-03',0.60048,'Why Amazon, Nvidia, and Google are giving away AI models for free','https://ca.finance.yahoo.com/video/why-amazon-nvidia-and-google-are-giving-away-ai-models-for-free-142305921.html',20);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -453,4 +454,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-04  1:34:12
+-- Dump completed on 2026-12-05  8:34:52

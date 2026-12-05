@@ -250,6 +250,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-
 9b44b623-b8a2-11f1-9c33-1af271813d78:1-53,
 9beff6d1-d81d-11f1-a8fa-3eeff9924654:1-53,
 9de1912a-affd-11f1-a041-b637e3ca01a6:1-57,
+9dfff53a-f086-11f1-999f-2ec21e748036:1-46,
 a0cc006c-5e42-11f1-a9fb-e61bef7c8da9:1-62,
 a35b3f3f-1842-11f1-a53c-6e357fc069b2:1-63,
 a3e34ab3-5b1b-11f1-8cfb-22f29ea0a193:1-57,
@@ -430,7 +431,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -439,7 +440,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
 
 LOCK TABLES `NEWS_NVDA_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'neil patel','Earnings growth and a low valuation could add up to big gains for patient shareholders.\nBy Neil Patel â€“ Dec 3, 2026 at 7:30AM EST\n10 stocks we like better than Nvidia â€º\nNvidia (NVDA -0.76%) closed at ...','2026-12-03',0.38068,'Prediction: Nvidia Will Be Worth $260 by the End of 2027','https://www.fool.com/investing/2026/12/03/prediction-nvidia-will-be-worth-usd260-by-the-end-of-2027/',40),(2,'alex sirois','Read: Building a portfolio and living off one are two completely different skills, and almost nobody teaches the second. This problem is what The Definitive Guide to Retirement Income helps with, and ...','2026-12-03',0.47148,'CoreWeave Has Plummeted 27% Year-to-Date: Following Downward Revisions This Pro Analyst Still Predicts 245% Gains','https://247wallst.com/investing/2026/12/03/coreweave-has-plummeted-27-year-to-date-following-downward-revisions-this-pro-analyst-still-predicts-245-gains/',4),(3,'daniel howley','...','2026-12-03',0,'Nvidia CEO testimony live: Jensen Huang appears before Senate Banking Committee','https://ca.finance.yahoo.com/news/live/nvidia-ceo-testimony-live-jensen-huang-appears-before-senate-banking-committee-120000965.html',20);
+INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'keithen drury','AMD is expensive compared to its peers. \nBy Keithen Drury â€“ Dec 4, 2026 at 3:33PM EST\n10 stocks we like better than Advanced Micro Devices â€º\nWhile some may view AMD (AMD -8.01%) as a potential winner ...','2026-12-04',0.302,'AMD Stock Is Down Around 30% From Its All-Time High. Is It Time to Buy This Beaten-Down AI Giant?','https://www.fool.com/investing/2026/12/04/amd-stock-is-down-around-30-from-its-all-time-high-is-it-time-to-buy-this-beaten-down-ai-giant/',4),(2,'faizan farooque','Please enable JS and disable any ad blocker...','2026-12-04',0.64516,'Jim Cramer sends strong signal on 3 popular AI stocks','https://www.thestreet.com/investing/jim-cramer-sends-strong-signal-on-3-popular-ai-stocks',4),(3,'geoffrey seiler','Nvidia, AMD, Broadcom, SK Hynix, and Cerebras are top AI semiconductor stocks to own heading into 2027.\nBy Geoffrey Seiler â€“ Dec 4, 2026 at 3:06PM EST\n10 stocks we like better than Nvidia â€º\nWhile 2026...','2026-12-04',0.71878,'5 Top AI Semiconductor Stocks to Buy for 2027','https://www.fool.com/investing/2026/12/04/5-top-ai-semiconductor-stocks-to-buy-for-2027/',4),(4,'james hyerczyk','...','2026-12-04',0.42136,'Nasdaq Index: Nvidia Slides 8% as Traders Question AI Growth Outlook','https://www.fxempire.com/forecasts/article/nasdaq-index-nvidia-slides-8-as-traders-question-ai-growth-outlook-1649910',20);
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -453,4 +454,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-04  1:34:12
+-- Dump completed on 2026-12-05  8:34:52
