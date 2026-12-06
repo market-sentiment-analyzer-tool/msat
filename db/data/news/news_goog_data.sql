@@ -343,6 +343,7 @@ d9c758ba-3ec8-11f1-9258-ae103e3e1572:1-66,
 daaff666-0bb0-11f1-8f56-da97ee01376e:1-55,
 dafa7500-50de-11f1-ad27-e6aac2cf079c:1-57,
 db89d5a4-dc84-11f0-b03c-5e57ba2828b3:1-64,
+dc933b63-f14d-11f1-8463-4abec447eb16:1-54,
 dd5a9c6b-acd7-11f1-81b6-de4a73e60784:1-56,
 ddab01c1-1c2f-11f1-ac78-9e81d0b8e41d:1-60,
 de0b268b-0632-11f1-8080-5a8e819522a2:1-64,
@@ -431,7 +432,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -440,7 +441,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'matt frankel','Alphabet trades about 30% below its high even as its cloud business grows at a record pace. The math for doubling is more reasonable than it sounds.\nBy Matt Frankel, CFPÂ® â€“ Dec 4, 2026 at 12:21PM EST\n...','2026-12-04',0.6791,'Prediction: This Magnificent Seven Stock Will Double by 2030','https://www.fool.com/investing/2026/12/04/prediction-this-magnificent-seven-stock-will-double-by-2030/',4),(2,'marc guberti','Amazon and Alphabet are two of the largest cloud platforms, but one of them is clearly growing faster than the other. \nBy Marc Guberti â€“ Dec 4, 2026 at 11:45AM EST\n10 stocks we like better than Alphab...','2026-12-04',0.64586,'Amazon vs. Alphabet: Which Is the Better AI Stock to Own for the Next 10 Years?','https://www.fool.com/investing/2026/12/04/amazon-vs-alphabet-which-is-the-better-ai-stock-to-own-for-the-next-10-years/',4),(3,'matt frankel','Companies wonâ€™t buy quantum computers to fix the problem. Theyâ€™ll buy security.\nBy Matt Frankel, CFPÂ® â€“ Dec 4, 2026 at 8:11AM EST\n10 stocks we like better than Palo Alto Networks â€º\nOn Dec.Â 2, the Nati...','2026-12-04',0.17916,'These 3 Cybersecurity Stocks Could Be the Biggest Winners of the Encryption Scare','https://www.fool.com/investing/2026/12/04/these-3-cybersecurity-stocks-could-be-the-biggest-winners-of-the-encryption-scare/',4),(4,'yahoo finance video','...','2026-12-03',0.60048,'Why Amazon, Nvidia, and Google are giving away AI models for free','https://ca.finance.yahoo.com/video/why-amazon-nvidia-and-google-are-giving-away-ai-models-for-free-142305921.html',20);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'anthony di pizio','Snowflake has become a leading provider of artificial intelligence cloud services. \nBy Anthony Di Pizio â€“ Dec 5, 2026 at 7:25AM EST\n10 stocks we like better than Snowflake â€º\nSnowflake (SNOW +3.38%) cr...','2026-12-05',0.83688,'Snowflake Stock Is on Track to Crush the S&P 500 in 2026, but Is It Still a Buy for 2027? The Answer Might Surprise You.','https://www.fool.com/investing/2026/12/05/snowflake-stock-track-crush-the-s-and-p-500-2026-buy-2027-answer-surprise-you/',4),(2,'adria cimino','This stock is the best bargain of all.\nBy Adria Cimino â€“ Dec 5, 2026 at 3:55AM EST\n10 stocks we like better than Alphabet â€º\nThe \"Magnificent Seven\" stocks have pushed the S&P 500 to record levels in r...','2026-12-05',0.63376,'If You Can Only Buy 1 â€œMagnificent Sevenâ€ Stock Before 2027, Make It This 1','https://www.fool.com/investing/2026/12/05/if-you-can-only-buy-1-magnificent-seven-stock-before-2027-make-it-this-1/',4),(3,'micah zimmerman','Claude has gone from clever chatbot to the AI coworker that big companies keep paying more for.\nBy Micah Zimmerman â€“ Dec 4, 2026 at 7:32PM EST\n10 stocks we like better than Anthropic â€º\nMost early-reti...','2026-12-05',0.5213,'Could $25,000 Invested in Anthropic Help You Retire Early?','https://www.fool.com/investing/2026/12/04/could-25-000-invested-in-anthropic-help-you-retire-early/',4),(4,'matt frankel','Alphabet trades about 30% below its high even as its cloud business grows at a record pace. The math for doubling is more reasonable than it sounds.\nBy Matt Frankel, CFPÂ® â€“ Dec 4, 2026 at 12:21PM EST\n...','2026-12-04',0.6791,'Prediction: This Magnificent Seven Stock Will Double by 2030','https://www.fool.com/investing/2026/12/04/prediction-this-magnificent-seven-stock-will-double-by-2030/',4),(5,'marc guberti','Amazon and Alphabet are two of the largest cloud platforms, but one of them is clearly growing faster than the other. \nBy Marc Guberti â€“ Dec 4, 2026 at 11:45AM EST\n10 stocks we like better than Alphab...','2026-12-04',0.64586,'Amazon vs. Alphabet: Which Is the Better AI Stock to Own for the Next 10 Years?','https://www.fool.com/investing/2026/12/04/amazon-vs-alphabet-which-is-the-better-ai-stock-to-own-for-the-next-10-years/',4),(6,'matt frankel','Companies wonâ€™t buy quantum computers to fix the problem. Theyâ€™ll buy security.\nBy Matt Frankel, CFPÂ® â€“ Dec 4, 2026 at 8:11AM EST\n10 stocks we like better than Palo Alto Networks â€º\nOn Dec.Â 2, the Nati...','2026-12-04',0.17916,'These 3 Cybersecurity Stocks Could Be the Biggest Winners of the Encryption Scare','https://www.fool.com/investing/2026/12/04/these-3-cybersecurity-stocks-could-be-the-biggest-winners-of-the-encryption-scare/',4);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -454,4 +455,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-05  8:34:52
+-- Dump completed on 2026-12-06  8:21:10

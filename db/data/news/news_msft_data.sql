@@ -343,6 +343,7 @@ d9c758ba-3ec8-11f1-9258-ae103e3e1572:1-66,
 daaff666-0bb0-11f1-8f56-da97ee01376e:1-55,
 dafa7500-50de-11f1-ad27-e6aac2cf079c:1-57,
 db89d5a4-dc84-11f0-b03c-5e57ba2828b3:1-64,
+dc933b63-f14d-11f1-8463-4abec447eb16:1-54,
 dd5a9c6b-acd7-11f1-81b6-de4a73e60784:1-56,
 ddab01c1-1c2f-11f1-ac78-9e81d0b8e41d:1-60,
 de0b268b-0632-11f1-8080-5a8e819522a2:1-64,
@@ -431,7 +432,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=9 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -440,7 +441,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
 
 LOCK TABLES `NEWS_MSFT_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'geoffrey seiler','Nvidia, AMD, Broadcom, SK Hynix, and Cerebras are top AI semiconductor stocks to own heading into 2027.\nBy Geoffrey Seiler â€“ Dec 4, 2026 at 3:06PM EST\n10 stocks we like better than Nvidia â€º\nWhile 2026...','2026-12-04',0.71878,'5 Top AI Semiconductor Stocks to Buy for 2027','https://www.fool.com/investing/2026/12/04/5-top-ai-semiconductor-stocks-to-buy-for-2027/',4),(2,'jack delaney','As nuclear energy gears up to become a more prominent energy source, Constellation, Oklo, and Nano Nuclear are all worth watching.\nBy Jack Delaney â€“ Dec 4, 2026 at 3:05PM EST\n10 stocks we like better ...','2026-12-04',0.41824,'3 Nuclear Energy Stocks to Watch in 2027','https://www.fool.com/investing/2026/12/04/3-nuclear-energy-stocks-to-watch-in-2027/',4),(3,'rttnews',' Microsoft Corp. (MSFT) co-founder Bill Gates has urged the incoming US Congress to make artificial intelligence a top priority, calling for stronger safeguards against potential job losses, cybersecu...','2026-12-04',-0.32328,'Bill Gates Urges US Congress To Prioritize AI Regulation; Warns Of Cybersecurity Threats And Risks','https://www.rttnews.com/3720689/bill-gates-urges-us-congress-to-prioritize-ai-regulation-warns-of-cybersecurity-threats-and-risks.aspx',4),(4,'rebecca mezistrano','Please enable JS and disable any ad blocker...','2026-12-04',0.52836,'More dips ahead? Buy these 6 stocks anyway','https://www.thestreet.com/video/more-dips-ahead-buy-these-6-stock-anyway',4),(5,'julie hung','...','2026-12-04',0.3372,'Morningstar DBRS: Strong Demand Keeps Hyperscalers in Buildout Mode','https://www.morningstar.com/markets/morningstar-dbrs-strong-demand-keeps-hyperscalers-buildout-mode',2),(6,'yahoo finance video','...','2026-12-04',-0.08216,'Bill Gates warns Congress that AI will start to erase jobs soon','https://ca.finance.yahoo.com/video/bill-gates-warns-congress-that-ai-will-start-to-erase-jobs-soon-150443748.html',2);
+INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'matthew j. belvedere','\nReference #18.1769dc17.1796545253.71724bbc\nhttps://errors.edgesuite.net/18.1769dc17.1796545253.71724bbc\n\nhttps://errors.edgesuite.net/18.1769dc17.1796545253.71724bbc...','2026-12-05',0.02064,'Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress','https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html',40),(2,'rick orford','AI agents, Azure, and Copilot could give Microsoft several paths to long-term gains, but competition and heavy AI spending are risks to weigh.\nBy Rick Orford â€“ Dec 5, 2026 at 8:05AM EST\n10 stocks we l...','2026-12-05',0.19994,'3 Reasons Microsoft Could Be a Millionaire-Maker Stock -- and 1 Reason It Might Not','https://www.fool.com/investing/2026/12/05/3-reasons-stock-could-be-a-millionaire-maker-stock-and-1-reason-it-might-not/',40),(3,'abmn staff','...','2026-12-05',0,'Microsoft Corporation $MSFT Stock: Boothe Investment Group Inc. Grows Stake','https://www.americanbankingnews.com/2026/12/05/microsoft-corporation-msft-stock-boothe-investment-group-inc-grows-stake.html',20),(4,'shane hupp','...','2026-12-05',0,'Microsoft Corporation $MSFT Stock Sold by Kopp Family Office LLC','https://www.tickerreport.com/banking-finance/13685623/microsoft-corporation-msft-stock-sold-by-kopp-family-office-llc.html',20),(5,'donna armstrong','...','2026-12-05',0.42136,'SBI Securities Co. Ltd. Sells 9,616 Shares of Microsoft Corporation $MSFT','https://www.thelincolnianonline.com/2026/12/05/sbi-securities-co-ltd-sells-9616-shares-of-microsoft-corporation-msft.html',20),(6,'muhammad umair','...','2026-12-05',-0.39512,'Nasdaq 100 Forecast: AI Selloff Raises Risk of a Drop to 23,500','https://www.fxempire.com/forecasts/article/nasdaq-100-forecast-ai-selloff-raises-risk-of-a-drop-to-23500-1649996',2),(7,'abmn staff','...','2026-12-05',0.32152,'Microsoft Corporation $MSFT Stock: Foster Victor Wealth Advisors LLC Lowers Holdings','https://www.americanbankingnews.com/2026/12/05/microsoft-corporation-msft-stock-foster-victor-wealth-advisors-llc-lowers-holdings.html',20),(8,'defense world staff','...','2026-12-05',0.2368,'AMF Tjanstepension AB Sells 5,048 Shares of Microsoft Corporation $MSFT','https://www.defenseworld.net/2026/12/05/amf-tjanstepension-ab-sells-5048-shares-of-microsoft-corporation-msft.html',20);
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -454,4 +455,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-05  8:34:52
+-- Dump completed on 2026-12-06  8:21:10
