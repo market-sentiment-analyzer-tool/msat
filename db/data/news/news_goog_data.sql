@@ -21,7 +21,8 @@ SET @@SESSION.SQL_LOG_BIN= 0;
 -- GTID state at the beginning of the backup 
 --
 
-SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-60,
+SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-50,
+0371795c-4b5e-11f1-9260-666e295f5a4f:1-60,
 042ac20c-a504-11f1-8e9e-aa9353e7f375:1-52,
 055e61ba-dda0-11f1-9e49-96c6de40bed4:1-50,
 05b5c144-aa7c-11f1-af87-0a2fa7fbf923:1-49,
@@ -433,7 +434,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -442,7 +443,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'prosper junior bakiny','The cloud computing industry still has miles of growth left ahead. These two leaders can help you cash in on it. \n\nBy Prosper Junior Bakiny â€“ Dec 6, 2026 at 1:30PM EST\n10 stocks we like better than Am...','2026-12-06',0.7188,'2 Top Cloud Stocks to Buy for 2027 and Beyond','https://www.fool.com/investing/2026/12/06/2-top-cloud-stocks-to-buy-for-2027-and-beyond/',4),(2,'justin pope','Anthropic is growing faster than almost any company in history. Alphabet has benefited from that growth as a stakeholder. Now these top AI stocks go head-to-head. \nBy Justin Pope â€“ Dec 6, 2026 at 5:32...','2026-12-06',0.55202,'Anthropic vs. Alphabet: Which Is the Better AI Stock to Own for the Next 5 Years?','https://www.fool.com/investing/2026/12/06/anthropic-vs-alphabet-which-is-the-better-ai-stock-to-own-for-the-next-5-years/',4),(3,'patrick sanders','The AI build-out needs more than one kind of chip. Here is where custom silicon fits in.\nBy Patrick Sanders â€“ Dec 6, 2026 at 3:30AM EST\n10 stocks we like better than Broadcom â€º\nAs bullish as I am on N...','2026-12-06',0.86146,'2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life','https://www.fool.com/investing/2026/12/06/2-artificial-intelligence-ai-chip-stocks-that-could-help-set-you-up-for-life/',4),(4,'anthony di pizio','Snowflake has become a leading provider of artificial intelligence cloud services. \nBy Anthony Di Pizio â€“ Dec 5, 2026 at 7:25AM EST\n10 stocks we like better than Snowflake â€º\nSnowflake (SNOW +3.38%) cr...','2026-12-05',0.83688,'Snowflake Stock Is on Track to Crush the S&P 500 in 2026, but Is It Still a Buy for 2027? The Answer Might Surprise You.','https://www.fool.com/investing/2026/12/05/snowflake-stock-track-crush-the-s-and-p-500-2026-buy-2027-answer-surprise-you/',4);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'rebecca mezistrano','Please enable JS and disable any ad blocker...','2026-12-07',0.40084,'This AI dip is a buying opportunity: 5 stocks to own','https://www.thestreet.com/video/this-ai-dip-is-a-buying-opportunity-5-stock-to-own',4),(2,'will healy','One mega-tech AI stock has started to attract capital as selling in the other continues.\nBy Will Healy â€“ Dec 7, 2026 at 12:00PM EST\n10 stocks we like better than Apple â€º\nAs 2027 draws near, the artifi...','2026-12-07',-0.16724,'Apple vs. Alphabet: Billionaires Are Buying One and Selling the Other Ahead of 2027','https://www.fool.com/investing/2026/12/07/apple-vs-alphabet-billionaires-are-buying-one-and-selling-the-other-ahead-of-2027/',4),(3,'neil patel','AI spending makes the headlines, but a quieter fight over who controls online shopping could matter more.\nBy Neil Patel â€“ Dec 7, 2026 at 5:32AM EST\n10 stocks we like better than Amazon â€º\nFor the longe...','2026-12-07',0.53698,'Amazon vs. Meta: Who Wins the Fight Over AI Shopping Agents?','https://www.fool.com/investing/2026/12/07/amazon-vs-meta-who-wins-the-fight-over-ai-shopping-agents/',4),(4,'john bromels','Neutral-atom technology could be the easiest path to a large quantum computer. But this young public company has a lot to prove.\nBy John Bromels â€“ Dec 7, 2026 at 4:25AM EST\n10 stocks we like better th...','2026-12-07',0.86128,'1 Reason Infleqtion Could Be the Best Quantum Computing Stock to Buy Before 2027','https://www.fool.com/investing/2026/12/07/1-reason-infleqtion-could-be-the-best-quantum-computing-stock-to-buy-before-2027/',4),(5,'prosper junior bakiny','The cloud computing industry still has miles of growth left ahead. These two leaders can help you cash in on it. \n\nBy Prosper Junior Bakiny â€“ Dec 6, 2026 at 1:30PM EST\n10 stocks we like better than Am...','2026-12-06',0.7188,'2 Top Cloud Stocks to Buy for 2027 and Beyond','https://www.fool.com/investing/2026/12/06/2-top-cloud-stocks-to-buy-for-2027-and-beyond/',4);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -456,4 +457,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-07  9:09:45
+-- Dump completed on 2026-12-08 11:26:04

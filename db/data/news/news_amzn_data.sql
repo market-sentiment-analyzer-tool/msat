@@ -21,7 +21,8 @@ SET @@SESSION.SQL_LOG_BIN= 0;
 -- GTID state at the beginning of the backup 
 --
 
-SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-60,
+SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-50,
+0371795c-4b5e-11f1-9260-666e295f5a4f:1-60,
 042ac20c-a504-11f1-8e9e-aa9353e7f375:1-52,
 055e61ba-dda0-11f1-9e49-96c6de40bed4:1-50,
 05b5c144-aa7c-11f1-af87-0a2fa7fbf923:1-49,
@@ -433,7 +434,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -442,7 +443,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
 
 LOCK TABLES `NEWS_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'prosper junior bakiny','The cloud computing industry still has miles of growth left ahead. These two leaders can help you cash in on it. \n\nBy Prosper Junior Bakiny â€“ Dec 6, 2026 at 1:30PM EST\n10 stocks we like better than Am...','2026-12-06',0.7188,'2 Top Cloud Stocks to Buy for 2027 and Beyond','https://www.fool.com/investing/2026/12/06/2-top-cloud-stocks-to-buy-for-2027-and-beyond/',4),(2,'anthony di pizio','C3.ai stock has lost over 95% of its peak value. \nBy Anthony Di Pizio â€“ Dec 6, 2026 at 8:19AM EST\n10 stocks we like better than C3.ai â€º\nC3.ai (AI -6.40%) went public in December 2020, and its stock so...','2026-12-06',-0.26912,'C3.ai Just Delivered More Bad News for Investors','https://www.fool.com/investing/2026/12/06/c3-ai-just-delivered-more-bad-news-investors/',4),(3,'abmn staff','...','2026-12-06',0.2368,'Iyo Bank Ltd. Sells 9,693 Shares of Amazon.com, Inc. $AMZN','https://www.americanbankingnews.com/2026/12/06/iyo-bank-ltd-sells-9693-shares-of-amazon-com-inc-amzn.html',2),(4,'abmn staff','...','2026-12-06',0,'Edgestream Partners L.P. Buys New Position in Amazon.com, Inc. $AMZN','https://www.americanbankingnews.com/2026/12/06/edgestream-partners-l-p-buys-new-position-in-amazon-com-inc-amzn.html',2),(5,'abmn staff','...','2026-12-06',0.28896,'Amazon.com, Inc. $AMZN Stock Holdings Trimmed by Impax Asset Management Group plc','https://www.americanbankingnews.com/2026/12/06/amazon-com-inc-amzn-stock-holdings-trimmed-by-impax-asset-management-group-plc.html',2),(6,'caroline horne','...','2026-12-06',0.2368,'Amazon.com, Inc. $AMZN Shares Sold by Rothschild Investment LLC','https://www.thelincolnianonline.com/2026/12/06/amazon-com-inc-amzn-shares-sold-by-rothschild-investment-llc.html',2),(7,'abmn staff','...','2026-12-06',-0.42136,'Amazon.com, Inc. $AMZN Stock: HighTower Advisors LLC Reduces Position','https://www.americanbankingnews.com/2026/12/06/amazon-com-inc-amzn-stock-hightower-advisors-llc-reduces-position.html',2);
+INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'robert izquierdo','Two AI-focused enterprise software names with very different balance sheets and profit margins, and the valuation gap may matter more than the headlines suggest.\nBy Robert Izquierdo â€“ Updated Dec 7, 2...','2026-12-07',0.84976,'International Business Machines vs. ServiceNow: Which Tech Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/07/international-business-machines-vs-servicenow-which-tech-stock-is-a-better-buy-for-2027/',4),(2,'rebecca mezistrano','Please enable JS and disable any ad blocker...','2026-12-07',0.40084,'This AI dip is a buying opportunity: 5 stocks to own','https://www.thestreet.com/video/this-ai-dip-is-a-buying-opportunity-5-stock-to-own',4),(3,'robert izquierdo','Nebius posted revenue growth of over 500% year over year, while BigBear.ai carries almost no debt and has deep U.S. defense roots.\nBy Robert Izquierdo â€“ Updated Dec 7, 2026 at 2:37PM EST\n10 stocks we ...','2026-12-07',0.88708,'BigBear.ai vs. Nebius: Which Artificial Intelligence Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/07/bigbear-ai-vs-nebius-which-artificial-intelligence-stock-is-a-better-buy-for-2027/',4),(4,'stephan jacobs','...','2026-12-07',0,'Retail Stocks To Consider â€“ December 7th','https://www.thelincolnianonline.com/2026/12/07/retail-stocks-to-consider-december-7th.html',2),(5,'aaron mcdade','...','2026-12-07',0,'Blue Origin raises $10B at valuation north of $140B in first outside funding round','https://ca.finance.yahoo.com/news/blue-origin-raises-10b-at-valuation-north-of-140b-in-first-outside-funding-round-170146341.html',2),(6,'geoffrey seiler','Tepper was adding to his holdings in Micron and Space Exploration Technologies in Q3.\nBy Geoffrey Seiler â€“ Dec 7, 2026 at 11:15AM EST\n10 stocks we like better than Micron Technology â€º\nBillionaire hedg...','2026-12-07',0.19978,'Billionaire David Tepper Has Nearly 50% of His Portfolio in 4 AI Stocks, but Heâ€™s Only Been Adding to 2','https://www.fool.com/investing/2026/12/07/billionaire-david-tepper-has-nearly-50-of-his-portfolio-in-4-ai-stocks-but-he-s-only-been-adding-to-2/',4);
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -456,4 +457,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-07  9:09:45
+-- Dump completed on 2026-12-08 11:26:04

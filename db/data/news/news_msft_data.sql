@@ -21,7 +21,8 @@ SET @@SESSION.SQL_LOG_BIN= 0;
 -- GTID state at the beginning of the backup 
 --
 
-SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-60,
+SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-50,
+0371795c-4b5e-11f1-9260-666e295f5a4f:1-60,
 042ac20c-a504-11f1-8e9e-aa9353e7f375:1-52,
 055e61ba-dda0-11f1-9e49-96c6de40bed4:1-50,
 05b5c144-aa7c-11f1-af87-0a2fa7fbf923:1-49,
@@ -433,7 +434,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=9 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -442,7 +443,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
 
 LOCK TABLES `NEWS_MSFT_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'prosper junior bakiny','The cloud computing industry still has miles of growth left ahead. These two leaders can help you cash in on it. \n\nBy Prosper Junior Bakiny â€“ Dec 6, 2026 at 1:30PM EST\n10 stocks we like better than Am...','2026-12-06',0.7188,'2 Top Cloud Stocks to Buy for 2027 and Beyond','https://www.fool.com/investing/2026/12/06/2-top-cloud-stocks-to-buy-for-2027-and-beyond/',4),(2,'anthony di pizio','C3.ai stock has lost over 95% of its peak value. \nBy Anthony Di Pizio â€“ Dec 6, 2026 at 8:19AM EST\n10 stocks we like better than C3.ai â€º\nC3.ai (AI -6.40%) went public in December 2020, and its stock so...','2026-12-06',-0.26912,'C3.ai Just Delivered More Bad News for Investors','https://www.fool.com/investing/2026/12/06/c3-ai-just-delivered-more-bad-news-investors/',4),(3,'paula ricardo','...','2026-12-06',-0.36704,'Microsoft (NASDAQ:MSFT) Stock Falls 3.6% â€“ Time to Sell?','https://www.thelincolnianonline.com/2026/12/06/microsoft-nasdaqmsft-stock-falls-3-6-time-to-sell.html',20),(4,'paula ricardo','...','2026-12-06',0,'Microsoft Corporation $MSFT Stake Raised by Titan Investment Management LLC','https://www.thelincolnianonline.com/2026/12/06/microsoft-corporation-msft-stake-raised-by-titan-investment-management-llc.html',20),(5,'ethan ryder','...','2026-12-06',0,'Microsoft Corporation $MSFT Stock Position Lifted by Strategic Planning Group LLC','https://www.tickerreport.com/banking-finance/13686757/microsoft-corporation-msft-stock-position-lifted-by-strategic-planning-group-llc.html',20),(6,'defense world staff','...','2026-12-06',0.2368,'NBT Bank N.A. Acquires 200,179 Shares of Microsoft Corporation $MSFT','https://www.defenseworld.net/2026/12/06/nbt-bank-n-a-acquires-200179-shares-of-microsoft-corporation-msft.html',20),(7,'defense world staff','...','2026-12-06',0.2368,'Ledyard National Bank Sells 2,549 Shares of Microsoft Corporation $MSFT','https://www.defenseworld.net/2026/12/06/ledyard-national-bank-sells-2549-shares-of-microsoft-corporation-msft.html',20),(8,'defense world staff','...','2026-12-06',0.21856,'Microsoft Corporation $MSFT Stake Increased by Isthmus Partners LLC','https://www.defenseworld.net/2026/12/06/microsoft-corporation-msft-stake-increased-by-isthmus-partners-llc.html',20);
+INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'sarah sidlow','Accenture serves about 75% of the Fortune Global 100, while Microsoft turned roughly 41.2% of its sales into net income. These stocks are two very different ways to profit from AI spending.\nBy Sarah S...','2026-12-07',0.80028,'Accenture vs. Microsoft: Which Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/07/accenture-vs-microsoft-which-stock-is-a-better-buy-for-2027/',4),(2,'robert izquierdo','Two AI-focused enterprise software names with very different balance sheets and profit margins, and the valuation gap may matter more than the headlines suggest.\nBy Robert Izquierdo â€“ Updated Dec 7, 2...','2026-12-07',0.84976,'International Business Machines vs. ServiceNow: Which Tech Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/07/international-business-machines-vs-servicenow-which-tech-stock-is-a-better-buy-for-2027/',4),(3,'rebecca mezistrano','Please enable JS and disable any ad blocker...','2026-12-07',0.40084,'This AI dip is a buying opportunity: 5 stocks to own','https://www.thestreet.com/video/this-ai-dip-is-a-buying-opportunity-5-stock-to-own',4),(4,'daniel sparks','The broad market barely moved while the software giant dropped, and that fact has mattered before.\nBy Daniel Sparks â€“ Dec 7, 2026 at 12:41PM EST\n10 stocks we like better than Microsoft â€º\nShares of Mic...','2026-12-07',-0.30142,'Microsoft Stock Just Had Its Worst Week Since 2020 While the Market Barely Moved. History Says What Usually Comes Next.','https://www.fool.com/investing/2026/12/07/microsoft-stock-just-had-its-worst-week-since-2020-while-the-market-barely-moved-history-says-what-usually-comes-next/',40),(5,'financialcontent','\nMaterials was Schwab clientsâ€™ only net-bought sector in November as clients trimmed mega-cap technology stocks\n\n\nKey Takeaways:\n\n\n\nThe Schwab Trading Activity Indexâ„¢ (STAX) decreased to 56.00 in Nove...','2026-12-07',0.19922,'Schwab Trading Activity Indexâ„¢: STAX Score Declines Sharply in November Amid Investor Caution','https://www.financialcontent.com/article/bizwire-2026-12-7-schwab-trading-activity-index-stax-score-declines-sharply-in-november-amid-investor-caution',4);
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -456,4 +457,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-07  9:09:45
+-- Dump completed on 2026-12-08 11:26:05
