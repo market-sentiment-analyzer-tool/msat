@@ -385,6 +385,7 @@ efa8e653-fbf4-11f0-aec6-22d34be46de2:1-68,
 f015f53a-e716-11f1-bf0e-5e18fe8779a8:1-47,
 f0b09636-c5b7-11f0-9ac8-966ddae600bc:1-63,
 f0bcfac1-c4ee-11f0-bcfd-d21fd7890440:1-65,
+f143930f-f3c8-11f1-9a93-76357b867951:1-44,
 f1aed640-41f0-11f1-8631-3a54dc72984a:1-54,
 f2f0fd99-5be1-11f1-92e7-ce6303e0cb33:1-60,
 f32a151a-62f9-11f1-9424-26f67c7f5820:1-55,
@@ -434,7 +435,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -443,7 +444,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
 
 LOCK TABLES `NEWS_MSFT_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'sarah sidlow','Accenture serves about 75% of the Fortune Global 100, while Microsoft turned roughly 41.2% of its sales into net income. These stocks are two very different ways to profit from AI spending.\nBy Sarah S...','2026-12-07',0.80028,'Accenture vs. Microsoft: Which Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/07/accenture-vs-microsoft-which-stock-is-a-better-buy-for-2027/',4),(2,'robert izquierdo','Two AI-focused enterprise software names with very different balance sheets and profit margins, and the valuation gap may matter more than the headlines suggest.\nBy Robert Izquierdo â€“ Updated Dec 7, 2...','2026-12-07',0.84976,'International Business Machines vs. ServiceNow: Which Tech Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/07/international-business-machines-vs-servicenow-which-tech-stock-is-a-better-buy-for-2027/',4),(3,'rebecca mezistrano','Please enable JS and disable any ad blocker...','2026-12-07',0.40084,'This AI dip is a buying opportunity: 5 stocks to own','https://www.thestreet.com/video/this-ai-dip-is-a-buying-opportunity-5-stock-to-own',4),(4,'daniel sparks','The broad market barely moved while the software giant dropped, and that fact has mattered before.\nBy Daniel Sparks â€“ Dec 7, 2026 at 12:41PM EST\n10 stocks we like better than Microsoft â€º\nShares of Mic...','2026-12-07',-0.30142,'Microsoft Stock Just Had Its Worst Week Since 2020 While the Market Barely Moved. History Says What Usually Comes Next.','https://www.fool.com/investing/2026/12/07/microsoft-stock-just-had-its-worst-week-since-2020-while-the-market-barely-moved-history-says-what-usually-comes-next/',40),(5,'financialcontent','\nMaterials was Schwab clientsâ€™ only net-bought sector in November as clients trimmed mega-cap technology stocks\n\n\nKey Takeaways:\n\n\n\nThe Schwab Trading Activity Indexâ„¢ (STAX) decreased to 56.00 in Nove...','2026-12-07',0.19922,'Schwab Trading Activity Indexâ„¢: STAX Score Declines Sharply in November Amid Investor Caution','https://www.financialcontent.com/article/bizwire-2026-12-7-schwab-trading-activity-index-stax-score-declines-sharply-in-november-amid-investor-caution',4);
+INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'yahoo finance video','...','2026-12-08',0.46872,'Big Tech needs to distribute responsibility of AI safety: Microsoft president','https://ca.finance.yahoo.com/video/big-tech-needs-distribute-responsibility-223000193.html',20),(2,'yahoo finance','...','2026-12-08',0.272,'AI Is Finding Security Flaws. Who Decides What the Public Gets to Know?','https://ca.finance.yahoo.com/video/ai-is-finding-security-flaws-who-decides-what-the-public-gets-to-know-220907093.html',2),(3,'martin smith','Home Â» Business Â» Stock Market Today Update â€“ December 8, 2026, 4:30 PM ET\nST. LOUIS, MO â€” December 8, 2026 â€” STL.News â€” The Stock Market Today Update for 4:30 p.m. ET finds U.S. large-cap equities fi...','2026-12-08',0.17808,'Stock Market Today Update â€“ December 8, 2026, 4:30 PM ET','https://www.stl.news/stock-market-today-update-december-8-2026-430-pm-et/',4),(4,'zerohedge','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-08',0.55546,'Stocks gain and bonds flatten ahead of FOMC','https://www.bundle.app/en/finance/stocks-gain-and-bonds-flatten-ahead-of-fomc-209ACB66-7D6C-521A-BA54-9FE778FC84F4',4);
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -457,4 +458,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-08 11:26:05
+-- Dump completed on 2026-12-09 12:07:30

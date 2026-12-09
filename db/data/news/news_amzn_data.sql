@@ -385,6 +385,7 @@ efa8e653-fbf4-11f0-aec6-22d34be46de2:1-68,
 f015f53a-e716-11f1-bf0e-5e18fe8779a8:1-47,
 f0b09636-c5b7-11f0-9ac8-966ddae600bc:1-63,
 f0bcfac1-c4ee-11f0-bcfd-d21fd7890440:1-65,
+f143930f-f3c8-11f1-9a93-76357b867951:1-44,
 f1aed640-41f0-11f1-8631-3a54dc72984a:1-54,
 f2f0fd99-5be1-11f1-92e7-ce6303e0cb33:1-60,
 f32a151a-62f9-11f1-9424-26f67c7f5820:1-55,
@@ -434,7 +435,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -443,7 +444,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
 
 LOCK TABLES `NEWS_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'robert izquierdo','Two AI-focused enterprise software names with very different balance sheets and profit margins, and the valuation gap may matter more than the headlines suggest.\nBy Robert Izquierdo â€“ Updated Dec 7, 2...','2026-12-07',0.84976,'International Business Machines vs. ServiceNow: Which Tech Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/07/international-business-machines-vs-servicenow-which-tech-stock-is-a-better-buy-for-2027/',4),(2,'rebecca mezistrano','Please enable JS and disable any ad blocker...','2026-12-07',0.40084,'This AI dip is a buying opportunity: 5 stocks to own','https://www.thestreet.com/video/this-ai-dip-is-a-buying-opportunity-5-stock-to-own',4),(3,'robert izquierdo','Nebius posted revenue growth of over 500% year over year, while BigBear.ai carries almost no debt and has deep U.S. defense roots.\nBy Robert Izquierdo â€“ Updated Dec 7, 2026 at 2:37PM EST\n10 stocks we ...','2026-12-07',0.88708,'BigBear.ai vs. Nebius: Which Artificial Intelligence Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/07/bigbear-ai-vs-nebius-which-artificial-intelligence-stock-is-a-better-buy-for-2027/',4),(4,'stephan jacobs','...','2026-12-07',0,'Retail Stocks To Consider â€“ December 7th','https://www.thelincolnianonline.com/2026/12/07/retail-stocks-to-consider-december-7th.html',2),(5,'aaron mcdade','...','2026-12-07',0,'Blue Origin raises $10B at valuation north of $140B in first outside funding round','https://ca.finance.yahoo.com/news/blue-origin-raises-10b-at-valuation-north-of-140b-in-first-outside-funding-round-170146341.html',2),(6,'geoffrey seiler','Tepper was adding to his holdings in Micron and Space Exploration Technologies in Q3.\nBy Geoffrey Seiler â€“ Dec 7, 2026 at 11:15AM EST\n10 stocks we like better than Micron Technology â€º\nBillionaire hedg...','2026-12-07',0.19978,'Billionaire David Tepper Has Nearly 50% of His Portfolio in 4 AI Stocks, but Heâ€™s Only Been Adding to 2','https://www.fool.com/investing/2026/12/07/billionaire-david-tepper-has-nearly-50-of-his-portfolio-in-4-ai-stocks-but-he-s-only-been-adding-to-2/',4);
+INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'marketbeat','Amazon.com, Inc. (NASDAQ:AMZN - Get Free Report) shares shot up 1.6% during trading on Tuesday after TD Cowen raised their price target on the stock from $340.00 to $360.00. TD Cowen currently has a b...','2026-12-08',0.69992,'Amazon.com (NASDAQ:AMZN) Shares Up 1.6% Following Analyst Upgrade','https://www.marketbeat.com/instant-alerts/price-amazoncom-nasdaq-amzn-shares-up-16-following-analyst-upgrade-2026-12-08/',4),(2,'zerohedge','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-08',0.55546,'Stocks gain and bonds flatten ahead of FOMC','https://www.bundle.app/en/finance/stocks-gain-and-bonds-flatten-ahead-of-fomc-209ACB66-7D6C-521A-BA54-9FE778FC84F4',4),(3,'brian sozzi','...','2026-12-08',0,'The next big trade may have nothing to do with AI','https://ca.finance.yahoo.com/news/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html',2);
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -457,4 +458,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-08 11:26:04
+-- Dump completed on 2026-12-09 12:07:30
