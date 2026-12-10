@@ -232,6 +232,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 8d927fab-ca6f-11f0-be0e-decd01ef5402:1-64,
 8ff4021e-06fb-11f1-a376-dec5e39c2bff:1-63,
 9080b05f-782c-11f1-b2a4-ea2b35b245d6:1-64,
+90a7c380-f4aa-11f1-94e9-863d06ce602d:1-42,
 90e6d639-030b-11f1-b2ae-fee297079612:1-61,
 912bc4bd-cb7d-11f1-bd4f-5289114d50a8:1-58,
 916d1696-ab45-11f1-a0f3-167d06d20d95:1-53,
@@ -435,7 +436,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -444,7 +445,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
 
 LOCK TABLES `NEWS_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'marketbeat','Amazon.com, Inc. (NASDAQ:AMZN - Get Free Report) shares shot up 1.6% during trading on Tuesday after TD Cowen raised their price target on the stock from $340.00 to $360.00. TD Cowen currently has a b...','2026-12-08',0.69992,'Amazon.com (NASDAQ:AMZN) Shares Up 1.6% Following Analyst Upgrade','https://www.marketbeat.com/instant-alerts/price-amazoncom-nasdaq-amzn-shares-up-16-following-analyst-upgrade-2026-12-08/',4),(2,'zerohedge','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-08',0.55546,'Stocks gain and bonds flatten ahead of FOMC','https://www.bundle.app/en/finance/stocks-gain-and-bonds-flatten-ahead-of-fomc-209ACB66-7D6C-521A-BA54-9FE778FC84F4',4),(3,'brian sozzi','...','2026-12-08',0,'The next big trade may have nothing to do with AI','https://ca.finance.yahoo.com/news/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html',2);
+INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'daniel sparks','The same week the tech giant showed off its next AI chip, it borrowed another $13 billion.\nBy Daniel Sparks â€“ Dec 9, 2026 at 7:42PM EST\n10 stocks we like better than Amazon â€º\nAmazon (AMZN +0.12%) had ...','2026-12-10',0.7089,'Is Amazon Stock a Buy After AWS re:Invent?','https://www.fool.com/investing/2026/12/09/is-amazon-stock-a-buy-after-aws-re-invent/',40),(2,'opeyemi babalola','Please enable JS and disable any ad blocker...','2026-12-09',0.043,'Tech giant that warned about your passwords now sells the fix','https://www.thestreet.com/technology/ibm-aws-quantum-encryption-fix',4),(3,'eric sprague','...','2026-12-09',0.43384,'Amazon Keeps Making Progress With Trainium','https://seekingalpha.com/article/4976471-amazon-keeps-making-progress-with-trainium',40),(4,'sara appino','Nu is adding customers fast, but more of its borrowers are falling behind on payments. S&P Global is a steady moneymaker, but its sales are growing slowly.\nBy Sara Appino â€“ Updated Dec 9, 2026 at 1:50...','2026-12-09',0.80038,'Nu vs. S&P Global: Which Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/09/nu-vs-sp-global-which-stock-is-a-better-buy-for-2027/',4);
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -458,4 +459,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-09 12:07:30
+-- Dump completed on 2026-12-10 15:02:36

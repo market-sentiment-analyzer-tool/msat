@@ -232,6 +232,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 8d927fab-ca6f-11f0-be0e-decd01ef5402:1-64,
 8ff4021e-06fb-11f1-a376-dec5e39c2bff:1-63,
 9080b05f-782c-11f1-b2a4-ea2b35b245d6:1-64,
+90a7c380-f4aa-11f1-94e9-863d06ce602d:1-42,
 90e6d639-030b-11f1-b2ae-fee297079612:1-61,
 912bc4bd-cb7d-11f1-bd4f-5289114d50a8:1-58,
 916d1696-ab45-11f1-a0f3-167d06d20d95:1-53,
@@ -435,7 +436,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -444,7 +445,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'adam spatacco','With the quantum computing market projected to reach $71 billion by next decade, three artificial intelligence (AI) stocks offer a compelling combination of established leadership and long-term upside...','2026-12-08',0.63354,'3 Quantum Computing Stocks to Buy With $3,000 for 2027','https://www.fool.com/investing/2026/12/08/3-quantum-computing-stocks-to-buy-with-usd3-000-for-2027/',4),(2,'rani molla','...','2026-12-08',0,'Americans are increasingly getting their news from AI chatbots','https://ca.finance.yahoo.com/news/americans-are-increasingly-getting-their-news-from-ai-chatbots-141424198.html',2),(3,'quant galore','In recent years, the word â€œarbitrageâ€ has been thrown around more and more, especially after the rise of cryptocurrencies. But most times, it is used incorrectly and describes strategies with far grea...','2026-12-08',0.19974,'Dual-Class Arbitrage is a Literal Cash Cow. â€” DataDrivenInvestor','https://www.datadriveninvestor.com/articles/dual-class-arbitrage-is-a-literal-cash-cow',4),(4,'rebecca mezistrano','Please enable JS and disable any ad blocker...','2026-12-07',0.40084,'This AI dip is a buying opportunity: 5 stocks to own','https://www.thestreet.com/video/this-ai-dip-is-a-buying-opportunity-5-stock-to-own',4),(5,'will healy','One mega-tech AI stock has started to attract capital as selling in the other continues.\nBy Will Healy â€“ Dec 7, 2026 at 12:00PM EST\n10 stocks we like better than Apple â€º\nAs 2027 draws near, the artifi...','2026-12-07',-0.16724,'Apple vs. Alphabet: Billionaires Are Buying One and Selling the Other Ahead of 2027','https://www.fool.com/investing/2026/12/07/apple-vs-alphabet-billionaires-are-buying-one-and-selling-the-other-ahead-of-2027/',4);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'jared blikre','...','2026-12-09',-0.04128,'Google says 13 quantum computers could break a bitcoin key in 21 seconds â€” the trick is when those machines will exist','https://ca.finance.yahoo.com/news/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html',20),(2,'adam levy','Another big step up in AI spending is coming in 2027.\nBy Adam Levy â€“ Dec 9, 2026 at 7:31AM EST\n10 stocks we like better than Alphabet â€º\nDespite potential headwinds, hyperscalers still plan to push ful...','2026-12-09',0.53702,'Hyperscalers Will Spend $2.4 Trillion on AI Compute in 2027 and 2028. The Opportunity Is Even Bigger.','https://www.fool.com/investing/2026/12/09/hyperscalers-will-spend-24-trillion-on-ai-compute-the-opportunity-is-even-bigger/',4),(3,'micah zimmerman','Broadcomâ€™s business kept growing while its stock lost nearly a third of its value, and I think 2027 will decide whether that gap was a gift or a warning.\nBy Micah Zimmerman â€“ Dec 9, 2026 at 4:45AM EST...','2026-12-09',0.3021,'Broadcom Is Down Around 30% From Its High. Is It a Buy for 2027?','https://www.fool.com/investing/2026/12/09/broadcom-is-down-around-30-from-its-high-is-it-a-buy-for-2027/',4);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -458,4 +459,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-09 12:07:30
+-- Dump completed on 2026-12-10 15:02:36
