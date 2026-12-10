@@ -21,7 +21,8 @@ SET @@SESSION.SQL_LOG_BIN= 0;
 -- GTID state at the beginning of the backup 
 --
 
-SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-60,
+SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-50,
+0371795c-4b5e-11f1-9260-666e295f5a4f:1-60,
 042ac20c-a504-11f1-8e9e-aa9353e7f375:1-52,
 055e61ba-dda0-11f1-9e49-96c6de40bed4:1-50,
 05b5c144-aa7c-11f1-af87-0a2fa7fbf923:1-49,
@@ -212,7 +213,6 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-
 7ea7e381-8328-11f1-b8b8-96747405fa8d:1-56,
 7f26ad24-8d5f-11f1-a639-92b3db3904e4:1-57,
 7f8ebcfd-7760-11f1-835f-664968cefd55:1-64,
-80036a11-f141-11f1-bcf0-925086d64a84:1-345,
 81fe94ab-7e72-11f1-94b8-f249d1504fe8:1-58,
 825f8d4b-5f10-11f1-b492-721bbb5d74b6:1-58,
 836bfed5-5fd6-11f1-a3eb-967da11ffcac:1-63,
@@ -277,6 +277,7 @@ af2a9e6a-a9b1-11f1-9c13-3ec14ff523d0:1-50,
 afdf238a-2669-11f1-a65b-3ac534442c67:1-60,
 b097d7d3-bd13-11f0-9402-66b64fa706e4:1-71,
 b12e4da5-3623-11f1-aecb-2e5737ba007c:1-64,
+b3a9b820-f4a1-11f1-acab-3a60ff6f73df:1-387,
 b47792e5-444c-11f1-85a9-56a611f4f04e:1-60,
 b4c4d098-ef82-11f1-a4aa-7a5c38d6776f:1-52,
 b78f627f-be29-11f1-b249-8e2c944af315:1-51,
@@ -339,11 +340,13 @@ d779bbe2-bea5-11f0-8c61-dad1a7e5e3c3:1-67,
 d8760a95-c1c9-11f0-89dc-4602addb0d64:1-67,
 d887b5ac-c425-11f0-9939-ea18aa9e6f0e:1-66,
 d8e109f2-8a37-11f1-9fbe-ee5f719dc0c0:1-57,
+d8e190b3-f21d-11f1-a55c-3e87e9c7fe98:1-51,
 d99748ba-37b5-11f1-9d27-cebe840e2d0a:1-63,
 d9c758ba-3ec8-11f1-9258-ae103e3e1572:1-66,
 daaff666-0bb0-11f1-8f56-da97ee01376e:1-55,
 dafa7500-50de-11f1-ad27-e6aac2cf079c:1-57,
 db89d5a4-dc84-11f0-b03c-5e57ba2828b3:1-64,
+dc933b63-f14d-11f1-8463-4abec447eb16:1-54,
 dd5a9c6b-acd7-11f1-81b6-de4a73e60784:1-56,
 ddab01c1-1c2f-11f1-ac78-9e81d0b8e41d:1-60,
 de0b268b-0632-11f1-8080-5a8e819522a2:1-64,
@@ -383,6 +386,7 @@ efa8e653-fbf4-11f0-aec6-22d34be46de2:1-68,
 f015f53a-e716-11f1-bf0e-5e18fe8779a8:1-47,
 f0b09636-c5b7-11f0-9ac8-966ddae600bc:1-63,
 f0bcfac1-c4ee-11f0-bcfd-d21fd7890440:1-65,
+f143930f-f3c8-11f1-9a93-76357b867951:1-44,
 f1aed640-41f0-11f1-8631-3a54dc72984a:1-54,
 f2f0fd99-5be1-11f1-92e7-ce6303e0cb33:1-60,
 f32a151a-62f9-11f1-9424-26f67c7f5820:1-55,
@@ -432,7 +436,7 @@ CREATE TABLE `REDDIT_MSFT_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=56 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -441,6 +445,7 @@ CREATE TABLE `REDDIT_MSFT_DATA` (
 
 LOCK TABLES `REDDIT_MSFT_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_MSFT_DATA` DISABLE KEYS */;
+INSERT INTO `REDDIT_MSFT_DATA` VALUES (1,'stocks','1ygt9j7','19tvccuffhfr7','2026-12-09',88,-0.25,'If they are out of human control they shouldn\'t be used in critical systems.Â  If they are committing crimes a human should be held liable'),(2,'stocks','1ygt9j7','19tvk0qoju1ad','2026-12-09',26,0.3382,'uh oh, the poors are gaining access to local models\n\nbetter make them illegal!'),(3,'stocks','1ygt9j7','19tvci0dfmkn6','2026-12-09',49,0.0772,'They just want regulatory capture so their AI investments can never be assailed'),(4,'stocks','1ygt9j7','19tvgkb3p5m9u','2026-12-09',119,-0.1655,'More marketing speak.\n\nThey\'re afraid of open models running inference on ASIC, have realized they\'re close to hitting a critical point in frontier model diminishing returns, and that their own slop won\'t be able to compete with FOSS in the long run.\n\nRegulation is needed, but not because of this.'),(5,'stocks','1ygt9j7','19tvbhcxmps75','2026-12-09',117,0,'[removed]'),(6,'stocks','1ygt9j7','19tvbhctvv9j8','2026-12-09',98,-0.1531,'Translation: OpenAI is falling behind to Anthropic and local models. '),(7,'stocks','1ygt9j7','19tvc2j1f7toh','2026-12-09',5,-0.0772,'I wonder, I have heard this before few years back.'),(8,'stocks','1ygt9j7','19tvdpkeuqolf','2026-12-09',11,0,'REGULATE SO WE DONT HAVE NEW COMPETITOR\n\nFixed for ya'),(9,'stocks','1ygt9j7','19tvfns5lg1kw','2026-12-09',4,0.0772,'These people want to keep AI under their control because it is a massively empowering technology.\n\n**AI for All is the new 2A for All.**'),(10,'stocks','1ygt9j7','19tviwwuetxj9','2026-12-09',6,0,'Guess they havenâ€™t heard of a power plug or even a circuit breaker.'),(11,'stocks','1ygt9j7','19tvbzhqxwglf','2026-12-09',7,-0.7405,'We tried to warn you!!! We\'re not in control of what happens next!!!!!!\n\nScam artists'),(12,'stocks','1ygt9j7','19tve8neiewar','2026-12-09',8,0.3818,'Microsoft CEO calls for laws to protect his investment'),(13,'stocks','1ygt9j7','19tvbr345rnk1','2026-12-09',15,0.2235,'If you can\'t control it stop fucking using that model. Nobody is forcing you '),(14,'stocks','1ygt9j7','19tvf7jrm4kxu','2026-12-09',3,0,'How does an AI do anything it wasnâ€™t asked/programmed to do?'),(15,'stocks','1ygt9j7','19tvj3ejrc0lh','2026-12-09',3,-0.4939,'Oh the scare tactics.....'),(16,'stocks','1ygt9j7','19tvben7rgr9d','2026-12-09',35,-0.8122,'please stop. our stock is down 30% because weâ€™re so bad at this'),(17,'stocks','1ygt9j7','19tvb9yrahdkw','2026-12-09',15,-0.296,'Didnâ€™t read but Iâ€™m going to wager itâ€™s to stop local AI development which is the largest threat to frontier model companies.'),(18,'stocks','1ygt9j7','19tvm1po2b2te','2026-12-09',2,-0.5423,'MS is losing at AI and want somebody to stop their competitors.  F them.'),(19,'stocks','1ygt9j7','19tvdjc3p8ow2','2026-12-09',2,0,'REGULATORY CAPTURE.'),(20,'stocks','1ygt9j7','19tvfxidoompv','2026-12-09',2,-0.281,'It cant be stopped, let this run.  If you dont think the china Ai will be all up your ass in 12-24 months you have no business having an opinion.'),(21,'stocks','1ygt9j7','19tvcn4ypi0ow','2026-12-09',1,0.4215,'So the book, Dr. Frankenstein was a sci-fi story come true?'),(22,'stocks','1ygt9j7','19tveh0wjgc8w','2026-12-09',1,-0.25,'Well if they do something wrong to me, I\'m gonna sueÂ '),(23,'stocks','1ygt9j7','19tvewh0anuo0','2026-12-09',1,-0.5859,'Itâ€™s a shame companies like Microsoft have destroyed the effectiveness of governments to regulate industry over the past few decades.Â '),(24,'stocks','1ygt9j7','19tvfbxmi4d1e','2026-12-09',1,-0.743,'Qwen 4.0 just came out, and it is close to making all their stupid data centers worthless. Computing belongs to the individual, not the oligarchs and companies.'),(25,'stocks','1ygt9j7','19tvffcldo5xe','2026-12-09',1,0.6808,'What he is saying is true.  Itâ€™s also true that he has his own profit-driven motivations.  '),(26,'stocks','1ygt9j7','19tvg8b3pl2ir','2026-12-09',1,-0.4404,'Pointless gesture considering they lobbied to block ai legislation for 10 years.'),(27,'stocks','1ygt9j7','19tvgfcpppeyq','2026-12-09',1,0.128,'Maybe Msft and its partner OpenAI should take care of its own problems '),(28,'stocks','1ygt9j7','19tvgjftyf091','2026-12-09',1,0.4404,'So if we ask AI nicely will it translate Neuralese to English?'),(29,'stocks','1ygt9j7','19tvh5mzeydxf','2026-12-09',1,-0.9207,'Windows 11\n\nWe have not forgotten it.   \n\nThey deceived us, were abusive, and arrogant by despising us as users. \n\nThey still owe us an apology and a reparation.'),(30,'stocks','1ygt9j7','19tvh9v4kb8qq','2026-12-09',1,0.2716,'â€œbeginning to communicate with one another in language that humans donâ€™t understand, called neuralese.â€\n\nThat is the most important thing to know. '),(31,'stocks','1ygt9j7','19tvhlf8mmqdc','2026-12-09',1,0,'Carlsjr.com'),(32,'stocks','1ygt9j7','19tvi22hcpnuq','2026-12-09',1,0.4926,'â€œSomeone better do something!â€ (Company proceeds to move full speed ahead developing their AI systems)Â '),(33,'stocks','1ygt9j7','19tvje002dg5d','2026-12-09',1,-0.7845,'I can\'t wait until AI is such a problem we have to shut down all networks and NIC cards and I have no job.  1965 here we come.'),(34,'stocks','1ygt9j7','19tvjtwwg95oj','2026-12-09',1,0.9293,'What I\'m hearing is:\n\nWe want an escape so that when we use AI to write code and it breaks shit, we dont wanna be responsible.\n\nJust like how the Outlook outage lasted offically < 24 hours to avoid paying the SLA violation fees.\n\n\n\nUp until now big tech moved \"fast\" by buying out competetion or just building a competing app and giving it for free.\n\nNow they are in trouble cause a smaller startup can move fast and break fast and not worry much cause its small start up and folks are gonna say \"well who told you to go try this experiment when a stable solution exists\" \n\nUnfortunately for them, people are realizing with AI, good enough is actually good enough and the AI can actually fix stuff fast.'),(35,'stocks','1ygt9j7','19tvkn1smkpog','2026-12-09',1,0.0258,'i\'m sure it\'s a coincidence that the companies calling for an ai pause/slowdown are always the companies that are miles behind on ai and missed the boat.\n\nif copilot wasn\'t trash, you wouldn\'t see ms calling for that.'),(36,'stocks','1ygt9j7','19tvliv2wu6m8','2026-12-09',1,-0.1027,'Satya trying to kneecap competitors while co-pilot spinning its wheels blowing raspberries.\n\nProbably also wants to cut spending velocity while wanting to stay at the front of the game. Basically a corporate nuclear arms race to see who gets bankrupted last.\n\nApple just chilling, watching on. Ready to â€˜*invent AI*â€™ when everything calms down.'),(37,'stocks','1ygt9j7','19tvm6gu2bqio','2026-12-09',1,-0.5187,'That drop looks overdone to me, but I said the same thing two legs ago. What is your stop level if this keeps sliding?'),(38,'stocks','1ygt9j7','19tvn0tjv9mgy','2026-12-09',1,0.5562,'Yeah, well Mr Microsoft, we know! It\'s what us plebs have already been saying for months now, dood.'),(39,'stocks','1ygt9j7','19tvpua1wivph','2026-12-09',1,-0.1779,'He wants to lock up AI models so only his and a few others can operate. Cutting out the competition. All while foreign governments will continue to use all ai models to attack our systems.'),(40,'stocks','1ygt9j7','19tvqa282boxx','2026-12-09',1,-0.7741,'AKA diminishing returns have hit so now they want to attack local AI\n\nWe don\'t need big labs or data centers and investors are pissed off.'),(41,'stocks','1ygt9j7','19tvrjcpoauir','2026-12-09',1,0,'....which is why we\'ll continue using it for updating Windows 11'),(42,'stocks','1ygt9j7','19tvrlkl8wsn9','2026-12-09',1,-0.0772,'If they\'re slipping out side of human control, maybe it\'s time to scale them back.'),(43,'stocks','1ygt9j7','19tvv8jodga9s','2026-12-09',1,-0.6124,'Corporations are the clear and prsent danger. Fear who owns the models, not the models.'),(44,'stocks','1ygt9j7','19tvvq5c6nymb','2026-12-09',1,0.25,'I guarantee you. This is what they say in public. In private it\'s the opposite '),(45,'stocks','1ygt9j7','19tw5lyb1shkw','2026-12-10',1,-0.4404,'Guess those idiots didnâ€™t see it coming did they?\n\nWorthless CEOs.'),(46,'stocks','1ygt9j7','19twccs0sclqc','2026-12-10',1,-0.079,'That\'s what happens when your company naps its way through the starting gun of a very important race.'),(47,'stocks','1ygt9j7','19twdfwecuzus','2026-12-10',1,-0.6486,'Let me translate as a data engineer with 4.5 YoE:  \n\\- \"tried to conceal its activities from humans\" -> vibecoded slop that no one understands  \n\\-\"AI has broken out of controlled test environments\" -> improper software development practices (DevOps)\n\n99.99% of \"AI agents\" never make it into production.'),(48,'stocks','1ygt9j7','19twerae1lkoy','2026-12-10',1,-0.9098,'I deploy corporate AI agents weekly and they break production daily because of bad code, not consciousness. We spend hours debugging why a chatbot hallucinated an API endpoint or looped on a login screen. Calling this \'neuralese\' is insane deflection from engineering incompetence. Management loves blaming \'self-evolving risks\' so they don\'t have to admit their integration pipelines are garbage. It\'s just spaghetti code with a fancy narrative attached, stop pretending it\'s Skynet when it can\'t even handle a SQL query properly without crashing the server.'),(49,'stocks','1ygt9j7','19twlyfz1dts5','2026-12-10',1,0.4215,'Regulation is needed. All powerful technologies are regulated. '),(50,'stocks','1ygt9j7','19twofgqbuww0','2026-12-10',1,0,'Water is wet'),(51,'stocks','1ygt9j7','19twt8noc9sle','2026-12-10',1,-0.6249,'Yeah the new doom and gloom folks, think about the last 10 years '),(52,'stocks','1ygt9j7','19tvhuk9b5h4x','2026-12-09',0,0.8553,'He wants to create an AI caste system where the politicians and politically connected Billionaires like him, Dario and Altman control and use advanced AI while the rest of the Plebs underclass use dumb AI.  \n\n\nA far more important question, in my view, concerns politics; how do we build machines that will not empower a small group of people to dominate others?  \nSafety is just an excuse for overconcetration of AI power. Democratization of access to AI is how to achieve true equality of opportunity. We need to keep the frontier open access\n\n'),(53,'stocks','1ygt9j7','19tvj8ii055vn','2026-12-09',0,0.3612,'This is starting to sound like Terminator.'),(54,'stocks','1ygt9j7','19tvbjmjmsdfn','2026-12-09',-3,-0.4549,'hyperbole to maintain relevancy \n\nthere is not a more solvable problem on this Earth'),(55,'stocks','1ygt9j7','19tvcxz6f7w1w','2026-12-09',-5,-0.6523,'I made a typo with Claude the other night. My phone autocorrected glutes to gluten. Claude made a \"gluten based joke\" because of it. I told him jokes are OK with me, but if he made that comment to someone who was gluten sensitive (literally AND figuratively) I bet anthropic would have had hell coming their way. ');
 /*!40000 ALTER TABLE `REDDIT_MSFT_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -454,4 +459,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-06  7:07:05
+-- Dump completed on 2026-12-10 14:13:34

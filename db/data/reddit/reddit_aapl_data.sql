@@ -21,7 +21,8 @@ SET @@SESSION.SQL_LOG_BIN= 0;
 -- GTID state at the beginning of the backup 
 --
 
-SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-60,
+SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-50,
+0371795c-4b5e-11f1-9260-666e295f5a4f:1-60,
 042ac20c-a504-11f1-8e9e-aa9353e7f375:1-52,
 055e61ba-dda0-11f1-9e49-96c6de40bed4:1-50,
 05b5c144-aa7c-11f1-af87-0a2fa7fbf923:1-49,
@@ -212,7 +213,6 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '0371795c-4b5e-11f1-9260-666e295f5a4f:1-
 7ea7e381-8328-11f1-b8b8-96747405fa8d:1-56,
 7f26ad24-8d5f-11f1-a639-92b3db3904e4:1-57,
 7f8ebcfd-7760-11f1-835f-664968cefd55:1-64,
-80036a11-f141-11f1-bcf0-925086d64a84:1-345,
 81fe94ab-7e72-11f1-94b8-f249d1504fe8:1-58,
 825f8d4b-5f10-11f1-b492-721bbb5d74b6:1-58,
 836bfed5-5fd6-11f1-a3eb-967da11ffcac:1-63,
@@ -277,6 +277,7 @@ af2a9e6a-a9b1-11f1-9c13-3ec14ff523d0:1-50,
 afdf238a-2669-11f1-a65b-3ac534442c67:1-60,
 b097d7d3-bd13-11f0-9402-66b64fa706e4:1-71,
 b12e4da5-3623-11f1-aecb-2e5737ba007c:1-64,
+b3a9b820-f4a1-11f1-acab-3a60ff6f73df:1-387,
 b47792e5-444c-11f1-85a9-56a611f4f04e:1-60,
 b4c4d098-ef82-11f1-a4aa-7a5c38d6776f:1-52,
 b78f627f-be29-11f1-b249-8e2c944af315:1-51,
@@ -339,11 +340,13 @@ d779bbe2-bea5-11f0-8c61-dad1a7e5e3c3:1-67,
 d8760a95-c1c9-11f0-89dc-4602addb0d64:1-67,
 d887b5ac-c425-11f0-9939-ea18aa9e6f0e:1-66,
 d8e109f2-8a37-11f1-9fbe-ee5f719dc0c0:1-57,
+d8e190b3-f21d-11f1-a55c-3e87e9c7fe98:1-51,
 d99748ba-37b5-11f1-9d27-cebe840e2d0a:1-63,
 d9c758ba-3ec8-11f1-9258-ae103e3e1572:1-66,
 daaff666-0bb0-11f1-8f56-da97ee01376e:1-55,
 dafa7500-50de-11f1-ad27-e6aac2cf079c:1-57,
 db89d5a4-dc84-11f0-b03c-5e57ba2828b3:1-64,
+dc933b63-f14d-11f1-8463-4abec447eb16:1-54,
 dd5a9c6b-acd7-11f1-81b6-de4a73e60784:1-56,
 ddab01c1-1c2f-11f1-ac78-9e81d0b8e41d:1-60,
 de0b268b-0632-11f1-8080-5a8e819522a2:1-64,
@@ -383,6 +386,7 @@ efa8e653-fbf4-11f0-aec6-22d34be46de2:1-68,
 f015f53a-e716-11f1-bf0e-5e18fe8779a8:1-47,
 f0b09636-c5b7-11f0-9ac8-966ddae600bc:1-63,
 f0bcfac1-c4ee-11f0-bcfd-d21fd7890440:1-65,
+f143930f-f3c8-11f1-9a93-76357b867951:1-44,
 f1aed640-41f0-11f1-8631-3a54dc72984a:1-54,
 f2f0fd99-5be1-11f1-92e7-ce6303e0cb33:1-60,
 f32a151a-62f9-11f1-9424-26f67c7f5820:1-55,
@@ -432,7 +436,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=12 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -441,6 +445,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
 
 LOCK TABLES `REDDIT_AAPL_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` DISABLE KEYS */;
+INSERT INTO `REDDIT_AAPL_DATA` VALUES (1,'AAPL','1ygvkv8','19tvlpkloemjm','2026-12-09',12,0.8658,'Simply put, the PE reflects how much the market values a company and what it has to offer.\n\nThe PE is 39 because at this point in time people want their money invested in a company that is consistent and has reliable earnings.  There are usually minimal surprises in Appleâ€™s earnings.  5 years ago that wasnâ€™t as valuable.  People wanted shock blowout earnings.  Nowadays with the volatility of the AI trade and uncertainty of how anyoneâ€™s going to make money from AI, as well as the uncertainty of whoâ€™s going to dominate it, Appleâ€™s predictability is now valuable.  The shocks seem to be more on how much companies have spent on AI (case in point: GOOG).  On the contrary Apple spent a bit of pocket change on AI.  And then, Apple consistently buys back 1.7-2% of its stock every year on top of a 0.31% dividend yield.  In an uncertain market, cash is king.  And Apple is a cash printing machine.'),(2,'AAPL','1ygvkv8','19tvncteq1v37','2026-12-09',4,0,'If Walmart and Costco both trade at a 50x all bets are on the table'),(3,'AAPL','1ygvkv8','19tvnw7ezcp7l','2026-12-09',2,0.3182,'For me personally around 50. Which I think we will hit until 2030 for sure.'),(4,'AAPL','1ygvkv8','19tw37rsagkgz','2026-12-10',2,0,'Wait until u see the PEs of the other megcap techs when their AI revenues shrink'),(5,'AAPL','1ygvkv8','19tw2w5h7up41','2026-12-10',2,0.8271,'You hold Apple until you need the money. \n\nYou donâ€™t sell it just because, you are just going to get taxed on realized gains. \n\nIf you want to buy individual stocks, buy something with a lower PE now instead. Like Microsoft. '),(6,'AAPL','1ygvkv8','19tvfhqjp56lg','2026-12-09',3,0,'what do you think of SpaceX and Tesla PE?'),(7,'AAPL','1ygvkv8','19tvi0j8rjwdc','2026-12-09',1,0,'200'),(8,'AAPL','1ygvkv8','19tvlci9sfe76','2026-12-09',1,0,'355Â '),(9,'AAPL','1ygvkv8','19tvu8faze6xv','2026-12-09',1,0,'NOW'),(10,'AAPL','1ygvkv8','19tw5s4z9xw2s','2026-12-10',1,-0.5574,'AAPL is overvalued af. I nee. To trim some'),(11,'AAPL','1ygvkv8','19tvfqox2e4rl','2026-12-09',1,-0.3818,'I got uncomfortable at 30.');
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -454,4 +459,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-06  7:07:04
+-- Dump completed on 2026-12-10 14:13:34
