@@ -216,6 +216,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 81fe94ab-7e72-11f1-94b8-f249d1504fe8:1-58,
 825f8d4b-5f10-11f1-b492-721bbb5d74b6:1-58,
 836bfed5-5fd6-11f1-a3eb-967da11ffcac:1-63,
+83e0c045-f56f-11f1-850a-16035c615394:1-392,
 848134d1-1068-11f1-bdc4-324e140e5083:1-61,
 84a34d88-ea42-11f1-9c86-e22a1ec28e9a:1-61,
 851aa780-8bc9-11f1-889a-a65ca6347c26:1-60,
@@ -232,6 +233,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 8d927fab-ca6f-11f0-be0e-decd01ef5402:1-64,
 8ff4021e-06fb-11f1-a376-dec5e39c2bff:1-63,
 9080b05f-782c-11f1-b2a4-ea2b35b245d6:1-64,
+90a7c380-f4aa-11f1-94e9-863d06ce602d:1-42,
 90e6d639-030b-11f1-b2ae-fee297079612:1-61,
 912bc4bd-cb7d-11f1-bd4f-5289114d50a8:1-58,
 916d1696-ab45-11f1-a0f3-167d06d20d95:1-53,
@@ -277,7 +279,6 @@ af2a9e6a-a9b1-11f1-9c13-3ec14ff523d0:1-50,
 afdf238a-2669-11f1-a65b-3ac534442c67:1-60,
 b097d7d3-bd13-11f0-9402-66b64fa706e4:1-71,
 b12e4da5-3623-11f1-aecb-2e5737ba007c:1-64,
-b3a9b820-f4a1-11f1-acab-3a60ff6f73df:1-387,
 b47792e5-444c-11f1-85a9-56a611f4f04e:1-60,
 b4c4d098-ef82-11f1-a4aa-7a5c38d6776f:1-52,
 b78f627f-be29-11f1-b249-8e2c944af315:1-51,
@@ -436,7 +437,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=12 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -445,7 +446,6 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
 
 LOCK TABLES `REDDIT_AAPL_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` DISABLE KEYS */;
-INSERT INTO `REDDIT_AAPL_DATA` VALUES (1,'AAPL','1ygvkv8','19tvlpkloemjm','2026-12-09',12,0.8658,'Simply put, the PE reflects how much the market values a company and what it has to offer.\n\nThe PE is 39 because at this point in time people want their money invested in a company that is consistent and has reliable earnings.  There are usually minimal surprises in Appleâ€™s earnings.  5 years ago that wasnâ€™t as valuable.  People wanted shock blowout earnings.  Nowadays with the volatility of the AI trade and uncertainty of how anyoneâ€™s going to make money from AI, as well as the uncertainty of whoâ€™s going to dominate it, Appleâ€™s predictability is now valuable.  The shocks seem to be more on how much companies have spent on AI (case in point: GOOG).  On the contrary Apple spent a bit of pocket change on AI.  And then, Apple consistently buys back 1.7-2% of its stock every year on top of a 0.31% dividend yield.  In an uncertain market, cash is king.  And Apple is a cash printing machine.'),(2,'AAPL','1ygvkv8','19tvncteq1v37','2026-12-09',4,0,'If Walmart and Costco both trade at a 50x all bets are on the table'),(3,'AAPL','1ygvkv8','19tvnw7ezcp7l','2026-12-09',2,0.3182,'For me personally around 50. Which I think we will hit until 2030 for sure.'),(4,'AAPL','1ygvkv8','19tw37rsagkgz','2026-12-10',2,0,'Wait until u see the PEs of the other megcap techs when their AI revenues shrink'),(5,'AAPL','1ygvkv8','19tw2w5h7up41','2026-12-10',2,0.8271,'You hold Apple until you need the money. \n\nYou donâ€™t sell it just because, you are just going to get taxed on realized gains. \n\nIf you want to buy individual stocks, buy something with a lower PE now instead. Like Microsoft. '),(6,'AAPL','1ygvkv8','19tvfhqjp56lg','2026-12-09',3,0,'what do you think of SpaceX and Tesla PE?'),(7,'AAPL','1ygvkv8','19tvi0j8rjwdc','2026-12-09',1,0,'200'),(8,'AAPL','1ygvkv8','19tvlci9sfe76','2026-12-09',1,0,'355Â '),(9,'AAPL','1ygvkv8','19tvu8faze6xv','2026-12-09',1,0,'NOW'),(10,'AAPL','1ygvkv8','19tw5s4z9xw2s','2026-12-10',1,-0.5574,'AAPL is overvalued af. I nee. To trim some'),(11,'AAPL','1ygvkv8','19tvfqox2e4rl','2026-12-09',1,-0.3818,'I got uncomfortable at 30.');
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -459,4 +459,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-10 14:13:34
+-- Dump completed on 2026-12-11 14:49:20

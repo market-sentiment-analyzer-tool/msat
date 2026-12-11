@@ -216,6 +216,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 81fe94ab-7e72-11f1-94b8-f249d1504fe8:1-58,
 825f8d4b-5f10-11f1-b492-721bbb5d74b6:1-58,
 836bfed5-5fd6-11f1-a3eb-967da11ffcac:1-63,
+83e0c045-f56f-11f1-850a-16035c615394:1-392,
 848134d1-1068-11f1-bdc4-324e140e5083:1-61,
 84a34d88-ea42-11f1-9c86-e22a1ec28e9a:1-61,
 851aa780-8bc9-11f1-889a-a65ca6347c26:1-60,
@@ -232,6 +233,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 8d927fab-ca6f-11f0-be0e-decd01ef5402:1-64,
 8ff4021e-06fb-11f1-a376-dec5e39c2bff:1-63,
 9080b05f-782c-11f1-b2a4-ea2b35b245d6:1-64,
+90a7c380-f4aa-11f1-94e9-863d06ce602d:1-42,
 90e6d639-030b-11f1-b2ae-fee297079612:1-61,
 912bc4bd-cb7d-11f1-bd4f-5289114d50a8:1-58,
 916d1696-ab45-11f1-a0f3-167d06d20d95:1-53,
@@ -277,7 +279,6 @@ af2a9e6a-a9b1-11f1-9c13-3ec14ff523d0:1-50,
 afdf238a-2669-11f1-a65b-3ac534442c67:1-60,
 b097d7d3-bd13-11f0-9402-66b64fa706e4:1-71,
 b12e4da5-3623-11f1-aecb-2e5737ba007c:1-64,
-b3a9b820-f4a1-11f1-acab-3a60ff6f73df:1-387,
 b47792e5-444c-11f1-85a9-56a611f4f04e:1-60,
 b4c4d098-ef82-11f1-a4aa-7a5c38d6776f:1-52,
 b78f627f-be29-11f1-b249-8e2c944af315:1-51,
@@ -436,7 +437,7 @@ CREATE TABLE `REDDIT_GOOG_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=28 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -445,6 +446,7 @@ CREATE TABLE `REDDIT_GOOG_DATA` (
 
 LOCK TABLES `REDDIT_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_GOOG_DATA` DISABLE KEYS */;
+INSERT INTO `REDDIT_GOOG_DATA` VALUES (1,'ValueInvesting','1yhos3a','19tx8ysk6k44k','2026-12-10',27,-0.2732,'How much should you DCA into GOOGL? It depends on your conviction and risk tollerence.   \nFor context -> 10% weight is the smallest position in my portfolio. '),(2,'ValueInvesting','1yhos3a','19txbdkxcfen8','2026-12-10',25,0.5423,'Buy the whole company '),(3,'ValueInvesting','1yhos3a','19tx8tbn9yvab','2026-12-10',18,0,'100%'),(4,'ValueInvesting','1yhos3a','19tx9s8d062u8','2026-12-10',7,0.3612,'You go deep and in 1 year thank yourself for itÂ '),(5,'ValueInvesting','1yhos3a','19txafiwcbkdf','2026-12-10',7,0.6597,'Rather this than holding semis dow 50%, be thankful mate'),(6,'ValueInvesting','1yhos3a','19tx8lt2unsv4','2026-12-10',7,0.7814,'I\'d stop now at 10% of your portfolio tbh\n\nGreat company will be worth more in a year, prolly even beat the index\n\nBut there\'s other down stocks that have good potential growth too, or just add to an ETF\n\nDon\'t over allocate bro'),(7,'ValueInvesting','1yhos3a','19txc49353js4','2026-12-10',2,0,'Ask the mirror instead of Reddit'),(8,'ValueInvesting','1yhos3a','19txhv8j528dd','2026-12-10',2,0.5423,'Buy GOOGN or GOOGM. Dividends and that will convert to GOOG in a few years. '),(9,'ValueInvesting','1yhos3a','19tx9afxkuwgz','2026-12-10',3,0.34,'is it worth selling MSFT and buy GOOG?\n\n'),(10,'ValueInvesting','1yhos3a','19tx8xc2ddmg4','2026-12-10',4,0.5423,'Buy more at $200'),(11,'ValueInvesting','1yhos3a','19tx9hzok6oyq','2026-12-10',1,-0.899,'I have 10% of my port in it but Im not dcaing anymore. Im dcaâ€™ing $smh, and buying puts as insurance on spy the next few days while volatility is still cheap. I bought insurance before the first dip to 10% happened and dcaâ€™ed heavier all the way down and sold the puts when rsi touched 20. Now im only down 2% from my highs.'),(12,'ValueInvesting','1yhos3a','19tygctj9erj9','2026-12-11',1,0,'You should analyse more and make a plan before doing more DCA '),(13,'ValueInvesting','1yhos3a','19txaoilfmode','2026-12-10',1,0.4215,'We are on a unique window of opportunity '),(14,'ValueInvesting','1yhos3a','19tx9p65tfkrp','2026-12-10',-2,-0.3859,'nothing, its a bear market and google is in stage 4 , one of the worst chart in the market , you should never avarage down in a downtrending stocks , only on dips in uptrending stocks'),(15,'ValueInvesting','1yhos3a','19tx9gbdi6rqc','2026-12-10',-2,-0.4767,'You have been wrong so far. Why is buying more the right decision?'),(16,'ValueInvesting','1yhos3a','19tx8ykj7b011','2026-12-10',-2,0.8225,'Great company but it seems inevitable that for the foreseeable future theyâ€™re going to rinse existing shareholders by issuing equity to pay for their buildout. People are (probably) spending less time on search as AI use grows. They just floated the idea of opening ad sales to 3rd parties. This thing is probably going to bleed for a while. I wouldnâ€™t buy until they announce a capex cut.'),(17,'ValueInvesting','1yhos3a','19txhhtizvobm','2026-12-10',-2,0,'I donâ€™t think you understand what DCA means'),(18,'ValueInvesting','1yhos3a','19txo7qbpux2a','2026-12-10',-2,-0.4249,'Off topic, mods please ban this. We are not here to hold someoneâ€™s hand and advise on their technical entry to an over-discussed non-value megacap. There are other places for this.'),(19,'ValueInvesting','1yhos3a','19txapb3y5hwi','2026-12-10',-4,-0.128,'Don\'t. Stock market is now officially OVER. It will be like Japan\'s stock market now. Sell everything and move on.'),(20,'ValueInvesting','1yi4xo1','19tyh6j801ups','2026-12-11',11,-0.856,'I think Berkshire sees three things in Alphabet:\n\n1. YouTube has a dominant moat. It is the best broadcaster currently and itâ€™s not close. They have a large cost advantage in that every other streaming service needs to pay much more for content like original shows, movies, and sports. YouTube has an inexpensive base of cheap content creation and the copycat like TikTok and Reels. YouTube has a 16% market share in TV viewing in the US and is 32% of all streaming viewing in the US. Berkshire has a lot of experience in broadcasting from their experience with Tom Murphy and Cap Cities.\n2. Google search is showing it has a dominant moat but people donâ€™t see it yet. The cost of a Google query is anywhere between 80% and 97.5% less cost than an OpenAI query. OpenAI is hemorrhaging money and its investors are starting to back away from continued financing. Anthropic isnâ€™t really a Google competitor, Anthropic is targeting Microsoft and was funded specifically by Google and Amazon for that purpose and to bankrupt OpenAI. Nothing says moat like a bankrupt competitor that spent billions trying to compete and failed. Silicon Valley will not throw money down that hole again.\n3. Berkshire needs to back a horse in AI in case it does reduce moats in businesses like Geico. So they have 2.5% of market cap backing Google and Anthropic through Google.'),(21,'ValueInvesting','1yi4xo1','19tyegbdrtosl','2026-12-11',5,0.3322,'Most investors, myself included, have no idea what we are doing. You\'re here to be entertained and not intellectually involved. Do not follow what I say here. In fact, you\'ll likely do better by inversing my picks. '),(22,'ValueInvesting','1yi4xo1','19ty86b68fjr7','2026-12-11',11,0.7906,'Whatâ€™s your point? IBM was clearly a good buy. His big mistake was obviously selling it. YoY appreciation assuming DRIP was 6,5% and 10% over the last ten years.'),(23,'ValueInvesting','1yi4xo1','19ty87986cj40','2026-12-11',8,-0.6486,'History will not repeat itself because Warren Buffet is dead.'),(24,'ValueInvesting','1yi4xo1','19ty850zvi7k1','2026-12-11',9,0,'A then it doubled, what do you mean?'),(25,'ValueInvesting','1yi4xo1','19tya8j5etepw','2026-12-11',2,0.5574,'Well...IBM delivered fantastic returns for those who held when buffett eventually sold'),(26,'ValueInvesting','1yi4xo1','19tyq80067iyq','2026-12-11',1,0.8074,'Gemini is as good or better than Claude in my experience. \n\nOwning google is like owning Anthropic if Anthropic also owned the biggest streaming company, cloud hosting, and advertising companies. '),(27,'ValueInvesting','1yi4xo1','19tyr39fs0udg','2026-12-11',1,-0.312,'not sure why everyone is being so dismissive.  Redditors don\'t like being proven wrong I guess lmao');
 /*!40000 ALTER TABLE `REDDIT_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -458,4 +460,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-10 14:13:34
+-- Dump completed on 2026-12-11 14:49:20
