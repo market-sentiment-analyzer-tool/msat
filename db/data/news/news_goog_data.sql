@@ -98,6 +98,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 2a174cc3-4383-11f1-97d2-324057c8b733:1-61,
 2a866ae9-6c65-11f1-a9b1-be9a04563dc5:1-70,
 2aa9f331-5caf-11f1-a31e-a2974bd019c5:1-67,
+2ab7d72c-f57b-11f1-a7af-46f500438e71:1-48,
 2d27479a-ba38-11f1-a6ea-2a44e01af733:1-46,
 2dc776de-bddd-11f0-a47d-926d1beadf6d:1-72,
 2f0ca21a-e6be-11f0-b29d-46e93190f4b1:1-66,
@@ -436,7 +437,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -445,7 +446,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'jared blikre','...','2026-12-09',-0.04128,'Google says 13 quantum computers could break a bitcoin key in 21 seconds â€” the trick is when those machines will exist','https://ca.finance.yahoo.com/news/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html',20),(2,'adam levy','Another big step up in AI spending is coming in 2027.\nBy Adam Levy â€“ Dec 9, 2026 at 7:31AM EST\n10 stocks we like better than Alphabet â€º\nDespite potential headwinds, hyperscalers still plan to push ful...','2026-12-09',0.53702,'Hyperscalers Will Spend $2.4 Trillion on AI Compute in 2027 and 2028. The Opportunity Is Even Bigger.','https://www.fool.com/investing/2026/12/09/hyperscalers-will-spend-24-trillion-on-ai-compute-the-opportunity-is-even-bigger/',4),(3,'micah zimmerman','Broadcomâ€™s business kept growing while its stock lost nearly a third of its value, and I think 2027 will decide whether that gap was a gift or a warning.\nBy Micah Zimmerman â€“ Dec 9, 2026 at 4:45AM EST...','2026-12-09',0.3021,'Broadcom Is Down Around 30% From Its High. Is It a Buy for 2027?','https://www.fool.com/investing/2026/12/09/broadcom-is-down-around-30-from-its-high-is-it-a-buy-for-2027/',4);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'yahoo finance','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-10',0.1341,'Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns','https://www.bundle.app/en/finance/stock-market-today-dow-falls-1500-points-sp-500-and-nasdaq-tank-as-fed-ai-angst-returns-B2220090-9A7F-5A4D-8C31-D0E5B86478C0',4),(2,'jared blikre','...','2026-12-09',-0.04128,'Google says 13 quantum computers could break a bitcoin key in 21 seconds â€” the trick is when those machines will exist','https://ca.finance.yahoo.com/news/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html',20);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -459,4 +460,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-10 15:02:36
+-- Dump completed on 2026-12-11 15:55:28
