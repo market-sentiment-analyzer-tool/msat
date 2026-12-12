@@ -30,6 +30,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 06023262-cc47-11f1-b548-aee6750b919c:1-58,
 063ee96c-bab8-11f0-846e-36fac19fdb38:1-68,
 070e4fec-dffa-11f1-a830-3e0d5149d30a:1-65,
+07222a07-f63e-11f1-bd7f-526dd4c73eda:1-42,
 0789b953-e786-11f0-8eed-829cad47bbbf:1-64,
 07ecdd7e-c085-11f1-9cc4-ceaf47f53326:1-62,
 09563136-a204-11f1-80ca-5eca850e79d9:1-61,
@@ -437,7 +438,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -446,7 +447,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'yahoo finance','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-10',0.1341,'Stock market today: Dow falls 1,500 points, S&P 500 and Nasdaq tank as Fed, AI angst returns','https://www.bundle.app/en/finance/stock-market-today-dow-falls-1500-points-sp-500-and-nasdaq-tank-as-fed-ai-angst-returns-B2220090-9A7F-5A4D-8C31-D0E5B86478C0',4),(2,'jared blikre','...','2026-12-09',-0.04128,'Google says 13 quantum computers could break a bitcoin key in 21 seconds â€” the trick is when those machines will exist','https://ca.finance.yahoo.com/news/google-says-13-quantum-computers-could-break-a-bitcoin-key-in-21-seconds--the-trick-is-when-those-machines-will-exist-165904910.html',20);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'marc guberti','Arista Networks serves the largest tech giants and looks poised to accelerate its growth in future quarters.\nBy Marc Guberti â€“ Dec 11, 2026 at 5:15PM EST\n10 stocks we like better than Arista Networks ...','2026-12-11',0.62122,'Arista Networks Offers Growth at a Reasonable Price','https://www.fool.com/investing/2026/12/11/arista-networks-offers-growth-at-a-reasonable-price/',4),(2,'daniel howley','...','2026-12-11',0.32152,'Google puts AI on your face with new smart glasses','https://ca.finance.yahoo.com/news/google-puts-ai-on-your-face-with-new-smart-glasses-161345647.html',20),(3,'prosper junior bakiny','Meta Platforms and Alphabet are down double digits from their highs, but both still look like long-term winners.\n\nBy Prosper Junior Bakiny â€“ Dec 11, 2026 at 10:25AM EST\n10 stocks we like better than M...','2026-12-11',0.87528,'2 Beaten-Down Magnificent Seven Stocks to Buy Ahead of 2027 and Hold for 10 Years','https://www.fool.com/investing/2026/12/11/2-beaten-down-magnificent-seven-stocks-to-buy-ahead-of-2027-and-hold-for-10-years/',4);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -460,4 +461,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-11 15:55:28
+-- Dump completed on 2026-12-12 15:10:25

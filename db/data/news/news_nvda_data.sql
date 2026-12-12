@@ -30,6 +30,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 06023262-cc47-11f1-b548-aee6750b919c:1-58,
 063ee96c-bab8-11f0-846e-36fac19fdb38:1-68,
 070e4fec-dffa-11f1-a830-3e0d5149d30a:1-65,
+07222a07-f63e-11f1-bd7f-526dd4c73eda:1-42,
 0789b953-e786-11f0-8eed-829cad47bbbf:1-64,
 07ecdd7e-c085-11f1-9cc4-ceaf47f53326:1-62,
 09563136-a204-11f1-80ca-5eca850e79d9:1-61,
@@ -446,7 +447,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
 
 LOCK TABLES `NEWS_NVDA_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'geoffrey seiler','SpaceX stock looks like the much better buy right now. \nBy Geoffrey Seiler â€“ Dec 10, 2026 at 10:01PM EST\n10 stocks we like better than Space Exploration Technologies â€º\nIn a surprising turn of events, ...','2026-12-11',0.63344,'As the Tesla-SpaceX Merger Talks End, Only One of the Stocks Is a Buy','https://www.fool.com/investing/2026/12/10/as-tesla-spacex-merger-talks-end-only-one-of-the-stocks-is-a-buy/',4),(2,'junaid altaf','Nebius Group (NASDAQ: NBIS) stock fell nearly 10% Thursday after Nvidia (NASDAQ: NVDA) warned of financing and infrastructure challenges facing AI cloud providers. The warning comes as Nebius plans $4...','2026-12-11',-0.07334,'Nebius Stock Slides as Nvidiaâ€™s AI Cloud Funding Warning Puts $40â€“45 Billion Spending Plan in Focus','https://abbonews.com/nebius-stock-slides-as-nvidias-ai-cloud-funding-warning-puts-40-45-billion-spending-plan-in-focus/',4),(3,'steve muchoki','...','2026-12-10',-0.32152,'Wells Fargo Issues a Cautiously Negative Sentiment For Nvidia Stock in 2027','https://coinpedia.org/news/wells-fargo-issues-a-cautiously-negative-sentiment-for-nvidia-stock-in-2027/',20),(4,'colin laidley','...','2026-12-10',0.2,'US Stocks Fall as Tech Selloff Spreads Across the Market','https://www.morningstar.com/markets/us-stocks-fall-tech-selloff-spreads-across-market',2),(5,'chris katje','This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i...','2026-12-10',0.48976,'Congresswoman Buys Magnificent 7 Stocks, Including Nvidia Before Jensen Huangâ€™s Resignation','https://www.benzinga.com/news/politics/26/12/64062888/congresswoman-buys-magnificent-7-stocks-including-nvidia-before-jensen-huangs-resignation',80);
+INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'moz farooque','Please enable JS and disable any ad blocker...','2026-12-12',0.41596,'Palantir CEO names two strongest AI stocks as Nvidia stock tumbles','https://www.thestreet.com/investing/stocks/karp-two-strongest-ai-stocks-palantir-anthropic-nvidia-tumbles',40),(2,'jayanthi gopalakrishnan','It was another eventful week in the stock market. Between the Fed meeting, November CPI data, and renewed concerns about AI infrastructure financing, there was plenty to chew on, which made for some c...','2026-12-12',0.11706,'NVIDIA and S&P 500 Face Critical Test: Are You Prepared?','https://articles.stockcharts.com/article/nvidia-and-s-p-500-face-critical-test-are-you-prepared/',40),(3,'michael walen','...','2026-12-12',0.2368,'NVIDIA (NASDAQ:NVDA) CFO Colette Kress Sells 7,451 Shares of Company Stock','https://www.themarketsdaily.com/2026/12/12/nvidia-nasdaqnvda-cfo-colette-kress-sells-7451-shares-of-company-stock.html',20),(4,'cision pr newswire','\n\n\n\nSearching for your content...\nIn-Language News\n\nContact Us\n\n\n 888-776-0942\n\nfrom 8 AM - 10 PM ET\n\n\n\n\n\nSearching for your content...\nDec 11, 2026, 17:56 ET\nShare this article\nNEW YORK, Dec. 11, 202...','2026-12-11',-0.23664,'NVDA Deadline: NVDA Investors with Losses in Excess of $100K Have Opportunity to Lead NVIDIA Corporation Securities Fraud Lawsuit','https://www.prnewswire.com/news-releases/nvda-deadline-nvda-investors-with-losses-in-excess-of-100k-have-opportunity-to-lead-nvidia-corporation-securities-fraud-lawsuit-302964889.html',40),(5,'jr research','...','2026-12-11',0.14232,'Super Micro: AI Bust That Many Feared Has Already Arrived','https://seekingalpha.com/article/4977245-supermicro-ai-bust-that-many-feared-has-already-arrived',4);
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -460,4 +461,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-11 15:55:28
+-- Dump completed on 2026-12-12 15:10:25
