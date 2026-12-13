@@ -30,6 +30,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 06023262-cc47-11f1-b548-aee6750b919c:1-58,
 063ee96c-bab8-11f0-846e-36fac19fdb38:1-68,
 070e4fec-dffa-11f1-a830-3e0d5149d30a:1-65,
+07222a07-f63e-11f1-bd7f-526dd4c73eda:1-42,
 0789b953-e786-11f0-8eed-829cad47bbbf:1-64,
 07ecdd7e-c085-11f1-9cc4-ceaf47f53326:1-62,
 09563136-a204-11f1-80ca-5eca850e79d9:1-61,
@@ -142,9 +143,9 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 4be56f4d-c101-11f0-8971-124eb79007ca:1-70,
 4db814b5-dbbb-11f0-af80-ae09ae153eea:1-67,
 4f39e10d-4f4e-11f1-bb3d-22fec7d8e07f:1-58,
-4fb0d356-f637-11f1-bd72-225b97b074e0:1-50,
 51b812ff-b259-11f1-b8d8-b6af04afae6e:1-53,
 5399e427-dd4b-11f0-a314-b2a77fb690bd:1-61,
+544d61f9-f6f3-11f1-b50b-46558c5eae38:1-42,
 551aea68-c858-11f1-aea2-6adad17a285a:1-51,
 5547c09b-4cf5-11f1-ae4d-bacad39c2278:1-52,
 561c4cb9-e8b1-11f1-84d0-ae6fb41a7483:1-55,
@@ -438,7 +439,7 @@ CREATE TABLE `REDDIT_GOOG_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=13 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -447,7 +448,6 @@ CREATE TABLE `REDDIT_GOOG_DATA` (
 
 LOCK TABLES `REDDIT_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `REDDIT_GOOG_DATA` VALUES (1,'ValueInvesting','1yj0q60','19u09z4c9tirp','2026-12-12',11,0.3597,'I bought more shares of goog yesterday for the first time in a couple years or so'),(2,'ValueInvesting','1yj0q60','19u0aodos3ltt','2026-12-12',3,0,'Bought at 265 and buying more at 250'),(3,'ValueInvesting','1yj0q60','19u0abbswyxc3','2026-12-12',4,0,'Buying. And buying more if it makes it to $230/'),(4,'ValueInvesting','1yj0q60','19u0fukmvwcas','2026-12-12',2,0,'Bought some recently. '),(5,'ValueInvesting','1yj0q60','19u0cd2a3youb','2026-12-12',5,-0.296,'Nope, this is going lower. $3T market cap will be tested.'),(6,'ValueInvesting','1yj0q60','19u0bc1zvllxe','2026-12-12',3,0.8832,'The search was a concern for me. The slow move to AI questions I think is real. People still like search and it will stay around for a long time, although I think with slower growth. The huge increase in their cloud business is impressive. \n\nBuying now looks much more attractive.'),(7,'ValueInvesting','1yj0q60','19u0bybx0l4ci','2026-12-12',4,0.6153,'Iâ€™ve resumed buying and adding to position . I do find it such a frustrating company to invest in . They have so much innovation and technology but they just give it away . I understand the business model; users are the product , data is for advertisers, etc . But build that subscription income !! '),(8,'ValueInvesting','1yj0q60','19u0eckodn9l1','2026-12-12',4,0.3818,'Search is by far their largest revenue stream. That\'s under threat now as people are increasingly using AI for search. Personally that\'s why I\'m not investing.\n\nEdit. Anyone who downvotes, please actually give a reason why you think I\'m wrong.'),(9,'ValueInvesting','1yj0q60','19u0h1v0eekhs','2026-12-12',1,0.1531,'Agree with most of your thesis, but something that might not be priced in yet is their future earnings reports and announcements of further cap ex. I have a feeling their next earnings will be historically poor and we might see another leg down if they announce even more cap ex. \n\nMaybe itâ€™s priced in, but Iâ€™m going to hold for now. '),(10,'ValueInvesting','1yj0q60','19u0iv648uekk','2026-12-12',1,0.9806,'Good write-up, thanks for sharing. Iâ€™m a buyer at these levels too.  Added more on Friday. \n\nOne thing that would make your analysis even better is a bit more sensitivity analysis around how much AI could eat into Search revenue and how much Cloud and TPU growth could make up for it.\n\nOn capex, Iâ€™m personally less concerned about how much Google is spending and more interested in what returns it can generate from that spend.  \n\nOverall, I think Google is incredibly well positioned for the next few years. This is a long term hold for me and one that I will continue adding to on weakness.\n\nGood luck with your position!'),(11,'ValueInvesting','1yj0q60','19u0j89b8t3yd','2026-12-12',1,0.5859,'There is still going to be a lot of volatility. If you want to buy, maybe put limit orders or even a low ball put order in.'),(12,'ValueInvesting','1yj0q60','19u0cn5n684zn','2026-12-12',-7,0,'Patient investors wait for the real bottom.');
 /*!40000 ALTER TABLE `REDDIT_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -461,4 +461,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-12 14:22:15
+-- Dump completed on 2026-12-13 12:48:07
