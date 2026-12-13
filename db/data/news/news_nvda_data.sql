@@ -70,6 +70,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 1d5bb216-e262-11f1-b52e-1245c201bb8e:1-49,
 1ddc405e-4518-11f1-ae08-060f8b0f318b:1-61,
 1e06e42b-1b68-11f1-81ad-4e1771dbb352:1-55,
+1e11b090-f6fd-11f1-a6fb-a6f5fbe8de63:1-48,
 1eaf0098-ce62-11f0-b5ae-ea70e161eee1:1-66,
 1f0b03c0-6881-11f1-95ad-c222d71ab53c:1-58,
 1f400565-ebcb-11f1-b3f1-6efc4da19020:1-47,
@@ -438,7 +439,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -447,7 +448,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
 
 LOCK TABLES `NEWS_NVDA_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'moz farooque','Please enable JS and disable any ad blocker...','2026-12-12',0.41596,'Palantir CEO names two strongest AI stocks as Nvidia stock tumbles','https://www.thestreet.com/investing/stocks/karp-two-strongest-ai-stocks-palantir-anthropic-nvidia-tumbles',40),(2,'jayanthi gopalakrishnan','It was another eventful week in the stock market. Between the Fed meeting, November CPI data, and renewed concerns about AI infrastructure financing, there was plenty to chew on, which made for some c...','2026-12-12',0.11706,'NVIDIA and S&P 500 Face Critical Test: Are You Prepared?','https://articles.stockcharts.com/article/nvidia-and-s-p-500-face-critical-test-are-you-prepared/',40),(3,'michael walen','...','2026-12-12',0.2368,'NVIDIA (NASDAQ:NVDA) CFO Colette Kress Sells 7,451 Shares of Company Stock','https://www.themarketsdaily.com/2026/12/12/nvidia-nasdaqnvda-cfo-colette-kress-sells-7451-shares-of-company-stock.html',20),(4,'cision pr newswire','\n\n\n\nSearching for your content...\nIn-Language News\n\nContact Us\n\n\n 888-776-0942\n\nfrom 8 AM - 10 PM ET\n\n\n\n\n\nSearching for your content...\nDec 11, 2026, 17:56 ET\nShare this article\nNEW YORK, Dec. 11, 202...','2026-12-11',-0.23664,'NVDA Deadline: NVDA Investors with Losses in Excess of $100K Have Opportunity to Lead NVIDIA Corporation Securities Fraud Lawsuit','https://www.prnewswire.com/news-releases/nvda-deadline-nvda-investors-with-losses-in-excess-of-100k-have-opportunity-to-lead-nvidia-corporation-securities-fraud-lawsuit-302964889.html',40),(5,'jr research','...','2026-12-11',0.14232,'Super Micro: AI Bust That Many Feared Has Already Arrived','https://seekingalpha.com/article/4977245-supermicro-ai-bust-that-many-feared-has-already-arrived',4);
+INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'aparajita chatterjee','Please enable JS and disable any ad blocker...','2026-12-12',-0.35772,'Anthropic raises a red flag weeks before training its next model','https://www.thestreet.com/technology/anthropic-ai-risk-uncertain-amodei-huang-zuckerberg',4),(2,'geoffrey seiler','Alphabet, Amazon, and Space Exploration Technologies could be the biggest winners from lower neocloud spending. \nBy Geoffrey Seiler â€“ Dec 12, 2026 at 3:34PM EST\n10 stocks we like better than Space Exp...','2026-12-12',0.58112,'Projected Neocloud Spending Was Just Slashed by 40%. These 3 AI Stocks Are the Biggest Winners.','https://www.fool.com/investing/2026/12/12/projected-neocloud-spending-slashed-40-percent-ai-stocks-big-winners/',4),(3,'hillary remy','Please enable JS and disable any ad blocker...','2026-12-12',0.06364,'Wedbush sends a blunt signal to Nvidia stock investors','https://www.thestreet.com/investing/stocks/wedbush-sends-a-blunt-signal-to-nvidia-stock-investors',40);
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -461,4 +462,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-12 15:10:25
+-- Dump completed on 2026-12-13 13:58:07
