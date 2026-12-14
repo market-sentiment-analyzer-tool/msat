@@ -384,6 +384,7 @@ ec1f771c-6554-11f1-ad7a-46ca6d60b776:1-59,
 ec50952a-d897-11f0-8e07-da6e52640bac:1-63,
 ed7f378d-3490-11f1-a640-f2e9b1e89449:1-63,
 ee2edb78-e18e-11f1-9a0d-c6ae42ec3155:1-57,
+eec8008f-f7ce-11f1-bbe3-caa8d52e0fb5:1-45,
 ef7ebf62-d42b-11f1-805a-ea7cc694fdbb:1-56,
 efa8e653-fbf4-11f0-aec6-22d34be46de2:1-68,
 f015f53a-e716-11f1-bf0e-5e18fe8779a8:1-47,
@@ -439,7 +440,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -448,7 +449,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'geoffrey seiler','Alphabet, Amazon, and Space Exploration Technologies could be the biggest winners from lower neocloud spending. \nBy Geoffrey Seiler â€“ Dec 12, 2026 at 3:34PM EST\n10 stocks we like better than Space Exp...','2026-12-12',0.58112,'Projected Neocloud Spending Was Just Slashed by 40%. These 3 AI Stocks Are the Biggest Winners.','https://www.fool.com/investing/2026/12/12/projected-neocloud-spending-slashed-40-percent-ai-stocks-big-winners/',4),(2,'adria cimino','Both are growing fast in AI, and both trade at bargain valuations.\nBy Adria Cimino â€“ Dec 12, 2026 at 5:45AM EST\n10 stocks we like better than Alphabet â€º\nArtificial intelligence (AI) has been the major...','2026-12-12',0.63372,'2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027','https://www.fool.com/investing/2026/12/12/2-no-brainer-ai-stocks-to-buy-hand-over-fist-for-2027/',4),(3,'marc guberti','Arista Networks serves the largest tech giants and looks poised to accelerate its growth in future quarters.\nBy Marc Guberti â€“ Dec 11, 2026 at 5:15PM EST\n10 stocks we like better than Arista Networks ...','2026-12-11',0.62122,'Arista Networks Offers Growth at a Reasonable Price','https://www.fool.com/investing/2026/12/11/arista-networks-offers-growth-at-a-reasonable-price/',4),(4,'daniel howley','...','2026-12-11',0.32152,'Google puts AI on your face with new smart glasses','https://ca.finance.yahoo.com/news/google-puts-ai-on-your-face-with-new-smart-glasses-161345647.html',20),(5,'prosper junior bakiny','Meta Platforms and Alphabet are down double digits from their highs, but both still look like long-term winners.\n\nBy Prosper Junior Bakiny â€“ Dec 11, 2026 at 10:25AM EST\n10 stocks we like better than M...','2026-12-11',0.87528,'2 Beaten-Down Magnificent Seven Stocks to Buy Ahead of 2027 and Hold for 10 Years','https://www.fool.com/investing/2026/12/11/2-beaten-down-magnificent-seven-stocks-to-buy-ahead-of-2027-and-hold-for-10-years/',4);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'geoffrey seiler','Alphabet, Amazon, and Space Exploration Technologies could be the biggest winners from lower neocloud spending. \nBy Geoffrey Seiler â€“ Dec 12, 2026 at 3:34PM EST\n10 stocks we like better than Space Exp...','2026-12-12',0.58112,'Projected Neocloud Spending Was Just Slashed by 40%. These 3 AI Stocks Are the Biggest Winners.','https://www.fool.com/investing/2026/12/12/projected-neocloud-spending-slashed-40-percent-ai-stocks-big-winners/',4);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -462,4 +463,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-13 13:58:07
+-- Dump completed on 2026-12-14 15:00:17

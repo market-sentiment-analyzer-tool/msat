@@ -384,6 +384,7 @@ ec1f771c-6554-11f1-ad7a-46ca6d60b776:1-59,
 ec50952a-d897-11f0-8e07-da6e52640bac:1-63,
 ed7f378d-3490-11f1-a640-f2e9b1e89449:1-63,
 ee2edb78-e18e-11f1-9a0d-c6ae42ec3155:1-57,
+eec8008f-f7ce-11f1-bbe3-caa8d52e0fb5:1-45,
 ef7ebf62-d42b-11f1-805a-ea7cc694fdbb:1-56,
 efa8e653-fbf4-11f0-aec6-22d34be46de2:1-68,
 f015f53a-e716-11f1-bf0e-5e18fe8779a8:1-47,
@@ -439,7 +440,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -448,7 +449,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
 
 LOCK TABLES `NEWS_NVDA_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'aparajita chatterjee','Please enable JS and disable any ad blocker...','2026-12-12',-0.35772,'Anthropic raises a red flag weeks before training its next model','https://www.thestreet.com/technology/anthropic-ai-risk-uncertain-amodei-huang-zuckerberg',4),(2,'geoffrey seiler','Alphabet, Amazon, and Space Exploration Technologies could be the biggest winners from lower neocloud spending. \nBy Geoffrey Seiler â€“ Dec 12, 2026 at 3:34PM EST\n10 stocks we like better than Space Exp...','2026-12-12',0.58112,'Projected Neocloud Spending Was Just Slashed by 40%. These 3 AI Stocks Are the Biggest Winners.','https://www.fool.com/investing/2026/12/12/projected-neocloud-spending-slashed-40-percent-ai-stocks-big-winners/',4),(3,'hillary remy','Please enable JS and disable any ad blocker...','2026-12-12',0.06364,'Wedbush sends a blunt signal to Nvidia stock investors','https://www.thestreet.com/investing/stocks/wedbush-sends-a-blunt-signal-to-nvidia-stock-investors',40);
+INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'ines ferrÃ©','...','2026-12-14',0.18104,'Oracle, Micron earnings put AI spending and memory chip demand in focus','https://ca.finance.yahoo.com/news/oracle-micron-earnings-put-ai-spending-and-chip-demand-in-focus-025739272.html',2),(2,'joseph griffin','...','2026-12-14',-0.25456,'Direxion Daily NVDA Bear 1X ETF (NASDAQ:NVDD) Shares Shorted: Short Interest Down 78.0% in November','https://www.tickerreport.com/banking-finance/13693856/direxion-daily-nvda-bear-1x-etf-nasdaqnvdd-shares-shorted-short-interest-down-78-0-in-november.html',20),(3,'steven porrello','Nvidia has lost trillions in market value. Could it lose everything? \nBy Steven Porrello â€“ Dec 13, 2026 at 7:47PM EST\n10 stocks we like better than Nvidia â€º\nIn barely 10 weeks, Nvidia (NVDA +1.32%) ha...','2026-12-14',0.60806,'Could Nvidia Really Go to $0? My Honest Answer.','https://www.fool.com/investing/2026/12/13/could-nvidia-really-go-to-usd0-my-honest-answer/',40),(4,'matthew benjamin','The past three months have been great.\nBy Matthew Benjamin â€“ Dec 13, 2026 at 6:23PM EST\n10 stocks we like better than Select Sector SPDR Trust - State Street Consumer Staples Select Sector SPDR ETF â€º\n...','2026-12-13',0.70834,'Consumer Defensive Stocks Are Soaring. Is It Time to Invest?','https://www.fool.com/investing/2026/12/13/consumer-defensive-stocks-are-soaring-time-to-invest/',4),(5,'menafn','\n\nDate:  2026-12-13 11:05:48 \n\nThe filing shows Kress collected a package worth as much as $35.25 million for her 11 days as interim chief executive, spanning the resignation and reinstatement of CEO ...','2026-12-13',0.36974,'Nvidia Grants $15M Retention Rsus To Four Executives - Valuewalk','https://menafn.com/1112109300/Nvidia-Grants-15M-Retention-Rsus-To-Four-Executives-Valuewalk',40),(6,'moz farooque','Please enable JS and disable any ad blocker...','2026-12-13',-0.01852,'5-star analyst revamps Nvidia target, warns stock hasnâ€™t bottomed','https://www.thestreet.com/investing/stocks/stonex-cuts-nvidia-target-warns-stock-bottom',40);
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -462,4 +463,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-13 13:58:07
+-- Dump completed on 2026-12-14 15:00:17
