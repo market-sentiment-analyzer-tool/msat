@@ -135,6 +135,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 45b14f35-c9a6-11f0-86ec-865e1fa9cc51:1-60,
 47132450-5660-11f1-b638-62a0aded030e:1-63,
 471ce1cd-1dc3-11f1-86c6-02c6ad400461:1-62,
+489e4616-f8c1-11f1-bbd8-8a49bcd679f6:1-48,
 48de075f-b57e-11f1-8dad-2e891b47d40c:1-58,
 4938fb50-33c6-11f1-9f72-a2d98e4266c3:1-62,
 4980d32d-c920-11f1-9d1c-4a902c91f4c1:1-60,
@@ -440,7 +441,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -449,7 +450,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
 
 LOCK TABLES `NEWS_MSFT_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'keithen drury','Marvell Technology is a rising star in the AI world. \nBy Keithen Drury â€“ Dec 13, 2026 at 5:10PM EST\n10 stocks we like better than Marvell Technology â€º\nWhen it comes to companies competing in the AI co...','2026-12-13',0.56692,'Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.','https://www.fool.com/investing/2026/12/13/not-nvidia-not-broadcom-this-ai-chip-just-posted-record-revenue-and-raised-its-outlook/',4),(2,'global macro monitor','...','2026-12-13',0.2876,'Vital Signs of the Market Generals: Mr. Softie, Soft!','https://beforeitsnews.com/economy/2026/12/vital-signs-of-the-market-generals-mr-softie-soft-3177260.html',2),(3,'geoffrey seiler','Amazon and Microsoft are the two largest cloud computing providers.\nBy Geoffrey Seiler â€“ Dec 13, 2026 at 1:00PM EST\n10 stocks we like better than Amazon â€º\nWhile the data center build-out has come unde...','2026-12-13',0.34222,'Microsoft vs. Amazon: Which Cloud Computing Stock Will Outperform in 2027?','https://www.fool.com/investing/2026/12/13/microsoft-vs-amazon-which-cloud-computing-stock-will-outperform-in-2027/',40),(4,'eric fry','\n\n			Two unsettling warnings show how quickly artificial intelligence is reshaping the risks and rewards of investing.		\nSource: Song_about_summer / Shutterstock\nListen to the audio version of this ar...','2026-12-13',0.48874,'The FBI Sees a New AI Threat, but Investors Should See a New Opportunity','https://investorplace.com/smartmoney/2026/12/fbi-new-ai-threat-investors-see-new-opportunity/',4),(5,'neil patel','Every major hyperscaler is spending heavily on AI infrastructure, but one has no cloud customers to help pay the bill.\nBy Neil Patel â€“ Dec 13, 2026 at 7:00AM EST\n10 stocks we like better than Meta Pla...','2026-12-13',0.67862,'The AI Sell-Off Puts \"Magnificent Seven\" Spending Under the Microscope. Meta Platforms Has the Most to Prove.','https://www.fool.com/investing/2026/12/13/the-ai-sell-off-puts-magnificent-seven-spending-under-the-microscope-meta-platforms-has-the-most-to-prove/',4),(6,'john ballard','These dominant tech companies have the scale to keep growing for decades. \nBy John Ballard â€“ Dec 13, 2026 at 5:05AM EST\n10 stocks we like better than Microsoft â€º\nThe best stocks to hold for 20 years a...','2026-12-13',0.78796,'3 Tech Giants to Buy in December and Hold for 20 Years','https://www.fool.com/investing/2026/12/13/3-tech-giants-to-buy-in-december-and-hold-for-20-years/',4),(7,'abmn staff','...','2026-12-13',0.39512,'Microsoft Corporation $MSFT Stock Holdings Lessened by National Wealth Management Group LLC','https://www.americanbankingnews.com/2026/12/13/microsoft-corporation-msft-stock-holdings-lessened-by-national-wealth-management-group-llc.html',20);
+INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'marketbeat','Microsoft Corporation (NASDAQ:MSFT - Get Free Report) has earned a consensus rating of \"Moderate Buy\" from the forty-eight ratings firms that are currently covering the stock, MarketBeat Ratings repor...','2026-12-15',0.2,'Microsoft Corporation (NASDAQ:MSFT) Stock Has Average Target Price of $613.02 According to Brokerages','https://www.marketbeat.com/instant-alerts/consensus-microsoft-corporation-nasdaq-msft-stock-has-average-target-price-of-61302-according-to-brokerages-2026-12-15/',40),(2,'adam spatacco','Nvidia has shed trillions of dollars in market value amid a wave of negative headlines.\nBy Adam Spatacco â€“ Dec 14, 2026 at 8:00PM EST\n10 stocks we like better than Nvidia â€º\nOn Oct. 6, shares of Nvidia...','2026-12-15',0.3219,'Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap?','https://www.fool.com/investing/2026/12/14/nvidia-stock-is-down-46-is-it-a-no-brainer-buy-at-usd128-or-a-value-trap/',4),(3,'newsbreak','Choose your location\n32K\nPosts\n15K\nFollowers\nStocktwits is the best way to find out what is happening right now around the markets, companies and assets you care about.\nWe continue to reimagine financ...','2026-12-15',0.19996,'Warren Buffettâ€™s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund','https://www.newsbreak.com/stocktwits-303303202/5070782118748-warren-buffett-s-wife-could-own-nearly-11-times-more-of-nvda-aapl-and-msft-than-berkshire-through-one-index-fund',40),(4,'shane hupp','...','2026-12-14',0,'Microsoft (NASDAQ:MSFT) Stock Falls 2.7% â€“ Whatâ€™s Next?','https://www.tickerreport.com/banking-finance/13694429/microsoft-nasdaqmsft-stock-falls-2-7-whats-next.html',20);
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -463,4 +464,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-14 15:00:17
+-- Dump completed on 2026-12-15 19:54:57

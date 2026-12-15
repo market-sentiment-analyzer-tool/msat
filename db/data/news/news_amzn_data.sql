@@ -135,6 +135,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 45b14f35-c9a6-11f0-86ec-865e1fa9cc51:1-60,
 47132450-5660-11f1-b638-62a0aded030e:1-63,
 471ce1cd-1dc3-11f1-86c6-02c6ad400461:1-62,
+489e4616-f8c1-11f1-bbd8-8a49bcd679f6:1-48,
 48de075f-b57e-11f1-8dad-2e891b47d40c:1-58,
 4938fb50-33c6-11f1-9f72-a2d98e4266c3:1-62,
 4980d32d-c920-11f1-9d1c-4a902c91f4c1:1-60,
@@ -440,7 +441,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -449,7 +450,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
 
 LOCK TABLES `NEWS_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'keithen drury','Marvell Technology is a rising star in the AI world. \nBy Keithen Drury â€“ Dec 13, 2026 at 5:10PM EST\n10 stocks we like better than Marvell Technology â€º\nWhen it comes to companies competing in the AI co...','2026-12-13',0.56692,'Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue and Raised Its Outlook.','https://www.fool.com/investing/2026/12/13/not-nvidia-not-broadcom-this-ai-chip-just-posted-record-revenue-and-raised-its-outlook/',4),(2,'geoffrey seiler','Amazon and Microsoft are the two largest cloud computing providers.\nBy Geoffrey Seiler â€“ Dec 13, 2026 at 1:00PM EST\n10 stocks we like better than Amazon â€º\nWhile the data center build-out has come unde...','2026-12-13',0.34222,'Microsoft vs. Amazon: Which Cloud Computing Stock Will Outperform in 2027?','https://www.fool.com/investing/2026/12/13/microsoft-vs-amazon-which-cloud-computing-stock-will-outperform-in-2027/',4),(3,'steven porrello','Half a trillion dollars in annual revenue might not be enough to make SpaceX a market-beating stock. \nBy Steven Porrello â€“ Dec 13, 2026 at 9:25AM EST\n10 stocks we like better than Space Exploration Te...','2026-12-13',0.38094,'How Much Could $5,000 Invested in SpaceX Today Be Worth in 5 Years?','https://www.fool.com/investing/2026/12/13/how-much-could-5-000-invested-in-spacex-today-be-worth-in-5-years/',4),(4,'jared blikre','...','2026-12-13',0.14232,'As the Bank of Nvidia unwinds, Meta and Amazon might shop for neoclouds in 2027: Chart of the Day','https://ca.finance.yahoo.com/news/as-the-bank-of-nvidia-unwinds-meta-and-amazon-might-shop-for-neoclouds-in-2027-chart-of-the-day-140000464.html',20),(5,'will healy','SoundHound AI stock has lost almost 80% of its value over the last year. \nBy Will Healy â€“ Dec 13, 2026 at 7:00AM EST\n10 stocks we like better than SoundHound AI â€º\nConsidering how 2026 went for SoundHo...','2026-12-13',0.63222,'Is SoundHound AI Stock a Buy Before 2027?','https://www.fool.com/investing/2026/12/13/is-soundhound-ai-stock-a-buy-before-2027/',4),(6,'neil patel','Every major hyperscaler is spending heavily on AI infrastructure, but one has no cloud customers to help pay the bill.\nBy Neil Patel â€“ Dec 13, 2026 at 7:00AM EST\n10 stocks we like better than Meta Pla...','2026-12-13',0.67862,'The AI Sell-Off Puts \"Magnificent Seven\" Spending Under the Microscope. Meta Platforms Has the Most to Prove.','https://www.fool.com/investing/2026/12/13/the-ai-sell-off-puts-magnificent-seven-spending-under-the-microscope-meta-platforms-has-the-most-to-prove/',4);
+INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'manshi mamtora','Cylonphoto\n \nNvidia (NVDA) has granted Amazon (AMZN) up to 364 days to pay for tens of billions of dollars worth of its advanced AI chips while offering Meta Platforms (META) a 90-day payment window, ...','2026-12-15',0.5544,'Nvidia gives Amazon up to a year to pay for AI chips - report','https://seekingalpha.com/news/4682410-nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips---report?feed_item_type=news',80),(2,'adam spatacco','Nvidia has shed trillions of dollars in market value amid a wave of negative headlines.\nBy Adam Spatacco â€“ Dec 14, 2026 at 8:00PM EST\n10 stocks we like better than Nvidia â€º\nOn Oct. 6, shares of Nvidia...','2026-12-15',0.3219,'Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap?','https://www.fool.com/investing/2026/12/14/nvidia-stock-is-down-46-is-it-a-no-brainer-buy-at-usd128-or-a-value-trap/',4),(3,'moz farooque','Please enable JS and disable any ad blocker...','2026-12-14',-0.38228,'Jim Cramer reveals painful Amazon stock mistake and 1-in-100 rule','https://www.thestreet.com/investing/stocks/jim-cramer-reveals-painful-amazon-stock-mistake-and-1-in-100-rule',40),(4,'investing.com','...','2026-12-14',0.28896,'Magnificent 7 scorecard: Alphabet leads, Tesla and Apple lag on valuation','https://www.investing.com/news/stock-market-news/magnificent-7-scorecard-alphabet-leads-tesla-and-apple-lag-on-valuation-93CH-5085825',2);
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -463,4 +464,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-14 15:00:17
+-- Dump completed on 2026-12-15 19:54:56

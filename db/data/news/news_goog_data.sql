@@ -135,6 +135,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 45b14f35-c9a6-11f0-86ec-865e1fa9cc51:1-60,
 47132450-5660-11f1-b638-62a0aded030e:1-63,
 471ce1cd-1dc3-11f1-86c6-02c6ad400461:1-62,
+489e4616-f8c1-11f1-bbd8-8a49bcd679f6:1-48,
 48de075f-b57e-11f1-8dad-2e891b47d40c:1-58,
 4938fb50-33c6-11f1-9f72-a2d98e4266c3:1-62,
 4980d32d-c920-11f1-9d1c-4a902c91f4c1:1-60,
@@ -440,7 +441,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -449,7 +450,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'geoffrey seiler','Alphabet, Amazon, and Space Exploration Technologies could be the biggest winners from lower neocloud spending. \nBy Geoffrey Seiler â€“ Dec 12, 2026 at 3:34PM EST\n10 stocks we like better than Space Exp...','2026-12-12',0.58112,'Projected Neocloud Spending Was Just Slashed by 40%. These 3 AI Stocks Are the Biggest Winners.','https://www.fool.com/investing/2026/12/12/projected-neocloud-spending-slashed-40-percent-ai-stocks-big-winners/',4);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'a.j. button','...','2026-12-14',0.3372,'Alphabet: Neon Is A True Game-Changer (Rating Upgrade)','https://seekingalpha.com/article/4977671-alphabet-neon-true-game-changer-rating-upgrade',4),(2,'lyle daly','Anthropic stock is trading well above its IPO price, and the hype may be outrunning the fundamentals.\nBy Lyle Daly â€“ Dec 14, 2026 at 7:45AM EST\n10 stocks we like better than Anthropic â€º\nAnthropic (ANT...','2026-12-14',-0.24622,'Is Anthropic Overvalued?','https://www.fool.com/investing/2026/12/14/is-anthropic-overvalued/',4),(3,'john ballard','From AI to digital banking, these market leaders can grow for a long time.\nBy John Ballard â€“ Dec 14, 2026 at 6:41AM EST\n10 stocks we like better than Alphabet â€º\nThe best growth stocks to hold for 20 y...','2026-12-14',0.86846,'2 Exceptional Growth Stocks to Buy in December and Hold for 20 Years','https://www.fool.com/investing/2026/12/14/2-exceptional-growth-stocks-to-buy-in-december-and-hold-for-20-years/',4),(4,'trevor jennewine','SpaceX is benefiting from extraordinary demand for artificial intelligence infrastructure, but the stock trades at a remarkably expensive valuation.\nBy Trevor Jennewine â€“ Dec 14, 2026 at 4:30AM EST\n10...','2026-12-14',0.19992,'Billionaire Philippe Laffont Sells Alphabet Stock and Buys an AI Stock That Could Soar 450% in 2027, According to a Wall Street Analyst','https://www.fool.com/investing/2026/12/14/philippe-laffont-sell-alphabet-buy-ai-stock-soar-450/',4),(5,'geoffrey seiler','These tech stocks are on sale for the holidays, trading at forward P/Es below 11x. \nBy Geoffrey Seiler â€“ Dec 14, 2026 at 3:14AM EST\n10 stocks we like better than SK Hynix â€º\nAI stocks are all about gro...','2026-12-14',0.73634,'5 Cheap Tech Stocks to Buy Before the New Year','https://www.fool.com/investing/2026/12/14/5-cheap-tech-stocks-to-buy-before-the-new-year/',4);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -463,4 +464,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-14 15:00:17
+-- Dump completed on 2026-12-15 19:54:56
