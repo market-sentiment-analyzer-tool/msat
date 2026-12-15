@@ -70,6 +70,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 1d5bb216-e262-11f1-b52e-1245c201bb8e:1-49,
 1ddc405e-4518-11f1-ae08-060f8b0f318b:1-61,
 1e06e42b-1b68-11f1-81ad-4e1771dbb352:1-55,
+1e11b090-f6fd-11f1-a6fb-a6f5fbe8de63:1-48,
 1eaf0098-ce62-11f0-b5ae-ea70e161eee1:1-66,
 1f0b03c0-6881-11f1-95ad-c222d71ab53c:1-58,
 1f400565-ebcb-11f1-b3f1-6efc4da19020:1-47,
@@ -145,7 +146,6 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 4f39e10d-4f4e-11f1-bb3d-22fec7d8e07f:1-58,
 51b812ff-b259-11f1-b8d8-b6af04afae6e:1-53,
 5399e427-dd4b-11f0-a314-b2a77fb690bd:1-61,
-544d61f9-f6f3-11f1-b50b-46558c5eae38:1-42,
 551aea68-c858-11f1-aea2-6adad17a285a:1-51,
 5547c09b-4cf5-11f1-ae4d-bacad39c2278:1-52,
 561c4cb9-e8b1-11f1-84d0-ae6fb41a7483:1-55,
@@ -347,6 +347,7 @@ d8e190b3-f21d-11f1-a55c-3e87e9c7fe98:1-51,
 d99748ba-37b5-11f1-9d27-cebe840e2d0a:1-63,
 d9c758ba-3ec8-11f1-9258-ae103e3e1572:1-66,
 daaff666-0bb0-11f1-8f56-da97ee01376e:1-55,
+dac7b005-f8ba-11f1-b452-028afff51728:1-186,
 dafa7500-50de-11f1-ad27-e6aac2cf079c:1-57,
 db89d5a4-dc84-11f0-b03c-5e57ba2828b3:1-64,
 dc933b63-f14d-11f1-8463-4abec447eb16:1-54,
@@ -384,6 +385,7 @@ ec1f771c-6554-11f1-ad7a-46ca6d60b776:1-59,
 ec50952a-d897-11f0-8e07-da6e52640bac:1-63,
 ed7f378d-3490-11f1-a640-f2e9b1e89449:1-63,
 ee2edb78-e18e-11f1-9a0d-c6ae42ec3155:1-57,
+eec8008f-f7ce-11f1-bbe3-caa8d52e0fb5:1-45,
 ef7ebf62-d42b-11f1-805a-ea7cc694fdbb:1-56,
 efa8e653-fbf4-11f0-aec6-22d34be46de2:1-68,
 f015f53a-e716-11f1-bf0e-5e18fe8779a8:1-47,
@@ -439,7 +441,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=30 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -448,6 +450,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
 
 LOCK TABLES `REDDIT_AAPL_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` DISABLE KEYS */;
+INSERT INTO `REDDIT_AAPL_DATA` VALUES (1,'wallstreetbets','1ylgk13','19u5us0vrsgdh','2026-12-15',1085,-0.4939,'So heartening to see US robots finally catch a break, weâ€™ve been letting foreign robots steal their jobs for far too long. '),(2,'wallstreetbets','1ylgk13','19u5uryctzj6t','2026-12-15',460,0.659,'Have to admit, if these are shipping with even close to the same margin as the non-American produced units that is very impressive. '),(3,'wallstreetbets','1ylgk13','19u5wntwwdx43','2026-12-15',197,0.5957,'The nice part is Texas is so large and flat they don\'t build the factories very tall so they save money on not putting nets up for the workers '),(4,'wallstreetbets','1ylgk13','19u5v76zl4p2c','2026-12-15',41,0.3612,'It appears as if Apple has done something I like. Whatâ€™s the catch?'),(5,'wallstreetbets','1ylgk13','19u5uz84e6ajm','2026-12-15',27,0.5267,'Has anyone seen the source on how much \"assembly\" is happening in this plant or are they just slapping the \"assembled in USA\" label on and putting it in a box? I would be surprised if any components at all were sourced locally or if they were doing any real manufacturing, like even circuit board assembly, in this plant.'),(6,'wallstreetbets','1ylgk13','19u62xifnvt9h','2026-12-15',3,0,'So Mac mini went from $599 to $899 and it made int he US now'),(7,'wallstreetbets','1ylgk13','19u5uw61pr6xx','2026-12-15',17,0,'I wonder howâ€™s the quality control is. '),(8,'wallstreetbets','1ylgk13','19u5vvmgkmodh','2026-12-15',2,0.3716,'Is a great news, but they are only ASSEMBLED in the US: all components are made elsewhere (Asia - for now).'),(9,'wallstreetbets','1ylgk13','19u674er1lhic','2026-12-15',2,0,'\\*finished in Houston.'),(10,'wallstreetbets','1ylgk13','19u5ytaanodeo','2026-12-15',1,0.25,'I thought Reddit said this was a pipe dream?'),(11,'wallstreetbets','1ylgk13','19u5zmypxf17m','2026-12-15',3,0.6124,'assembled in America means nothing\n\nAll the shit is mfg in China \n\nUSA has zero mfg capacity'),(12,'wallstreetbets','1ylgk13','19u5zdfh0gvs0','2026-12-15',1,-0.5574,'Brining seems all the rage nowadays'),(13,'wallstreetbets','1ylgk13','19u6070k6cb1g','2026-12-15',1,-0.1531,'Is this gonna be like the Trump Phone where they slapped \"Made in the US\" on a Taiwanese phone? ðŸ¤Œï¸\n\nSomeone even peeled of the fake gold to see the logo HTC still there.'),(14,'wallstreetbets','1ylgk13','19u674cka1qzl','2026-12-15',1,-0.4902,'\"Made\" actually just means \"Assembled.\"\n\nMore car-industry deception.'),(15,'wallstreetbets','1ylgk13','19u67sy9bfuuc','2026-12-15',1,0.7351,'Do the american Apple Intelligence modules come with American-AI models, or a choice?\n\nThe chinese-sourced Apple Intelligence uses Chinese AI models.'),(16,'wallstreetbets','1ylgk13','19u691jst6aqs','2026-12-15',1,0.6705,'Who buys laptops anymore? They are super slow compared to a nice cellphone.'),(17,'wallstreetbets','1ylgk13','19u5vcumkvobp','2026-12-15',0,0,'Is MADE IN TEXAS a sign of quality?'),(18,'wallstreetbets','1ylgk13','19u5veb9wl3hg','2026-12-15',1,0.4404,'Good'),(19,'wallstreetbets','1ylgk13','19u5uy346fjz5','2026-12-15',1,-0.5255,'Worse quality for everyone!'),(20,'wallstreetbets','1ylgk13','19u6175l4746d','2026-12-15',1,0,'Why would they build electronics in the most humid city in America? '),(21,'wallstreetbets','1ylgk13','19u5vpug6s0rm','2026-12-15',-1,-0.7623,'Alright what\'s up with all the NPCs ripping on Texas?\n\nI\'m not sure if they\'re red NPCs upset with election results, blue NPCs who haven\'t been patched yet, or foreign NPCs who smell bad.'),(22,'wallstreetbets','1ylgk13','19u5vns1zw89v','2026-12-15',0,0.5423,'do i option to buy china or india imported mac?'),(23,'wallstreetbets','1ylgk13','19u64e3puakmb','2026-12-15',0,-0.4215,'Apple is a joke. Anyone buying their products is seriously dumb. '),(24,'wallstreetbets','1ylgk13','19u5vlh48ij1e','2026-12-15',-1,0.1501,'\"We\'re bringing jobs to america!\"\n\nActual jobs being brought to america: Physical labor that still won\'t pay for your cost of living and retirement'),(25,'wallstreetbets','1ylgk13','19u5utxnyvu90','2026-12-15',-6,0,'Houston you say? American made is a relative term in this instance '),(26,'wallstreetbets','1ylgk13','19u5uuahwuuap','2026-12-15',-1,-0.296,'No one. Refs these anymore.'),(27,'wallstreetbets','1ylgk13','19u60478bdias','2026-12-15',0,0.4199,'this is like when I \'make\' a computer too!'),(28,'wallstreetbets','1ylgk13','19u5urwitx49x','2026-12-15',-1,0,'High production costs '),(29,'wallstreetbets','1ylgk13','19u5vql5ufr37','2026-12-15',-5,0,'â€œTariffs donâ€™t workâ€');
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -461,4 +464,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-13 12:48:06
+-- Dump completed on 2026-12-15 19:11:00

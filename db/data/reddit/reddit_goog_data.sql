@@ -70,6 +70,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 1d5bb216-e262-11f1-b52e-1245c201bb8e:1-49,
 1ddc405e-4518-11f1-ae08-060f8b0f318b:1-61,
 1e06e42b-1b68-11f1-81ad-4e1771dbb352:1-55,
+1e11b090-f6fd-11f1-a6fb-a6f5fbe8de63:1-48,
 1eaf0098-ce62-11f0-b5ae-ea70e161eee1:1-66,
 1f0b03c0-6881-11f1-95ad-c222d71ab53c:1-58,
 1f400565-ebcb-11f1-b3f1-6efc4da19020:1-47,
@@ -145,7 +146,6 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 4f39e10d-4f4e-11f1-bb3d-22fec7d8e07f:1-58,
 51b812ff-b259-11f1-b8d8-b6af04afae6e:1-53,
 5399e427-dd4b-11f0-a314-b2a77fb690bd:1-61,
-544d61f9-f6f3-11f1-b50b-46558c5eae38:1-42,
 551aea68-c858-11f1-aea2-6adad17a285a:1-51,
 5547c09b-4cf5-11f1-ae4d-bacad39c2278:1-52,
 561c4cb9-e8b1-11f1-84d0-ae6fb41a7483:1-55,
@@ -347,6 +347,7 @@ d8e190b3-f21d-11f1-a55c-3e87e9c7fe98:1-51,
 d99748ba-37b5-11f1-9d27-cebe840e2d0a:1-63,
 d9c758ba-3ec8-11f1-9258-ae103e3e1572:1-66,
 daaff666-0bb0-11f1-8f56-da97ee01376e:1-55,
+dac7b005-f8ba-11f1-b452-028afff51728:1-186,
 dafa7500-50de-11f1-ad27-e6aac2cf079c:1-57,
 db89d5a4-dc84-11f0-b03c-5e57ba2828b3:1-64,
 dc933b63-f14d-11f1-8463-4abec447eb16:1-54,
@@ -384,6 +385,7 @@ ec1f771c-6554-11f1-ad7a-46ca6d60b776:1-59,
 ec50952a-d897-11f0-8e07-da6e52640bac:1-63,
 ed7f378d-3490-11f1-a640-f2e9b1e89449:1-63,
 ee2edb78-e18e-11f1-9a0d-c6ae42ec3155:1-57,
+eec8008f-f7ce-11f1-bbe3-caa8d52e0fb5:1-45,
 ef7ebf62-d42b-11f1-805a-ea7cc694fdbb:1-56,
 efa8e653-fbf4-11f0-aec6-22d34be46de2:1-68,
 f015f53a-e716-11f1-bf0e-5e18fe8779a8:1-47,
@@ -439,7 +441,7 @@ CREATE TABLE `REDDIT_GOOG_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=28 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -448,6 +450,7 @@ CREATE TABLE `REDDIT_GOOG_DATA` (
 
 LOCK TABLES `REDDIT_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_GOOG_DATA` DISABLE KEYS */;
+INSERT INTO `REDDIT_GOOG_DATA` VALUES (1,'ValueInvesting','1ylne9x','19u67imwz3tb5','2026-12-15',58,-0.4588,'New to this? When market goes down, it takes everything with it, with or without reason. '),(2,'ValueInvesting','1ylne9x','19u67garjr0gw','2026-12-15',11,-0.2732,'Yea this is what I donâ€™t get. Setting aside all the other value aspects of Google and assume the AI money pit is the cause of the bad sentiment, why exactly is ANT pumping?'),(3,'ValueInvesting','1ylne9x','19u67of59mwbk','2026-12-15',24,0.3612,'Forward PE of like 10. BUYYYYYYYYYYYYYY'),(4,'ValueInvesting','1ylne9x','19u67nsvj84yp','2026-12-15',7,0.9022,'This is reminding me alot of 2025 when everyone was screaming google below $200. Google is building the entire AI ecosystem while search is still growing (slower but growing). People will wake up soon like they did back in 2025 especially when the macro gets better. '),(5,'ValueInvesting','1ylne9x','19u67f9wn6rz8','2026-12-15',4,0,'Most stocks are atm '),(6,'ValueInvesting','1ylne9x','19u68ecj2zpk0','2026-12-15',4,0.25,'>space X is almost as big as Google now in market cap, wtf (2 vs 3 Trillion)\n\nYes, what is $1.2 trillion ($1,200,000,000,000) between friends?'),(7,'ValueInvesting','1ylne9x','19u68ge2ndbfo','2026-12-15',3,0.296,'Hoping Microsoft and googl keep stopping to January so I can load my ira on Jan 1.'),(8,'ValueInvesting','1ylne9x','19u67lhtm0izm','2026-12-15',8,-0.0258,'Negative fcf and burning money from profitable part of the business into one that directly challenges its core business while losing money at the same time.\n\nGemini overview will never have any monetary benefit for google and costs alphabet billions per month in r&d and upkeep.'),(9,'ValueInvesting','1ylne9x','19u6805c0bdpc','2026-12-15',2,0.7645,'I\'m really happy this is pulling back because I\'ve been wanting to load up'),(10,'ValueInvesting','1ylne9x','19u67j0tf0h7n','2026-12-15',4,0.4033,'How can a stock trade below its 52-week low? If it\'s trading below its previous 52-week low, that\'s simply its new 52-week low. :)'),(11,'ValueInvesting','1ylne9x','19u682xp1p4ww','2026-12-15',3,-0.25,'FCF is why its down but FCF is also why itll rocket  again. Google will be a 10T company in 4 years. Big discounts right now for those who can understand a balance sheet and projections.'),(12,'ValueInvesting','1ylne9x','19u67ov696joj','2026-12-15',1,-0.7752,'most trades are not valued, they are priced.  \nIf everything but your stock is cheaper you will sell your stock to buy the alternatives, this will lower your stock price bringing it down with everything else.'),(13,'ValueInvesting','1ylne9x','19u67qyanzyuc','2026-12-15',1,0,'Market in correction.'),(14,'ValueInvesting','1ylne9x','19u67s3xbkv8g','2026-12-15',1,0,'stage 4, big money dropped it'),(15,'ValueInvesting','1ylne9x','19u67vozfgun7','2026-12-15',1,-0.2577,'Theres two reasons, the first is macro conditions are less favorable to companies doing bond issuance for funding. \n\n Normally people would argue #1 doesnt affect google because of its FCF, but the FCF and future guidance on that high margin core search feature were directly impacted by their new AI features, which are currently in low profit user accumulation mode.\n\nSo they are taking out debt and actively losing cash hence the shareprice going down.'),(16,'ValueInvesting','1ylne9x','19u686jva7eaq','2026-12-15',1,0,'#WAIT UNTIL THE 220s'),(17,'ValueInvesting','1ylne9x','19u68cdxxadyb','2026-12-15',1,-0.1531,'I like NVDA better with a fwd PE of 8. Even if the E is wrong a little bit the current share price prices in a worst case scenario '),(18,'ValueInvesting','1ylne9x','19u68d8jgifc5','2026-12-15',1,0.9172,'Investors are rotating out of tech and AI stocks. Â  Â Googleâ€™s CapEx is particularly alarming. Â Not only are they outspending their profits they are taking more debt on the hopes of AI revolution. Â If you buy into their AI thesis then go for it. Â You may end up winning if that thesis is correct. Â '),(19,'ValueInvesting','1ylne9x','19u68lsuf3fvo','2026-12-15',1,0,'I just opened a position and will add all I can at these levels'),(20,'ValueInvesting','1ylne9x','19u68m58zxxcy','2026-12-15',1,0.1027,'Ask yourself, do people ask \"which restaurant near me to on weekend\" on grok bot and muse agent or go to Google search, and ask yourself which results is more reliable, then you can figure out by yourself why GOOG drop like a stone\n\n'),(21,'ValueInvesting','1ylne9x','19u693dldw6jm','2026-12-15',1,0.3174,'Why is Nvidia down?\n\nGoogle is under question by the market because the blue links are their money printer. I feel their AI answers will create more value for users but short term, Google is seen as being disrupted.\n\nSame with Nvidia. Question about chips to China and the data center growth. Their bread and butter.\n\nI\'m holding both positions. \n\n'),(22,'ValueInvesting','1ylne9x','19u67ff98lxr7','2026-12-15',1,0.5423,'$210 is when you buy'),(23,'ValueInvesting','1ylne9x','19u67nnng4dnn','2026-12-15',-2,0,'QuiÃ©n busca ya en Google? Casi todo el mundo busca directamente en chatgpt, Deepseek,...Youtube pierde ante tik tok,...asÃ­ que poco a poco se va erosionando su \'moat\'Â '),(24,'ValueInvesting','1ylne9x','19u67v0ug1i5f','2026-12-15',0,0.5106,'Free cash flow. They\'re spending all their money on chips.Â '),(25,'ValueInvesting','1ylne9x','19u68ouen9jj5','2026-12-15',0,-0.8126,'redditors keep coping but reality nobody but broke people use google services except search. and search is dying. broke people dont bring money'),(26,'ValueInvesting','1ylne9x','19u68i5j1rdia','2026-12-15',-1,0.4404,'Google search is getting displaced by chat bots. That is a majority of their profits '),(27,'ValueInvesting','1ylne9x','19u681qnw64v6','2026-12-15',-5,-0.6124,'Googles hardware sucks, AI sucks and search is dying. Simple ');
 /*!40000 ALTER TABLE `REDDIT_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -461,4 +464,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-13 12:48:07
+-- Dump completed on 2026-12-15 19:11:01
