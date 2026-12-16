@@ -63,6 +63,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 19b4a178-b213-11f0-a14d-12a03b378155:1-70,
 19e0bcfd-ee9d-11f1-87a6-a27af59d735e:1-58,
 1a1fa346-cf69-11f1-bfd1-e65b7642ac0a:1-57,
+1a55b925-f944-11f1-b299-7adefe69bded:1-574,
 1a5ae995-83f4-11f1-948e-ca2187ea1758:1-51,
 1cc5b5bb-6d35-11f1-b665-ea5a79ca5b97:1-62,
 1cf36fa5-a0f4-11f1-b726-0a2de1e7f358:1-55,
@@ -135,6 +136,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 45b14f35-c9a6-11f0-86ec-865e1fa9cc51:1-60,
 47132450-5660-11f1-b638-62a0aded030e:1-63,
 471ce1cd-1dc3-11f1-86c6-02c6ad400461:1-62,
+489e4616-f8c1-11f1-bbd8-8a49bcd679f6:1-48,
 48de075f-b57e-11f1-8dad-2e891b47d40c:1-58,
 4938fb50-33c6-11f1-9f72-a2d98e4266c3:1-62,
 4980d32d-c920-11f1-9d1c-4a902c91f4c1:1-60,
@@ -347,7 +349,6 @@ d8e190b3-f21d-11f1-a55c-3e87e9c7fe98:1-51,
 d99748ba-37b5-11f1-9d27-cebe840e2d0a:1-63,
 d9c758ba-3ec8-11f1-9258-ae103e3e1572:1-66,
 daaff666-0bb0-11f1-8f56-da97ee01376e:1-55,
-dac7b005-f8ba-11f1-b452-028afff51728:1-186,
 dafa7500-50de-11f1-ad27-e6aac2cf079c:1-57,
 db89d5a4-dc84-11f0-b03c-5e57ba2828b3:1-64,
 dc933b63-f14d-11f1-8463-4abec447eb16:1-54,
@@ -441,7 +442,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=30 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=21 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -450,7 +451,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
 
 LOCK TABLES `REDDIT_AAPL_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` DISABLE KEYS */;
-INSERT INTO `REDDIT_AAPL_DATA` VALUES (1,'wallstreetbets','1ylgk13','19u5us0vrsgdh','2026-12-15',1085,-0.4939,'So heartening to see US robots finally catch a break, weâ€™ve been letting foreign robots steal their jobs for far too long. '),(2,'wallstreetbets','1ylgk13','19u5uryctzj6t','2026-12-15',460,0.659,'Have to admit, if these are shipping with even close to the same margin as the non-American produced units that is very impressive. '),(3,'wallstreetbets','1ylgk13','19u5wntwwdx43','2026-12-15',197,0.5957,'The nice part is Texas is so large and flat they don\'t build the factories very tall so they save money on not putting nets up for the workers '),(4,'wallstreetbets','1ylgk13','19u5v76zl4p2c','2026-12-15',41,0.3612,'It appears as if Apple has done something I like. Whatâ€™s the catch?'),(5,'wallstreetbets','1ylgk13','19u5uz84e6ajm','2026-12-15',27,0.5267,'Has anyone seen the source on how much \"assembly\" is happening in this plant or are they just slapping the \"assembled in USA\" label on and putting it in a box? I would be surprised if any components at all were sourced locally or if they were doing any real manufacturing, like even circuit board assembly, in this plant.'),(6,'wallstreetbets','1ylgk13','19u62xifnvt9h','2026-12-15',3,0,'So Mac mini went from $599 to $899 and it made int he US now'),(7,'wallstreetbets','1ylgk13','19u5uw61pr6xx','2026-12-15',17,0,'I wonder howâ€™s the quality control is. '),(8,'wallstreetbets','1ylgk13','19u5vvmgkmodh','2026-12-15',2,0.3716,'Is a great news, but they are only ASSEMBLED in the US: all components are made elsewhere (Asia - for now).'),(9,'wallstreetbets','1ylgk13','19u674er1lhic','2026-12-15',2,0,'\\*finished in Houston.'),(10,'wallstreetbets','1ylgk13','19u5ytaanodeo','2026-12-15',1,0.25,'I thought Reddit said this was a pipe dream?'),(11,'wallstreetbets','1ylgk13','19u5zmypxf17m','2026-12-15',3,0.6124,'assembled in America means nothing\n\nAll the shit is mfg in China \n\nUSA has zero mfg capacity'),(12,'wallstreetbets','1ylgk13','19u5zdfh0gvs0','2026-12-15',1,-0.5574,'Brining seems all the rage nowadays'),(13,'wallstreetbets','1ylgk13','19u6070k6cb1g','2026-12-15',1,-0.1531,'Is this gonna be like the Trump Phone where they slapped \"Made in the US\" on a Taiwanese phone? ðŸ¤Œï¸\n\nSomeone even peeled of the fake gold to see the logo HTC still there.'),(14,'wallstreetbets','1ylgk13','19u674cka1qzl','2026-12-15',1,-0.4902,'\"Made\" actually just means \"Assembled.\"\n\nMore car-industry deception.'),(15,'wallstreetbets','1ylgk13','19u67sy9bfuuc','2026-12-15',1,0.7351,'Do the american Apple Intelligence modules come with American-AI models, or a choice?\n\nThe chinese-sourced Apple Intelligence uses Chinese AI models.'),(16,'wallstreetbets','1ylgk13','19u691jst6aqs','2026-12-15',1,0.6705,'Who buys laptops anymore? They are super slow compared to a nice cellphone.'),(17,'wallstreetbets','1ylgk13','19u5vcumkvobp','2026-12-15',0,0,'Is MADE IN TEXAS a sign of quality?'),(18,'wallstreetbets','1ylgk13','19u5veb9wl3hg','2026-12-15',1,0.4404,'Good'),(19,'wallstreetbets','1ylgk13','19u5uy346fjz5','2026-12-15',1,-0.5255,'Worse quality for everyone!'),(20,'wallstreetbets','1ylgk13','19u6175l4746d','2026-12-15',1,0,'Why would they build electronics in the most humid city in America? '),(21,'wallstreetbets','1ylgk13','19u5vpug6s0rm','2026-12-15',-1,-0.7623,'Alright what\'s up with all the NPCs ripping on Texas?\n\nI\'m not sure if they\'re red NPCs upset with election results, blue NPCs who haven\'t been patched yet, or foreign NPCs who smell bad.'),(22,'wallstreetbets','1ylgk13','19u5vns1zw89v','2026-12-15',0,0.5423,'do i option to buy china or india imported mac?'),(23,'wallstreetbets','1ylgk13','19u64e3puakmb','2026-12-15',0,-0.4215,'Apple is a joke. Anyone buying their products is seriously dumb. '),(24,'wallstreetbets','1ylgk13','19u5vlh48ij1e','2026-12-15',-1,0.1501,'\"We\'re bringing jobs to america!\"\n\nActual jobs being brought to america: Physical labor that still won\'t pay for your cost of living and retirement'),(25,'wallstreetbets','1ylgk13','19u5utxnyvu90','2026-12-15',-6,0,'Houston you say? American made is a relative term in this instance '),(26,'wallstreetbets','1ylgk13','19u5uuahwuuap','2026-12-15',-1,-0.296,'No one. Refs these anymore.'),(27,'wallstreetbets','1ylgk13','19u60478bdias','2026-12-15',0,0.4199,'this is like when I \'make\' a computer too!'),(28,'wallstreetbets','1ylgk13','19u5urwitx49x','2026-12-15',-1,0,'High production costs '),(29,'wallstreetbets','1ylgk13','19u5vql5ufr37','2026-12-15',-5,0,'â€œTariffs donâ€™t workâ€');
+INSERT INTO `REDDIT_AAPL_DATA` VALUES (1,'AAPL','1ylq5fa','19u6r50a821fn','2026-12-16',3,0.8387,'Oh Reddit saying Apple done buy more itâ€™s never failed me. Itâ€™s like the inverse Cramer '),(2,'AAPL','1ylq5fa','19u6qso481gw2','2026-12-16',-4,0,'AAPL is fucking done.'),(3,'AAPL','1ylssmf','19u6hnhulyww2','2026-12-15',23,0,'Ok. '),(4,'AAPL','1ylssmf','19u6id2itfdol','2026-12-15',12,-0.3802,'lol. So is it $250 or $300?  I bought at $.33 and everyone said it was overvalued then but what do I know!'),(5,'AAPL','1ylssmf','19u6l97h0ak1u','2026-12-15',6,0,'You have my permission '),(6,'AAPL','1ylssmf','19u6lfbhr2i9x','2026-12-15',4,0.431,'There is, literally, never a bad time to purchase AAPL. '),(7,'AAPL','1ylssmf','19u6vylvu0s1x','2026-12-16',2,0.6705,'It will start going up always does .  Goes down f on the 10th till sometimes 19 then it will start rising again as the big institutions buy back at the dip they caused by taking gains. Check historical data. Does same in January. Just my thoughts long term investor since 1984'),(8,'AAPL','1ylssmf','19u6kwnwulh51','2026-12-15',1,0,'What will Apple dip to'),(9,'AAPL','1ylssmf','19u6kwtf4sb9f','2026-12-15',1,0.4939,'27 P/E actually pretty high. '),(10,'AAPL','1ylssmf','19u6lxtd0ngn6','2026-12-15',1,0.7096,'Good luck.'),(11,'AAPL','1ylssmf','19u6mwxoqppmp','2026-12-16',1,0,'Keep us updated,'),(12,'AAPL','1ylssmf','19u6n9jofuosg','2026-12-16',1,0.5106,'I buy on red days. The bigger the drop the bigger the purchase. It is a long term play for me. Now it is my largest position in my portfolio. Nvidia used to be my biggest   \nposition in dollar value. But we all know about the Jensen dip (lol). '),(13,'AAPL','1ylssmf','19u6qmpdtiww3','2026-12-16',1,-0.431,'Ok. Whatâ€™s different at 327 vs 300 that the extra 27/sh is a no buy?'),(14,'AAPL','1ylssmf','19u6ups9iuww0','2026-12-16',1,0,'Iâ€™ll take some at $180 if they are taking orders. '),(15,'AAPL','1ylssmf','19u71rdtsljwi','2026-12-16',1,0.296,'Ok'),(16,'AAPL','1ylssmf','19u74yf9l3rpf','2026-12-16',1,0,'330 I bought lot '),(17,'AAPL','1ylssmf','19u6l9kmlsi68','2026-12-15',-1,0.4404,'Better now than yesterday '),(18,'AAPL','1ylssmf','19u6iyy0prqip','2026-12-15',-2,0,'It\'ll dip to $290'),(19,'AAPL','1ylssmf','19u6kguzo579h','2026-12-15',-3,-0.5719,'I\'m buying at 125... I hate this sub most days. '),(20,'AAPL','1ylssmf','19u6vbcurwv0i','2026-12-16',0,0.4404,'Everyone thinkâ€™s this shitâ€™s gonna drill. Means itâ€™s up from here');
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -464,4 +465,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-15 19:11:00
+-- Dump completed on 2026-12-16 11:58:38
