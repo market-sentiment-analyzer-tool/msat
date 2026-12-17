@@ -113,6 +113,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 345435dd-d7cb-11f0-8f4d-da12f477d6a4:1-64,
 36a4a873-49cd-11f1-a0da-26761bdc245f:1-55,
 379c3cdf-2fd6-11f1-8565-22bc7831ff10:1-65,
+3a581ed4-f9e5-11f1-80cf-eaa456ac3d38:1-44,
 3ab76f08-559a-11f1-ada9-c2cf0ca40106:1-60,
 3afa5389-d298-11f1-97c7-3a10c237d93b:1-53,
 3b41130b-21b1-11f1-bda9-324ebe87096c:1-62,
@@ -441,7 +442,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -450,7 +451,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
 
 LOCK TABLES `NEWS_NVDA_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'thomas hughes','...','2026-12-15',0.44592,'5 Stocks Where Analyst Downgrades May Have Created Buying Opportunities','https://www.marketbeat.com/articles/5-stocks-where-analyst-downgrades-may-have-created-buying-opportunities/',2),(2,'alanna baker','...','2026-12-15',0.272,'NVIDIA (NASDAQ:NVDA) Cut to Buy at Wall Street Zen','https://www.thelincolnianonline.com/2026/12/15/nvidia-nasdaqnvda-cut-to-buy-at-wall-street-zen.html',20),(3,'manshi mamtora','Cylonphoto\n \nNvidia (NVDA) has granted Amazon (AMZN) up to 364 days to pay for tens of billions of dollars worth of its advanced AI chips while offering Meta Platforms (META) a 90-day payment window, ...','2026-12-15',0.5544,'Nvidia gives Amazon up to a year to pay for AI chips - report','https://seekingalpha.com/news/4682410-nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips---report?feed_item_type=news',80),(4,'adam spatacco','Nvidia has shed trillions of dollars in market value amid a wave of negative headlines.\nBy Adam Spatacco â€“ Dec 14, 2026 at 8:00PM EST\n10 stocks we like better than Nvidia â€º\nOn Oct. 6, shares of Nvidia...','2026-12-15',0.3219,'Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap?','https://www.fool.com/investing/2026/12/14/nvidia-stock-is-down-46-is-it-a-no-brainer-buy-at-usd128-or-a-value-trap/',40),(5,'vuk zdinjak','Please enable JS and disable any ad blocker...','2026-12-15',0.22548,'â€˜Bank of Nvidiaâ€™ is closed and top analysts are finally noticing','https://www.thestreet.com/investing/stocks/bank-of-nvidia-is-closed-and-top-analysts-are-finally-noticing',4),(6,'newsbreak','Choose your location\n32K\nPosts\n15K\nFollowers\nStocktwits is the best way to find out what is happening right now around the markets, companies and assets you care about.\nWe continue to reimagine financ...','2026-12-15',0.19996,'Warren Buffettâ€™s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund','https://www.newsbreak.com/stocktwits-303303202/5070782118748-warren-buffett-s-wife-could-own-nearly-11-times-more-of-nvda-aapl-and-msft-than-berkshire-through-one-index-fund',4);
+INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'the insiders forum','...','2026-12-16',0,'Nvidia: Nearly $3 Trillion Eviscerated And Counting','https://seekingalpha.com/article/4978380-nvidia-nearly-3-trillion-eviscerated-and-counting',4),(2,'yahoo finance video','...','2026-12-16',-0.36704,'Nvidia stock is down 42%: Can it stage a comeback?','https://ca.finance.yahoo.com/video/nvidia-stock-is-down-42-can-it-stage-a-comeback-183332548.html',20),(3,'cision pr newswire','\n\n\n\nSearching for your content...\nIn-Language News\n\nContact Us\n\n\n 888-776-0942\n\nfrom 8 AM - 10 PM ET\n\n\n\n\n\nSearching for your content...\nDec 16, 2026, 13:23 ET\nShare this article\nSANTA CLARA, Calif., D...','2026-12-16',0.1981,'Inside a $115.8 Billion Quarter: The Vera Rubin Ramp and the Partners Building Around It','https://www.prnewswire.com/news-releases/inside-a-115-8-billion-quarter-the-vera-rubin-ramp-and-the-partners-building-around-it-302969668.html',4),(4,'andrew mcelroy','...','2026-12-16',0.36608,'Nvidia: -50% In 50 Days, Now At Major Support - A Complete Look At The Technicals','https://seekingalpha.com/article/4978370-nvidia-minus-50-percent-in-50-days-now-at-major-support-a-complete-look-at-the-technicals',4),(5,'alexander grover','...','2026-12-16',0,'Nvidia: The CUDA Moat Leaks, The Price Assumes A Rupture','https://seekingalpha.com/article/4978363-nvidia-the-cuda-moat-leaks-the-price-assumes-a-rupture',4),(6,'brian sozzi','...','2026-12-16',-0.47952,'Half of all AI companies could fail in the next 5 years, former Cisco CEO warns','https://ca.finance.yahoo.com/news/half-of-all-ai-companies-could-fail-in-the-next-5-years-former-cisco-ceo-warns-174137394.html',2),(7,'paige oamek','...','2026-12-16',0,'New York attorney general investigating Nvidia over affairs, Megaspeed relationship','https://ca.finance.yahoo.com/news/new-york-attorney-general-investigating-nvidia-over-affairs-megaspeed-relationship-173849172.html',20);
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -464,4 +465,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-15 19:54:57
+-- Dump completed on 2026-12-17  6:44:52

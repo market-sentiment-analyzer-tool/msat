@@ -113,6 +113,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 345435dd-d7cb-11f0-8f4d-da12f477d6a4:1-64,
 36a4a873-49cd-11f1-a0da-26761bdc245f:1-55,
 379c3cdf-2fd6-11f1-8565-22bc7831ff10:1-65,
+3a581ed4-f9e5-11f1-80cf-eaa456ac3d38:1-44,
 3ab76f08-559a-11f1-ada9-c2cf0ca40106:1-60,
 3afa5389-d298-11f1-97c7-3a10c237d93b:1-53,
 3b41130b-21b1-11f1-bda9-324ebe87096c:1-62,
@@ -441,7 +442,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -450,7 +451,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
 
 LOCK TABLES `NEWS_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'manshi mamtora','Cylonphoto\n \nNvidia (NVDA) has granted Amazon (AMZN) up to 364 days to pay for tens of billions of dollars worth of its advanced AI chips while offering Meta Platforms (META) a 90-day payment window, ...','2026-12-15',0.5544,'Nvidia gives Amazon up to a year to pay for AI chips - report','https://seekingalpha.com/news/4682410-nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips---report?feed_item_type=news',80),(2,'adam spatacco','Nvidia has shed trillions of dollars in market value amid a wave of negative headlines.\nBy Adam Spatacco â€“ Dec 14, 2026 at 8:00PM EST\n10 stocks we like better than Nvidia â€º\nOn Oct. 6, shares of Nvidia...','2026-12-15',0.3219,'Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap?','https://www.fool.com/investing/2026/12/14/nvidia-stock-is-down-46-is-it-a-no-brainer-buy-at-usd128-or-a-value-trap/',4),(3,'moz farooque','Please enable JS and disable any ad blocker...','2026-12-14',-0.38228,'Jim Cramer reveals painful Amazon stock mistake and 1-in-100 rule','https://www.thestreet.com/investing/stocks/jim-cramer-reveals-painful-amazon-stock-mistake-and-1-in-100-rule',40),(4,'investing.com','...','2026-12-14',0.28896,'Magnificent 7 scorecard: Alphabet leads, Tesla and Apple lag on valuation','https://www.investing.com/news/stock-market-news/magnificent-7-scorecard-alphabet-leads-tesla-and-apple-lag-on-valuation-93CH-5085825',2);
+INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'cision pr newswire','\n\n\n\nSearching for your content...\nIn-Language News\n\nContact Us\n\n\n 888-776-0942\n\nfrom 8 AM - 10 PM ET\n\n\n\n\n\nSearching for your content...\nDec 16, 2026, 13:35 ET\nShare this article\nCHICAGO, Dec. 16, 2026...','2026-12-16',0.54924,'Thirty-Minute Delivery Reaches 300 Cities as Retailers Head Into the Holiday Finish','https://www.prnewswire.com/news-releases/thirty-minute-delivery-reaches-300-cities-as-retailers-head-into-the-holiday-finish-302969688.html',4),(2,'cision pr newswire','\n\n\n\nSearching for your content...\nIn-Language News\n\nContact Us\n\n\n 888-776-0942\n\nfrom 8 AM - 10 PM ET\n\n\n\n\n\nSearching for your content...\nDec 16, 2026, 12:19 ET\nShare this article\nOptions Income from th...','2026-12-16',0.6569,'Direxion Expands Its Defined Income Boost Suite to Nine ETFs','https://www.prnewswire.com/news-releases/direxion-expands-its-defined-income-boost-suite-to-nine-etfs-302968905.html',4),(3,'brendan coffey','Datadog is growing fast and reporting profits, while SentinelOne carries essentially no debt but still posts a net loss.\nBy Brendan Coffey â€“ Updated Dec 16, 2026 at 10:36AM EST\n10 stocks we like bette...','2026-12-16',0.85,'Datadog vs. SentinelOne: Which Tech Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/16/datadog-vs-sentinelone-which-tech-stock-is-a-better-buy-for-2027/',4);
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -464,4 +465,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-15 19:54:56
+-- Dump completed on 2026-12-17  6:44:52

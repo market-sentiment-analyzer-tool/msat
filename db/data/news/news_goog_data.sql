@@ -113,6 +113,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 345435dd-d7cb-11f0-8f4d-da12f477d6a4:1-64,
 36a4a873-49cd-11f1-a0da-26761bdc245f:1-55,
 379c3cdf-2fd6-11f1-8565-22bc7831ff10:1-65,
+3a581ed4-f9e5-11f1-80cf-eaa456ac3d38:1-44,
 3ab76f08-559a-11f1-ada9-c2cf0ca40106:1-60,
 3afa5389-d298-11f1-97c7-3a10c237d93b:1-53,
 3b41130b-21b1-11f1-bda9-324ebe87096c:1-62,
@@ -441,7 +442,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -450,7 +451,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'a.j. button','...','2026-12-14',0.3372,'Alphabet: Neon Is A True Game-Changer (Rating Upgrade)','https://seekingalpha.com/article/4977671-alphabet-neon-true-game-changer-rating-upgrade',4),(2,'lyle daly','Anthropic stock is trading well above its IPO price, and the hype may be outrunning the fundamentals.\nBy Lyle Daly â€“ Dec 14, 2026 at 7:45AM EST\n10 stocks we like better than Anthropic â€º\nAnthropic (ANT...','2026-12-14',-0.24622,'Is Anthropic Overvalued?','https://www.fool.com/investing/2026/12/14/is-anthropic-overvalued/',4),(3,'john ballard','From AI to digital banking, these market leaders can grow for a long time.\nBy John Ballard â€“ Dec 14, 2026 at 6:41AM EST\n10 stocks we like better than Alphabet â€º\nThe best growth stocks to hold for 20 y...','2026-12-14',0.86846,'2 Exceptional Growth Stocks to Buy in December and Hold for 20 Years','https://www.fool.com/investing/2026/12/14/2-exceptional-growth-stocks-to-buy-in-december-and-hold-for-20-years/',4),(4,'trevor jennewine','SpaceX is benefiting from extraordinary demand for artificial intelligence infrastructure, but the stock trades at a remarkably expensive valuation.\nBy Trevor Jennewine â€“ Dec 14, 2026 at 4:30AM EST\n10...','2026-12-14',0.19992,'Billionaire Philippe Laffont Sells Alphabet Stock and Buys an AI Stock That Could Soar 450% in 2027, According to a Wall Street Analyst','https://www.fool.com/investing/2026/12/14/philippe-laffont-sell-alphabet-buy-ai-stock-soar-450/',4),(5,'geoffrey seiler','These tech stocks are on sale for the holidays, trading at forward P/Es below 11x. \nBy Geoffrey Seiler â€“ Dec 14, 2026 at 3:14AM EST\n10 stocks we like better than SK Hynix â€º\nAI stocks are all about gro...','2026-12-14',0.73634,'5 Cheap Tech Stocks to Buy Before the New Year','https://www.fool.com/investing/2026/12/14/5-cheap-tech-stocks-to-buy-before-the-new-year/',4);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'cision pr newswire','\n\n\n\nSearching for your content...\nIn-Language News\n\nContact Us\n\n\n 888-776-0942\n\nfrom 8 AM - 10 PM ET\n\n\n\n\n\nSearching for your content...\nDec 16, 2026, 13:25 ET\nShare this article\nOMAHA, Neb., Dec. 16, ...','2026-12-16',0.3598,'Remembering the Oracle of Omaha Through the Four Stocks at the Top of the Portfolio He Built','https://www.prnewswire.com/news-releases/remembering-the-oracle-of-omaha-through-the-four-stocks-at-the-top-of-the-portfolio-he-built-302969671.html',4),(2,'yahoo finance','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-16',0.1341,'Stock market today: S&P 500, Nasdaq drift higher with Nvidia stock rise as Dow sinks','https://www.bundle.app/en/finance/stock-market-today-sp-500-nasdaq-drift-higher-with-nvidia-stock-rise-as-dow-sinks-836137C0-88B6-5A75-B400-9B1E1B4BF142',4),(3,'yahoo finance','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-16',0.1341,'Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher','https://www.bundle.app/en/finance/stock-market-today-dow-sp-500-nasdaq-rebound-as-nvidia-micron-lead-chip-sector-higher-2168AA91-96DC-51D0-8DF2-85F285F19585',4),(4,'daniel howley','...','2026-12-15',0,'OpenAI goes big on voice-controlled AI with Skydive app','https://ca.finance.yahoo.com/news/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html',2);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -464,4 +465,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-15 19:54:56
+-- Dump completed on 2026-12-17  6:44:52

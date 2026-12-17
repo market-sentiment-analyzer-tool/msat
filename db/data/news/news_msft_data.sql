@@ -113,6 +113,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 345435dd-d7cb-11f0-8f4d-da12f477d6a4:1-64,
 36a4a873-49cd-11f1-a0da-26761bdc245f:1-55,
 379c3cdf-2fd6-11f1-8565-22bc7831ff10:1-65,
+3a581ed4-f9e5-11f1-80cf-eaa456ac3d38:1-44,
 3ab76f08-559a-11f1-ada9-c2cf0ca40106:1-60,
 3afa5389-d298-11f1-97c7-3a10c237d93b:1-53,
 3b41130b-21b1-11f1-bda9-324ebe87096c:1-62,
@@ -450,7 +451,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
 
 LOCK TABLES `NEWS_MSFT_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'marketbeat','Microsoft Corporation (NASDAQ:MSFT - Get Free Report) has earned a consensus rating of \"Moderate Buy\" from the forty-eight ratings firms that are currently covering the stock, MarketBeat Ratings repor...','2026-12-15',0.2,'Microsoft Corporation (NASDAQ:MSFT) Stock Has Average Target Price of $613.02 According to Brokerages','https://www.marketbeat.com/instant-alerts/consensus-microsoft-corporation-nasdaq-msft-stock-has-average-target-price-of-61302-according-to-brokerages-2026-12-15/',40),(2,'adam spatacco','Nvidia has shed trillions of dollars in market value amid a wave of negative headlines.\nBy Adam Spatacco â€“ Dec 14, 2026 at 8:00PM EST\n10 stocks we like better than Nvidia â€º\nOn Oct. 6, shares of Nvidia...','2026-12-15',0.3219,'Nvidia Stock Is Down 46%. Is It a No-Brainer Buy at $127 or a Value Trap?','https://www.fool.com/investing/2026/12/14/nvidia-stock-is-down-46-is-it-a-no-brainer-buy-at-usd128-or-a-value-trap/',4),(3,'newsbreak','Choose your location\n32K\nPosts\n15K\nFollowers\nStocktwits is the best way to find out what is happening right now around the markets, companies and assets you care about.\nWe continue to reimagine financ...','2026-12-15',0.19996,'Warren Buffettâ€™s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund','https://www.newsbreak.com/stocktwits-303303202/5070782118748-warren-buffett-s-wife-could-own-nearly-11-times-more-of-nvda-aapl-and-msft-than-berkshire-through-one-index-fund',40),(4,'shane hupp','...','2026-12-14',0,'Microsoft (NASDAQ:MSFT) Stock Falls 2.7% â€“ Whatâ€™s Next?','https://www.tickerreport.com/banking-finance/13694429/microsoft-nasdaqmsft-stock-falls-2-7-whats-next.html',20);
+INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'cision pr newswire','\n\n\n\nSearching for your content...\nIn-Language News\n\nContact Us\n\n\n 888-776-0942\n\nfrom 8 AM - 10 PM ET\n\n\n\n\n\nSearching for your content...\nDec 16, 2026, 12:19 ET\nShare this article\nOptions Income from th...','2026-12-16',0.6569,'Direxion Expands Its Defined Income Boost Suite to Nine ETFs','https://www.prnewswire.com/news-releases/direxion-expands-its-defined-income-boost-suite-to-nine-etfs-302968905.html',4),(2,'brendan coffey','Datadog is growing fast and reporting profits, while SentinelOne carries essentially no debt but still posts a net loss.\nBy Brendan Coffey â€“ Updated Dec 16, 2026 at 10:36AM EST\n10 stocks we like bette...','2026-12-16',0.85,'Datadog vs. SentinelOne: Which Tech Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/16/datadog-vs-sentinelone-which-tech-stock-is-a-better-buy-for-2027/',4),(3,'billy duberstein','Oracle put several AI fears to bed, even though the market remains skeptical.\nBy Billy Duberstein â€“ Dec 16, 2026 at 10:15AM EST\n10 stocks we like better than Oracle â€º\nArtificial-intelligence stocks ha...','2026-12-16',0.5947,'Did Oracle Just Save the AI Trade?','https://www.fool.com/investing/2026/12/16/did-oracle-just-save-the-ai-trade/',4),(4,'colin laidley','...','2026-12-16',0,'AI Investment Nearly Doubled This Year. Investors Are Bracing for a Slowdown in 2027','https://www.morningstar.com/markets/ai-investment-nearly-doubled-this-year-investors-are-bracing-slowdown-2027',2);
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -464,4 +465,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-15 19:54:57
+-- Dump completed on 2026-12-17  6:44:52
