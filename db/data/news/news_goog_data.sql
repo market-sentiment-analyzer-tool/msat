@@ -111,6 +111,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 3425022f-298f-11f1-8e1d-b2c4246b1c92:1-54,
 342f40e7-9b73-11f1-b03c-5afb066f576b:1-65,
 345435dd-d7cb-11f0-8f4d-da12f477d6a4:1-64,
+366f641e-faa8-11f1-aaae-9aed894c00a0:1-55,
 36a4a873-49cd-11f1-a0da-26761bdc245f:1-55,
 379c3cdf-2fd6-11f1-8565-22bc7831ff10:1-65,
 3a581ed4-f9e5-11f1-80cf-eaa456ac3d38:1-44,
@@ -442,7 +443,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -451,7 +452,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'cision pr newswire','\n\n\n\nSearching for your content...\nIn-Language News\n\nContact Us\n\n\n 888-776-0942\n\nfrom 8 AM - 10 PM ET\n\n\n\n\n\nSearching for your content...\nDec 16, 2026, 13:25 ET\nShare this article\nOMAHA, Neb., Dec. 16, ...','2026-12-16',0.3598,'Remembering the Oracle of Omaha Through the Four Stocks at the Top of the Portfolio He Built','https://www.prnewswire.com/news-releases/remembering-the-oracle-of-omaha-through-the-four-stocks-at-the-top-of-the-portfolio-he-built-302969671.html',4),(2,'yahoo finance','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-16',0.1341,'Stock market today: S&P 500, Nasdaq drift higher with Nvidia stock rise as Dow sinks','https://www.bundle.app/en/finance/stock-market-today-sp-500-nasdaq-drift-higher-with-nvidia-stock-rise-as-dow-sinks-836137C0-88B6-5A75-B400-9B1E1B4BF142',4),(3,'yahoo finance','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-16',0.1341,'Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher','https://www.bundle.app/en/finance/stock-market-today-dow-sp-500-nasdaq-rebound-as-nvidia-micron-lead-chip-sector-higher-2168AA91-96DC-51D0-8DF2-85F285F19585',4),(4,'daniel howley','...','2026-12-15',0,'OpenAI goes big on voice-controlled AI with Skydive app','https://ca.finance.yahoo.com/news/openai-goes-big-on-voice-controlled-ai-with-skydive-app-195018085.html',2);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'lyle daly','These three AI companies, covering memory, custom chips, and chipmaking tools, could have a strong 2027 if the Nasdaq rebounds.\nBy Lyle Daly â€“ Dec 16, 2026 at 11:28PM EST\n10 stocks we like better than...','2026-12-17',0.63368,'History Says the Nasdaq Could Rebound in 2027. 3 AI Stocks to Buy Before It Does.','https://www.fool.com/investing/2026/12/16/history-says-the-nasdaq-could-rebound-in-2027-3-ai-stocks-to-buy-before-it-does/',4),(2,'martin smith','Home Â» Business Â» Google FTC Settlement: $1B Over Childrenâ€™s AI Privacy\nWASHINGTON â€” December 16, 2026 â€” STL.News â€” The Google FTC settlement announced Wednesday would require Google to pay $1 billion...','2026-12-16',0.19848,'Google FTC Settlement: $1B Over Childrenâ€™s AI Privacy','https://www.stl.news/google-ftc-settlement-childrens-ai-privacy/',40),(3,'cision pr newswire','...','2026-12-16',0.16184,'Remembering the Oracle of Omaha Through the Four Stocks at the Top of the Portfolio He Built','https://www.prnewswire.com/news-releases/remembering-the-oracle-of-omaha-through-the-four-stocks-at-the-top-of-the-portfolio-he-built-302969671.html',2),(4,'yahoo finance','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-16',0.1341,'Stock market today: S&P 500, Nasdaq drift higher with Nvidia stock rise as Dow sinks','https://www.bundle.app/en/finance/stock-market-today-sp-500-nasdaq-drift-higher-with-nvidia-stock-rise-as-dow-sinks-836137C0-88B6-5A75-B400-9B1E1B4BF142',4),(5,'yahoo finance','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-16',0.1341,'Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher','https://www.bundle.app/en/finance/stock-market-today-dow-sp-500-nasdaq-rebound-as-nvidia-micron-lead-chip-sector-higher-2168AA91-96DC-51D0-8DF2-85F285F19585',4);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -465,4 +466,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-17  6:44:52
+-- Dump completed on 2026-12-18  6:00:37
