@@ -314,6 +314,7 @@ c3b87b52-1778-11f1-85a0-b6ae855d4b2c:1-62,
 c418b3d7-914a-11f1-ad3b-06a3680cf3f9:1-54,
 c431a193-2f0e-11f1-adc6-06212b971ab9:1-64,
 c59f6303-b3a4-11f0-bc3d-3a2225d2e71c:1-64,
+c5eccc4f-fb6f-11f1-8de1-76f07fad11cf:1-54,
 c62107a1-138b-11f1-96a2-cee3f645ea63:1-60,
 c639eef0-cf26-11f0-bcee-be38e0603c11:1-57,
 c6bf6d14-a8e6-11f1-a88e-caf3e7f52722:1-57,
@@ -443,7 +444,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -452,7 +453,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
 
 LOCK TABLES `NEWS_NVDA_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'natasha abellard','\nReference #18.b037cb17.1797573632.36a7e19e\nhttps://errors.edgesuite.net/18.b037cb17.1797573632.36a7e19e\n\nhttps://errors.edgesuite.net/18.b037cb17.1797573632.36a7e19e...','2026-12-17',0,'Micron reports after the closing bell. What Jim Cramer sees happening with the stock','https://www.cnbc.com/investingclub/2026/12/17/micron-reports-after-the-closing-bell-what-jim-cramer-sees-happening-with-the-stock.html',40),(2,'caleb silver','...','2026-12-17',0.28896,'For Individual Investors, the Thrill is Gone from the Stock Market','https://www.investopedia.com/for-individual-investors-the-thrill-is-gone-from-the-stock-market-12386933',2),(3,'alanna baker','...','2026-12-17',0.2368,'NVIDIA (NASDAQ:NVDA) Shares Unloaded by Rep. Gilbert Ray Cisneros, Jr.','https://www.thelincolnianonline.com/2026/12/17/nvidia-nasdaqnvda-shares-unloaded-by-rep-gilbert-ray-cisneros-jr.html',20),(4,'the arora report','This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i...','2026-12-17',-0.48784,'Will AI Stock Rally Continue? Lutnick Holds A Trump Card, But Oil Could Kill The Buzz','https://www.benzinga.com/opinion/26/12/64256289/will-ai-stock-rally-continue-lutnick-holds-a-trump-card-but-oil-could-kill-the-buzz',8),(5,'vinay utham','...','2026-12-17',-0.11168,'Nvidia: A Broken Trade, Not (Yet) A Broken Investment (Rating Downgrade)','https://seekingalpha.com/article/4978689-nvidia-a-broken-trade-not-yet-a-broken-investment-rating-downgrade',4),(6,'investing.com','...','2026-12-17',0,'Nvidia and AMD among market cap stock movers on Thursday','https://ca.investing.com/news/stock-market-news/nvidia-and-amd-among-market-cap-stock-movers-on-thursday-93CH-5019380',20),(7,'jake conley','...','2026-12-17',0,'Lutnick says he expects Alice Huang and associate to be indicted soon','https://ca.finance.yahoo.com/news/lutnick-says-he-expects-alice-huang-and-associate-to-be-indicted-soon-152644625.html',2);
+INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'prosper junior bakiny','Amazon and Walmart have strong enough businesses to navigate recent issues.\nBy Prosper Junior Bakiny â€“ Dec 18, 2026 at 12:00PM EST\n10 stocks we like better than Amazon â€º\nThe tech-heavy Nasdaq Composit...','2026-12-18',0.70942,'The Nasdaq Is in a Correction. 2 Consumer Stocks to Buy and Hold Through the Volatility','https://www.fool.com/investing/2026/12/18/the-nasdaq-is-in-a-correction-2-consumer-stocks-to-buy-and-hold-through-the-volatility/',4),(2,'rizwan ansari','...','2026-12-18',0.02064,'AI Boom Is Over: Louis-Vincent Gave Warns Tech Faces Tough 2027','https://coinpedia.org/news/ai-boom-is-over-louis-vincent-gave-warns-tech-faces-tough-2027/',2),(3,'daniel howley','...','2026-12-18',-0.57472,'Nvidia reportedly upping chip compliance controls amid smuggling scandal','https://ca.finance.yahoo.com/news/nvidia-reportedly-upping-chip-compliance-controls-amid-smuggling-scandal-152203156.html',20),(4,'the techie','...','2026-12-18',-0.27296,'Nvidia Is Not A Safe Haven, Yet (Rating Upgrade)','https://seekingalpha.com/article/4978987-nvidia-is-not-a-safe-haven-yet-rating-upgrade',40),(5,'tim beyers','The best-performing stock in a portfolio can still become a problem.\nBy Tim Beyers â€“ Updated Dec 18, 2026 at 9:35AM EST\n10 stocks we like better than Nvidia â€º\nBy Tim BeyersTeam Rule Breakers\nFor years...','2026-12-18',0.43444,'Nvidia Taught Me to Love Selling','https://www.fool.com/investing/2026/12/18/nvidia-taught-me-to-love-selling/',40);
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -466,4 +467,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-18  6:00:37
+-- Dump completed on 2026-12-19  5:49:05

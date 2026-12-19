@@ -314,6 +314,7 @@ c3b87b52-1778-11f1-85a0-b6ae855d4b2c:1-62,
 c418b3d7-914a-11f1-ad3b-06a3680cf3f9:1-54,
 c431a193-2f0e-11f1-adc6-06212b971ab9:1-64,
 c59f6303-b3a4-11f0-bc3d-3a2225d2e71c:1-64,
+c5eccc4f-fb6f-11f1-8de1-76f07fad11cf:1-54,
 c62107a1-138b-11f1-96a2-cee3f645ea63:1-60,
 c639eef0-cf26-11f0-bcee-be38e0603c11:1-57,
 c6bf6d14-a8e6-11f1-a88e-caf3e7f52722:1-57,
@@ -443,7 +444,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -452,7 +453,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'lyle daly','These three AI companies, covering memory, custom chips, and chipmaking tools, could have a strong 2027 if the Nasdaq rebounds.\nBy Lyle Daly â€“ Dec 16, 2026 at 11:28PM EST\n10 stocks we like better than...','2026-12-17',0.63368,'History Says the Nasdaq Could Rebound in 2027. 3 AI Stocks to Buy Before It Does.','https://www.fool.com/investing/2026/12/16/history-says-the-nasdaq-could-rebound-in-2027-3-ai-stocks-to-buy-before-it-does/',4),(2,'martin smith','Home Â» Business Â» Google FTC Settlement: $1B Over Childrenâ€™s AI Privacy\nWASHINGTON â€” December 16, 2026 â€” STL.News â€” The Google FTC settlement announced Wednesday would require Google to pay $1 billion...','2026-12-16',0.19848,'Google FTC Settlement: $1B Over Childrenâ€™s AI Privacy','https://www.stl.news/google-ftc-settlement-childrens-ai-privacy/',40),(3,'cision pr newswire','...','2026-12-16',0.16184,'Remembering the Oracle of Omaha Through the Four Stocks at the Top of the Portfolio He Built','https://www.prnewswire.com/news-releases/remembering-the-oracle-of-omaha-through-the-four-stocks-at-the-top-of-the-portfolio-he-built-302969671.html',2),(4,'yahoo finance','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-16',0.1341,'Stock market today: S&P 500, Nasdaq drift higher with Nvidia stock rise as Dow sinks','https://www.bundle.app/en/finance/stock-market-today-sp-500-nasdaq-drift-higher-with-nvidia-stock-rise-as-dow-sinks-836137C0-88B6-5A75-B400-9B1E1B4BF142',4),(5,'yahoo finance','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-16',0.1341,'Stock market today: Dow, S&P 500, Nasdaq rebound as Nvidia, Micron lead chip sector higher','https://www.bundle.app/en/finance/stock-market-today-dow-sp-500-nasdaq-rebound-as-nvidia-micron-lead-chip-sector-higher-2168AA91-96DC-51D0-8DF2-85F285F19585',4);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'namrata sen','This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i...','2026-12-18',0.5896,'Microsoft Quietly Withheld Copilot Numbers? Quarterly Paid Seat Growth Reportedly Falls to Less Than One-Third','https://www.benzinga.com/markets/tech/26/12/64284254/microsoft-quietly-withheld-copilot-numbers-quarterly-paid-seat-growth-reportedly-falls-to-less-than-one-third',8),(2,'keith speights','Anthropic became a trillion-dollar company almost overnight. Is there still room to run?\nBy Keith Speights â€“ Dec 18, 2026 at 4:30AM EST\n10 stocks we like better than Anthropic â€º\nAnthropic (ANT +12.78%...','2026-12-18',0.7874,'Anthropic Is Already Worth More Than All but 7 Companies in the S&P 500. Is It Too Late to Buy the Stock?','https://www.fool.com/investing/2026/12/18/anthropic-is-already-worth-more-than-all-but-7-companies-in-the-s-and-p-500-is-it-too-late-to-buy-the-stock/',4);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -466,4 +467,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-18  6:00:37
+-- Dump completed on 2026-12-19  5:49:04
