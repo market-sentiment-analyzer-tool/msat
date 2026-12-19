@@ -111,6 +111,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 3425022f-298f-11f1-8e1d-b2c4246b1c92:1-54,
 342f40e7-9b73-11f1-b03c-5afb066f576b:1-65,
 345435dd-d7cb-11f0-8f4d-da12f477d6a4:1-64,
+366f641e-faa8-11f1-aaae-9aed894c00a0:1-55,
 36a4a873-49cd-11f1-a0da-26761bdc245f:1-55,
 379c3cdf-2fd6-11f1-8565-22bc7831ff10:1-65,
 3a581ed4-f9e5-11f1-80cf-eaa456ac3d38:1-44,
@@ -127,6 +128,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 3e1e525e-e5f3-11f0-9a9d-6ede5e4d8afe:1-64,
 3e9e652b-4dbb-11f1-b141-76f7c24ac0b2:1-47,
 4138df5a-6a11-11f1-853a-225e0ca3e733:1-56,
+41eee21a-fb66-11f1-bfec-6adddbf8a23c:1-91,
 42820d3b-e647-11f1-9cab-c6a7c74479ba:1-57,
 432f005b-6ad6-11f1-9cff-72fa8093ff6e:1-66,
 44aa5e94-cb38-11f0-b38b-0aff0044bf67:1-59,
@@ -147,7 +149,6 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 4db814b5-dbbb-11f0-af80-ae09ae153eea:1-67,
 4f39e10d-4f4e-11f1-bb3d-22fec7d8e07f:1-58,
 51b812ff-b259-11f1-b8d8-b6af04afae6e:1-53,
-52ad80a3-fa9e-11f1-9d32-963f83818f1e:1-120,
 5399e427-dd4b-11f0-a314-b2a77fb690bd:1-61,
 551aea68-c858-11f1-aea2-6adad17a285a:1-51,
 5547c09b-4cf5-11f1-ae4d-bacad39c2278:1-52,
@@ -443,7 +444,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -452,7 +453,6 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
 
 LOCK TABLES `REDDIT_AAPL_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` DISABLE KEYS */;
-INSERT INTO `REDDIT_AAPL_DATA` VALUES (1,'AAPL','1ymwwzu','19u93xkatwomb','2026-12-17',5,-0.5574,'Shit post reported'),(2,'AAPL','1ymwwzu','19u8z41ufc7tx','2026-12-17',2,0.7506,'Wow, what a bold prediction. How about on Jan 1st? '),(3,'Wallstreetbetsnew','1ymz0il','19u9fciwp0yzp','2026-12-17',4,0,'Hmmmm'),(4,'Wallstreetbetsnew','1ymz0il','19u9fdjdewysj','2026-12-17',2,-0.8156,'So they are looking at how we use energy and reduce waste, do they have a product? What are they selling?'),(5,'Wallstreetbetsnew','1ymz0il','19u9j4wrqadr9','2026-12-17',1,0,'https://preview.redd.it/o99o4ntly48i1.jpeg?width=1125&format=pjpg&auto=webp&s=2f08f5d2b41c2605ae92c00c9e6d4dad1377f12c'),(6,'Wallstreetbetsnew','1ymz0il','19u9pqi80lh5t','2026-12-17',1,-0.1759,'This reads like a trendy LinkedIn post :( \n\nGive \n\nMe\n\nProper\n\nParagraphs!'),(7,'Wallstreetbetsnew','1ymz0il','19uacg9a7ufqc','2026-12-18',1,-0.367,'Large corporations generally have substantial legal teams, investor relations departments and financial resources. Smaller listed companies don\'t necessarily enjoy the same advantages when dealing with negative publicity.');
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -466,4 +466,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-18  4:52:07
+-- Dump completed on 2026-12-19  4:43:54

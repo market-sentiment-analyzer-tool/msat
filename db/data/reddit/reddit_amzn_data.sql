@@ -111,6 +111,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 3425022f-298f-11f1-8e1d-b2c4246b1c92:1-54,
 342f40e7-9b73-11f1-b03c-5afb066f576b:1-65,
 345435dd-d7cb-11f0-8f4d-da12f477d6a4:1-64,
+366f641e-faa8-11f1-aaae-9aed894c00a0:1-55,
 36a4a873-49cd-11f1-a0da-26761bdc245f:1-55,
 379c3cdf-2fd6-11f1-8565-22bc7831ff10:1-65,
 3a581ed4-f9e5-11f1-80cf-eaa456ac3d38:1-44,
@@ -127,6 +128,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 3e1e525e-e5f3-11f0-9a9d-6ede5e4d8afe:1-64,
 3e9e652b-4dbb-11f1-b141-76f7c24ac0b2:1-47,
 4138df5a-6a11-11f1-853a-225e0ca3e733:1-56,
+41eee21a-fb66-11f1-bfec-6adddbf8a23c:1-91,
 42820d3b-e647-11f1-9cab-c6a7c74479ba:1-57,
 432f005b-6ad6-11f1-9cff-72fa8093ff6e:1-66,
 44aa5e94-cb38-11f0-b38b-0aff0044bf67:1-59,
@@ -147,7 +149,6 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 4db814b5-dbbb-11f0-af80-ae09ae153eea:1-67,
 4f39e10d-4f4e-11f1-bb3d-22fec7d8e07f:1-58,
 51b812ff-b259-11f1-b8d8-b6af04afae6e:1-53,
-52ad80a3-fa9e-11f1-9d32-963f83818f1e:1-120,
 5399e427-dd4b-11f0-a314-b2a77fb690bd:1-61,
 551aea68-c858-11f1-aea2-6adad17a285a:1-51,
 5547c09b-4cf5-11f1-ae4d-bacad39c2278:1-52,
@@ -443,7 +444,7 @@ CREATE TABLE `REDDIT_AMZN_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=15 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -452,7 +453,6 @@ CREATE TABLE `REDDIT_AMZN_DATA` (
 
 LOCK TABLES `REDDIT_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `REDDIT_AMZN_DATA` VALUES (1,'ValueInvesting','1yn5xbm','19u9l5hdy1o4h','2026-12-17',22,0.7319,'I can ask the question the other way around.\n\nIs it better for companies to keep stacking their cash and not investing it? Where will future profits come from if their current products won\'t be relevant in the future anymore?'),(2,'ValueInvesting','1yn5xbm','19u9lhg9hrecj','2026-12-17',5,-0.2263,'Capex sucks during the process, but can lead to bigger things down the road. Is the money getting put to good use or is it being burned? That is the real question.'),(3,'ValueInvesting','1yn5xbm','19u9l95fgtgtc','2026-12-17',4,0.3335,'Your FCF line leaves out the part growing fastest: lease commitments that have not started. Microsoft alone carries $364.6B of those, and they sit in the lease note rather than in capex or operating cash flow. The debt doubling to $410B is already being priced in credit, with data centre ABS spreads widening from roughly 280bp to 370bp at BBB since late September and tech investment grade net issuance at $242B through October, nearly double all of 2025, while $1.418T of Treasury net issuance from October through March sits in the same queue. So the question is not whether they could cut capex but what it costs to keep it. Would you read the spread widening as the first real signal?'),(4,'ValueInvesting','1yn5xbm','19u9l8a06az50','2026-12-17',3,-0.6597,'Microsoft also went down for a couple days due to firing all their developers.'),(5,'ValueInvesting','1yn5xbm','19u9n7th7wt42','2026-12-17',3,0.9473,'\\> Microsoft\n\nHas better accountants. They moved a lot of their \"spending\" into an array of special purpose vehicles, and leases,  and then sold 25 billion of bonds the day after its numbers came out (AAA bonds at that). \n\nI would ask another question: When has an internal effort at Facebook ever resulted in a massive win. They drove the oculus into the ground and burned a massive pile of cash on the metaverse.  The whole unit (glasses, oculus) is a 2 billion dollar business - but its units look like couch cushion money in the grand scheme of things. \n\nApple fast followed with its own headset, arguably a better product, that might as well not exist. \n\nDo you think Mark Zuckerburgs track record of internal investments and programs is going to turn out any different than his past efforts?'),(6,'ValueInvesting','1yn5xbm','19u9or5md5g85','2026-12-17',2,-0.0869,'The two issues with your thesis...\n\nYou don\'t differentiate growth capex from maintenance capex. Growth capex can be capitalized so spanking a stock for upfront investments here doesn\'t seem fair.\n\nThen there is the in-house vs outsource debate.  GOOG, META, AMZN are building in house. MSFT is doing a hybrid approach and as Elon Musk put it has vertically integrated itself with OpenAI.  Because they are so interconnected, you have to consider OpenAI\'s capex spending with MSFT\'s.'),(7,'ValueInvesting','1yn5xbm','19u9l2kxbwvhc','2026-12-17',1,-0.5423,'Short them op'),(8,'ValueInvesting','1yn5xbm','19u9mm7tn5y05','2026-12-17',1,0.7505,'Youâ€™re not being too negative youâ€™re actually hitting the exact blind spot in how people are valuing these on P/E right now.\n\nThe headline Net Income vs. FCF gap is just a timing lag. As that $202B quarterly capex moves onto the balance sheet, it hits the income statement over the next 4â€“6 years as D&A. If AI hardware ends up with a shorter real economic life than the accounting useful life, reported operating margins are going to look a lot worse later than they do today.\n\nGood catch on excluding finance leases too once you fold in finance lease obligations (especially for data center buildouts), true adjusted net debt and FCF conversion look even tighter than the headline debt numbers suggest. Until AI capex turns into verifiable incremental cash flow, valuing these strictly off GAAP P/E misses the whole capital-intensity shift.'),(9,'ValueInvesting','1yn5xbm','19u9o0h0tmcm8','2026-12-17',1,0,'Leases. Microsoft uses far more leases.'),(10,'ValueInvesting','1yn5xbm','19u9pg85ve2cg','2026-12-17',1,0.2263,'\nSome of this accounting math doesn\'t math. They\'re not accounting for bond issuances.\n\nMicrosoft sold 25M in bonds and bought back about the same amount in stock vs GOOG sold 25M in bonds AND diluted shares for 24M. '),(11,'ValueInvesting','1yn5xbm','19u9tsz1kyue9','2026-12-17',1,-0.34,'Burned cash as a poor framing.  They built assets. '),(12,'ValueInvesting','1yn5xbm','19ua9iy78e5b9','2026-12-18',1,-0.1779,'Microsoft core businesses will do fine long term. New businesses will use vibe coded softwares, as they grow they will need to interact with other businesses and defer back to Microsoft softwares. '),(13,'ValueInvesting','1yn5xbm','19uadszbv0odd','2026-12-18',1,-0.6825,'that explains why Microslop products are generally so shit'),(14,'ValueInvesting','1yn5xbm','19u9srg3ye9nm','2026-12-17',0,0.7407,'The P/E isn\'t wrong, it\'s just measuring a different thing now. $94B of net income against $202B of capex means earnings and cash have split apart, and that $88B swing in free cash flow is being covered with the extra \\~$204B of debt. I\'d watch interest expense and depreciation over the next few years, because that capex comes back as depreciation and pushes reported earnings down long after the spending happens. Even Microsoft isn\'t getting credit for being the exception: it\'s around $441 today, about -21.2% from its $559 high.');
 /*!40000 ALTER TABLE `REDDIT_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -466,4 +466,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-18  4:52:07
+-- Dump completed on 2026-12-19  4:43:54
