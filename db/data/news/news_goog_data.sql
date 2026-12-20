@@ -236,6 +236,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 8c530a4c-a37b-11f1-a317-1a21ce6c66a5:1-62,
 8c9e21e7-0568-11f1-b4b5-061ab459d6a8:1-59,
 8d927fab-ca6f-11f0-be0e-decd01ef5402:1-64,
+8fe0a079-fc38-11f1-ba9c-fe7f1a3ae08a:1-58,
 8ff4021e-06fb-11f1-a376-dec5e39c2bff:1-63,
 9080b05f-782c-11f1-b2a4-ea2b35b245d6:1-64,
 90a7c380-f4aa-11f1-94e9-863d06ce602d:1-42,
@@ -444,7 +445,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -453,7 +454,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'namrata sen','This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i...','2026-12-18',0.5896,'Microsoft Quietly Withheld Copilot Numbers? Quarterly Paid Seat Growth Reportedly Falls to Less Than One-Third','https://www.benzinga.com/markets/tech/26/12/64284254/microsoft-quietly-withheld-copilot-numbers-quarterly-paid-seat-growth-reportedly-falls-to-less-than-one-third',8),(2,'keith speights','Anthropic became a trillion-dollar company almost overnight. Is there still room to run?\nBy Keith Speights â€“ Dec 18, 2026 at 4:30AM EST\n10 stocks we like better than Anthropic â€º\nAnthropic (ANT +12.78%...','2026-12-18',0.7874,'Anthropic Is Already Worth More Than All but 7 Companies in the S&P 500. Is It Too Late to Buy the Stock?','https://www.fool.com/investing/2026/12/18/anthropic-is-already-worth-more-than-all-but-7-companies-in-the-s-and-p-500-is-it-too-late-to-buy-the-stock/',4);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'jake lerch','Google has two ways to make money off the same question. Iâ€™m starting to wonder how much itâ€™ll spend to answer it.\nBy Jake Lerch â€“ Dec 18, 2026 at 1:22PM EST\n10 stocks we like better than Alphabet â€º\nW...','2026-12-18',0.47182,'2 Reasons to Buy Alphabet Stock Heading Into 2027, and 1 Reason to Hesitate','https://www.fool.com/investing/2026/12/18/2-reasons-to-buy-alphabet-stock-heading-into-2027-and-1-reason-to-hesitate/',4),(2,'namrata sen','This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i...','2026-12-18',0.5896,'Microsoft Quietly Withheld Copilot Numbers? Quarterly Paid Seat Growth Reportedly Falls to Less Than One-Third','https://www.benzinga.com/markets/tech/26/12/64284254/microsoft-quietly-withheld-copilot-numbers-quarterly-paid-seat-growth-reportedly-falls-to-less-than-one-third',8),(3,'keith speights','Anthropic became a trillion-dollar company almost overnight. Is there still room to run?\nBy Keith Speights â€“ Dec 18, 2026 at 4:30AM EST\n10 stocks we like better than Anthropic â€º\nAnthropic (ANT +12.78%...','2026-12-18',0.7874,'Anthropic Is Already Worth More Than All but 7 Companies in the S&P 500. Is It Too Late to Buy the Stock?','https://www.fool.com/investing/2026/12/18/anthropic-is-already-worth-more-than-all-but-7-companies-in-the-s-and-p-500-is-it-too-late-to-buy-the-stock/',4);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -467,4 +468,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-19  5:49:04
+-- Dump completed on 2026-12-20  5:46:17
