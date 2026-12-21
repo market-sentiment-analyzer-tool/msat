@@ -236,6 +236,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 8c530a4c-a37b-11f1-a317-1a21ce6c66a5:1-62,
 8c9e21e7-0568-11f1-b4b5-061ab459d6a8:1-59,
 8d927fab-ca6f-11f0-be0e-decd01ef5402:1-64,
+8fe0a079-fc38-11f1-ba9c-fe7f1a3ae08a:1-58,
 8ff4021e-06fb-11f1-a376-dec5e39c2bff:1-63,
 9080b05f-782c-11f1-b2a4-ea2b35b245d6:1-64,
 90a7c380-f4aa-11f1-94e9-863d06ce602d:1-42,
@@ -312,6 +313,7 @@ c18fe19a-978e-11f1-8a24-ae491ea6b9d2:1-57,
 c3af7800-5989-11f1-b11d-a2471fd12bae:1-61,
 c3b87b52-1778-11f1-85a0-b6ae855d4b2c:1-62,
 c418b3d7-914a-11f1-ad3b-06a3680cf3f9:1-54,
+c41f5b7b-fcfa-11f1-9c6f-0a5f2371ff62:1-122,
 c431a193-2f0e-11f1-adc6-06212b971ab9:1-64,
 c59f6303-b3a4-11f0-bc3d-3a2225d2e71c:1-64,
 c5eccc4f-fb6f-11f1-8de1-76f07fad11cf:1-54,
@@ -400,7 +402,6 @@ f2f0fd99-5be1-11f1-92e7-ce6303e0cb33:1-60,
 f32a151a-62f9-11f1-9424-26f67c7f5820:1-55,
 f3719568-e84d-11f0-9d56-664bdd69cfeb:1-61,
 f38dd108-c53d-11f1-b222-3ab45554024b:1-55,
-f3cf557d-fc2d-11f1-8082-22a4fc042844:1-30,
 f4628ab5-c473-11f1-93c3-9ef9a2786243:1-63,
 f53ea047-0e0b-11f1-bf96-c63e5b61c804:1-64,
 f5719016-2cb3-11f1-b436-8a949bfbfdea:1-61,
@@ -445,7 +446,7 @@ CREATE TABLE `REDDIT_MSFT_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=31 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -454,6 +455,7 @@ CREATE TABLE `REDDIT_MSFT_DATA` (
 
 LOCK TABLES `REDDIT_MSFT_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_MSFT_DATA` DISABLE KEYS */;
+INSERT INTO `REDDIT_MSFT_DATA` VALUES (1,'ValueInvesting','1yplflv','19uf4w0346i05','2026-12-20',50,-0.5759,'If you don\'t care about the Taiwan risk, then TSMC is a no-brainer.'),(2,'ValueInvesting','1yplflv','19uf51ciqtr4y','2026-12-20',18,-0.6582,'It doesnâ€™t matter that the market will tank if Taiwan gets invaded,\n\nWe donâ€™t even know if TSMC would exist anymore if Taiwan got invaded, or it could be seized by the CCP and youâ€™d get nothing.\n\nIf Taiwan gets invaded, Microsoft tanks and TSMC maybe doesnâ€™t exist anymore. There is clearly a better option in this aspect of risk.\n\nThat being said, I am invested in TSMC for the long term and hold no Microsoft stock. I donâ€™t think there is a high risk of Taiwan getting invaded, but if they do I am way more screwed than if I held Microsoft.'),(3,'ValueInvesting','1yplflv','19uf510wzk3ab','2026-12-20',9,0,'tsmc is undervalued a lot, I guess for 2 reasons -\n1) geopolitical scenario with China\n2) it\'s a capital intensive business. the cost of fabricating a chip in US is 2x compared to Taiwan'),(4,'ValueInvesting','1yplflv','19uf4yp41p0o3','2026-12-20',20,0.4927,'MSFT more safe from a geopolitical  \nPerspective '),(5,'ValueInvesting','1yplflv','19uf6txh9a468','2026-12-20',6,0.3612,'TSMC is my top holding by quite a bit. So that one\n\n'),(6,'ValueInvesting','1yplflv','19uf7ca4h09et','2026-12-20',5,0.7469,'MSFT. As Buffett said â€œI like TSMC business but I donâ€™t like its locationâ€ :) Thereâ€™s too much risk associated with Taiwan'),(7,'ValueInvesting','1yplflv','19uf8qvx79y8w','2026-12-20',5,0.8847,'MSFT. Remember that MSFT, like google, is a user ecosystem space. They are, with Google, a duopoly.\n\nPeople complain about their software, they are retail complaining. A generous third of connected devices runs Microsoft. More than 65% of enterprise productivity ecosystem suites run on Microsoftâ€™s ecosystem.\n\nEcosystems lock in their users, not by their software but interconnectivity.\n\nBanks and compliance heavy industries will always favor MSFT over Google, and similarly fast moving low compliance domains will always favour Google over MSFT.\n\nBuy companies who own ecosystems and commercialised market share. Products are never moat.\n\nAlso, remember that China doesnâ€™t need to invade Taiwan with war. Economic and political assimilation also exists.'),(8,'ValueInvesting','1yplflv','19uf5q82isqsi','2026-12-20',3,0,'MSFT is signing EA contracts with lots of medium and large companies that include per seat Copilot licenses. Based on my first hand experience Microsoft isnâ€™t going to be buried by AI. '),(9,'ValueInvesting','1yplflv','19uf5zggdw5gi','2026-12-20',3,0,'TSMC '),(10,'ValueInvesting','1yplflv','19uf968vjlfhg','2026-12-20',3,0.3182,'MSFT for sure'),(11,'ValueInvesting','1yplflv','19uf5ev203an7','2026-12-20',7,0,'AMZN IN 10YRS WILL be the biggest company on the Earth ðŸŒŽ!'),(12,'ValueInvesting','1yplflv','19ufgxml0uvtx','2026-12-20',2,0,'Tsmc'),(13,'ValueInvesting','1yplflv','19ufhu9ghtl0k','2026-12-20',2,0.5562,'Iâ€™m bullish on both!'),(14,'ValueInvesting','1yplflv','19ufjalpip605','2026-12-20',2,0.9274,'I own both. But MSFT is the answer. Diversified across businesses, great balance sheet, growing in cloud computing and AI, wide moat with rich enterprises. '),(15,'ValueInvesting','1yplflv','19uf5vwlf9129','2026-12-20',3,-0.3818,'Both have a moat in a different area. Msft product is losing ground fast, Tsmc can\'t be replaced yet.'),(16,'ValueInvesting','1yplflv','19uf50utxgnms','2026-12-20',2,0,'[deleted]'),(17,'ValueInvesting','1yplflv','19ufdknhlrfkx','2026-12-20',1,0.1027,'Is there a reason why youâ€™ve restricted your interest to two stocks?'),(18,'ValueInvesting','1yplflv','19ufdqnnaxuw0','2026-12-20',1,0.3862,'MSFT, less cyclical, easy choicee'),(19,'ValueInvesting','1yplflv','19uff781ydr4y','2026-12-20',1,0,'Microcock'),(20,'ValueInvesting','1yplflv','19uffhj1gqkys','2026-12-20',1,0,'https://kashvector.com/evaluate/?ticker=MSFT&vs=TSM'),(21,'ValueInvesting','1yplflv','19ufgidfqytno','2026-12-20',1,0.8,'Donâ€™t think it makes sense to blindly hold for ten years with so many changes .. and most of the tech stocks staying at the top.. I guess a shorter horizon and revaluation every few years is ideal '),(22,'ValueInvesting','1yplflv','19ufjm7vf9llt','2026-12-21',1,0.5423,'I wouldnâ€™t buy any software, telecom  or technology stock for 10 years. Things change much to fast these days.'),(23,'ValueInvesting','1yplflv','19ufjqnmbqun6','2026-12-21',1,-0.4314,'SMH. Why not? Taiwan \"risk\" would be slow, not an instant takeover. With SMH, this will be represented along the years.\n\nWay better hold'),(24,'ValueInvesting','1yplflv','19ufk3qbqoae9','2026-12-21',1,-0.0869,'We will be indentured servants to AI and robots by then so it won\'t matter. '),(25,'ValueInvesting','1yplflv','19ufrnop9e8pt','2026-12-21',1,0.3182,'If you have doubts about TSMC, you can go to Arizona and take a look at that massive factory complex.\n\nPersonally, I would buy bothâ€”one represents the chip side, the other the system sideâ€”and both possess wide economic moats.'),(26,'ValueInvesting','1yplflv','19uf5cnu0iu1s','2026-12-20',1,-0.2716,'both very risky, less than 50% of stocks outperform the index '),(27,'ValueInvesting','1yplflv','19uf66nqj7r8h','2026-12-20',1,0.3566,'ASML...they make the lithographic machines that make the AI chips. Dutch company so relatively stable geopolitical situation. '),(28,'ValueInvesting','1yplflv','19uf67elkemci','2026-12-20',1,-0.2732,'MSFT. TSMC has global macro political risks'),(29,'ValueInvesting','1yplflv','19ufa5mtibzxh','2026-12-20',0,-0.296,'Thereâ€™s absolutely ZERO reason you should have to choose one or the other. No idea why this type of question keeps popping up. Theyâ€™re not even in the same sector'),(30,'ValueInvesting','1yplflv','19uf51zy2anqc','2026-12-20',-3,0.8442,'Neither, if your time horizon is 10 years and these large and well-known tech companies are the best you can come up with just put your money in VOO');
 /*!40000 ALTER TABLE `REDDIT_MSFT_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -467,4 +469,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-20  4:30:43
+-- Dump completed on 2026-12-21  4:57:07
