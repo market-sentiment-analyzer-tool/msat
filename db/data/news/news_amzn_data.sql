@@ -185,6 +185,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 64eb1790-0c7a-11f1-ae37-cef80a0c0938:1-63,
 65b324fa-1a9e-11f1-935d-1a82e74799c0:1-58,
 672017ad-2a56-11f1-91bb-7609b1e75cb0:1-63,
+67cac193-fd08-11f1-8b1d-da438c54f99e:1-53,
 67ee559b-46a9-11f1-a322-eaa6ea373a64:1-57,
 68b656f6-57f8-11f1-a63c-aa289e2b73e7:1-56,
 69501ed9-8c96-11f1-b9df-bebd48381070:1-64,
@@ -445,7 +446,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=9 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -454,7 +455,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
 
 LOCK TABLES `NEWS_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'joseph griffin','...','2026-12-19',0.658,'Amazon.com (NASDAQ:AMZN) Shares Up 3.7% â€“ Should You Buy?','https://www.tickerreport.com/banking-finance/13699145/amazon-com-nasdaqamzn-shares-up-3-7-should-you-buy.html',2),(2,'abmn staff','...','2026-12-19',0.28896,'Weiss Asset Management LP Makes New $2.68 Million Investment in Amazon.com, Inc. $AMZN','https://www.americanbankingnews.com/2026/12/19/weiss-asset-management-lp-makes-new-2-68-million-investment-in-amazon-com-inc-amzn.html',2),(3,'abmn staff','...','2026-12-19',0,'Amazon.com, Inc. $AMZN Stock: World Investment Advisors Decreases Holdings','https://www.americanbankingnews.com/2026/12/19/amazon-com-inc-amzn-stock-world-investment-advisors-decreases-holdings.html',2),(4,'defense world staff','...','2026-12-19',0.2368,'Octahedron Capital Management L.P. Purchases 77,850 Shares of Amazon.com, Inc. $AMZN','https://www.defenseworld.net/2026/12/19/octahedron-capital-management-l-p-purchases-77850-shares-of-amazon-com-inc-amzn.html',2),(5,'abmn staff','...','2026-12-19',0.2368,'Octahedron Capital Management L.P. Acquires 77,850 Shares of Amazon.com, Inc. $AMZN','https://www.americanbankingnews.com/2026/12/19/octahedron-capital-management-l-p-acquires-77850-shares-of-amazon-com-inc-amzn.html',2),(6,'abmn staff','...','2026-12-19',0.28896,'Amazon.com, Inc. $AMZN Stock Sold by Mirabaud Asset Management Ltd','https://www.americanbankingnews.com/2026/12/19/amazon-com-inc-amzn-stock-sold-by-mirabaud-asset-management-ltd.html',2),(7,'defense world staff','...','2026-12-19',0.2368,'56,019 Shares of Amazon.com, Inc. $AMZN Purchased by Phillips & Co Advisors LLC','https://www.defenseworld.net/2026/12/19/56019-shares-of-amazon-com-inc-amzn-purchased-by-phillips-co-advisors-llc.html',2),(8,'defense world staff','...','2026-12-19',0.28896,'Amazon.com, Inc. $AMZN Stock: Mirabaud Asset Management Ltd Decreases Stake','https://www.defenseworld.net/2026/12/19/amazon-com-inc-amzn-stock-mirabaud-asset-management-ltd-decreases-stake.html',2);
+INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'adam levy','Custom AI chips could become a huge part of cloud computing next year.\nBy Adam Levy â€“ Dec 20, 2026 at 9:00AM EST\n10 stocks we like better than Alphabet â€º\nThe hyperscaler cloud computing platforms are ...','2026-12-20',0.66858,'Prediction: This Will Be the Largest Cloud Computing Company in the World by the End of 2027','https://www.fool.com/investing/2026/12/20/prediction-this-will-be-the-largest-cloud-computing-company-in-the-world-by-the-end-of-2027/',4),(2,'daniel foelber','Nike makes up just 0.4% of the Dow, and its turnaround could take years to pay off. \nBy Daniel Foelber â€“ Dec 20, 2026 at 8:15AM EST\n10 stocks we like better than Nike â€º\nIn May, I predicted that Alphab...','2026-12-20',0.19992,'Prediction: Nike Will Get Removed From the Dow in 2027. Here Are 3 Stocks That Could Replace It.','https://www.fool.com/investing/2026/12/20/prediction-nike-will-get-removed-from-the-dow-in-2027-here-are-3-stocks-that-could-replace-it/',4),(3,'abmn staff','...','2026-12-20',0.658,'Amazon.com (NASDAQ:AMZN) Shares Up 1.9% â€“ Time to Buy?','https://www.americanbankingnews.com/2026/12/20/amazon-com-nasdaqamzn-shares-up-1-9-time-to-buy.html',2),(4,'rich smith','SpaceX has called off its merger with Tesla. Amazon has called on Blue Origin to provide 120 rocket rides to space.\nBy Rich Smith â€“ Dec 20, 2026 at 5:05AM EST\n10 stocks we like better than Amazon â€º\nSo...','2026-12-20',0.66854,'SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.','https://www.fool.com/investing/2026/12/20/spacex-buy-tesla-failed-jeff-bezos-better-idea-amazon-blue-origin/',40),(5,'john ballard','These leading e-commerce companies are getting stronger, while their stocks are trading off their highs.\nBy John Ballard â€“ Dec 20, 2026 at 3:40AM EST\n10 stocks we like better than eBay â€º\nThe holiday s...','2026-12-20',0.63368,'2 No-Brainer E-Commerce Stocks to Buy Hand Over Fist Before 2027','https://www.fool.com/investing/2026/12/20/2-no-brainer-e-commerce-stocks-to-buy-hand-over-fist-before-2027/',4),(6,'jennifer saibil','The stock is down 40% from its all-time high.\nBy Jennifer Saibil â€“ Dec 19, 2026 at 9:30PM EST\n10 stocks we like better than Nvidia â€º\nLast year at this time, Nvidia (NVDA +2.50%) stock was worth $170, ...','2026-12-20',0.13796,'Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?','https://www.fool.com/investing/2026/12/19/nvidia-stock-is-at-141-can-it-get-back-to-240-in-2027/',4);
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -468,4 +469,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-20  5:46:17
+-- Dump completed on 2026-12-21  6:34:04

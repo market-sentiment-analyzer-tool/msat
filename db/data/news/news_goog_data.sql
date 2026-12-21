@@ -185,6 +185,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 64eb1790-0c7a-11f1-ae37-cef80a0c0938:1-63,
 65b324fa-1a9e-11f1-935d-1a82e74799c0:1-58,
 672017ad-2a56-11f1-91bb-7609b1e75cb0:1-63,
+67cac193-fd08-11f1-8b1d-da438c54f99e:1-53,
 67ee559b-46a9-11f1-a322-eaa6ea373a64:1-57,
 68b656f6-57f8-11f1-a63c-aa289e2b73e7:1-56,
 69501ed9-8c96-11f1-b9df-bebd48381070:1-64,
@@ -445,7 +446,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -454,7 +455,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'jake lerch','Google has two ways to make money off the same question. Iâ€™m starting to wonder how much itâ€™ll spend to answer it.\nBy Jake Lerch â€“ Dec 18, 2026 at 1:22PM EST\n10 stocks we like better than Alphabet â€º\nW...','2026-12-18',0.47182,'2 Reasons to Buy Alphabet Stock Heading Into 2027, and 1 Reason to Hesitate','https://www.fool.com/investing/2026/12/18/2-reasons-to-buy-alphabet-stock-heading-into-2027-and-1-reason-to-hesitate/',4),(2,'namrata sen','This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i...','2026-12-18',0.5896,'Microsoft Quietly Withheld Copilot Numbers? Quarterly Paid Seat Growth Reportedly Falls to Less Than One-Third','https://www.benzinga.com/markets/tech/26/12/64284254/microsoft-quietly-withheld-copilot-numbers-quarterly-paid-seat-growth-reportedly-falls-to-less-than-one-third',8),(3,'keith speights','Anthropic became a trillion-dollar company almost overnight. Is there still room to run?\nBy Keith Speights â€“ Dec 18, 2026 at 4:30AM EST\n10 stocks we like better than Anthropic â€º\nAnthropic (ANT +12.78%...','2026-12-18',0.7874,'Anthropic Is Already Worth More Than All but 7 Companies in the S&P 500. Is It Too Late to Buy the Stock?','https://www.fool.com/investing/2026/12/18/anthropic-is-already-worth-more-than-all-but-7-companies-in-the-s-and-p-500-is-it-too-late-to-buy-the-stock/',4);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'adam levy','Custom AI chips could become a huge part of cloud computing next year.\nBy Adam Levy â€“ Dec 20, 2026 at 9:00AM EST\n10 stocks we like better than Alphabet â€º\nThe hyperscaler cloud computing platforms are ...','2026-12-20',0.66858,'Prediction: This Will Be the Largest Cloud Computing Company in the World by the End of 2027','https://www.fool.com/investing/2026/12/20/prediction-this-will-be-the-largest-cloud-computing-company-in-the-world-by-the-end-of-2027/',4),(2,'jennifer saibil','These are excellent companies with broad opportunities that are down due to short-term factors. \nBy Jennifer Saibil â€“ Dec 20, 2026 at 7:00AM EST\n10 stocks we like better than Alphabet â€º\nIs a market cr...','2026-12-20',0.62122,'Why Wait for a Market Crash? 3 Top Stocks Trading at Bargain Prices to Buy Now.','https://www.fool.com/investing/2026/12/20/why-wait-for-a-market-crash-3-top-stocks-trading-at-bargain-prices-to-buy-now/',4);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -468,4 +469,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-20  5:46:17
+-- Dump completed on 2026-12-21  6:34:05
