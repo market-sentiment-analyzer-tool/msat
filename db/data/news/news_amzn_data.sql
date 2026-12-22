@@ -172,6 +172,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 5ce47231-6ebf-11f1-b124-363d7c5d329b:1-63,
 5d494d69-0d43-11f1-9bf0-c2e960c9aaa4:1-66,
 5f545efe-f34e-11f0-b637-b275f31fbca5:1-66,
+60b2b20e-fdd6-11f1-99ac-aadb0e05f428:1-53,
 60c87aea-8000-11f1-990c-fac789fd9aab:1-58,
 61010cb0-694b-11f1-bea2-565cee605b51:1-60,
 62720616-2021-11f1-9bf6-762e3962f105:1-67,
@@ -446,7 +447,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -455,7 +456,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
 
 LOCK TABLES `NEWS_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'adam levy','Custom AI chips could become a huge part of cloud computing next year.\nBy Adam Levy â€“ Dec 20, 2026 at 9:00AM EST\n10 stocks we like better than Alphabet â€º\nThe hyperscaler cloud computing platforms are ...','2026-12-20',0.66858,'Prediction: This Will Be the Largest Cloud Computing Company in the World by the End of 2027','https://www.fool.com/investing/2026/12/20/prediction-this-will-be-the-largest-cloud-computing-company-in-the-world-by-the-end-of-2027/',4),(2,'daniel foelber','Nike makes up just 0.4% of the Dow, and its turnaround could take years to pay off. \nBy Daniel Foelber â€“ Dec 20, 2026 at 8:15AM EST\n10 stocks we like better than Nike â€º\nIn May, I predicted that Alphab...','2026-12-20',0.19992,'Prediction: Nike Will Get Removed From the Dow in 2027. Here Are 3 Stocks That Could Replace It.','https://www.fool.com/investing/2026/12/20/prediction-nike-will-get-removed-from-the-dow-in-2027-here-are-3-stocks-that-could-replace-it/',4),(3,'abmn staff','...','2026-12-20',0.658,'Amazon.com (NASDAQ:AMZN) Shares Up 1.9% â€“ Time to Buy?','https://www.americanbankingnews.com/2026/12/20/amazon-com-nasdaqamzn-shares-up-1-9-time-to-buy.html',2),(4,'rich smith','SpaceX has called off its merger with Tesla. Amazon has called on Blue Origin to provide 120 rocket rides to space.\nBy Rich Smith â€“ Dec 20, 2026 at 5:05AM EST\n10 stocks we like better than Amazon â€º\nSo...','2026-12-20',0.66854,'SpaceX Tried to Buy Tesla and Failed. Jeff Bezos Has a Better Idea for Amazon and Blue Origin.','https://www.fool.com/investing/2026/12/20/spacex-buy-tesla-failed-jeff-bezos-better-idea-amazon-blue-origin/',40),(5,'john ballard','These leading e-commerce companies are getting stronger, while their stocks are trading off their highs.\nBy John Ballard â€“ Dec 20, 2026 at 3:40AM EST\n10 stocks we like better than eBay â€º\nThe holiday s...','2026-12-20',0.63368,'2 No-Brainer E-Commerce Stocks to Buy Hand Over Fist Before 2027','https://www.fool.com/investing/2026/12/20/2-no-brainer-e-commerce-stocks-to-buy-hand-over-fist-before-2027/',4),(6,'jennifer saibil','The stock is down 40% from its all-time high.\nBy Jennifer Saibil â€“ Dec 19, 2026 at 9:30PM EST\n10 stocks we like better than Nvidia â€º\nLast year at this time, Nvidia (NVDA +2.50%) stock was worth $170, ...','2026-12-20',0.13796,'Nvidia Stock Is at $141. Can It Get Back to $240 in 2027?','https://www.fool.com/investing/2026/12/19/nvidia-stock-is-at-141-can-it-get-back-to-240-in-2027/',4);
+INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'wall street breakfast','    Getty Images\n \nGetty Images\nListen below or on the go on Apple Podcasts and Spotify\n\n\n\n\n\n\n\n\n\n\nOpenAI pops on hyperliquid after rogue agents organize an elaborate mass wedding. (0:16) Dan Ives back...','2026-12-21',-0.05518,'Wall Street Lunch: OpenAI Experiment Takes Bizarre Turn As AI Agents Pursue Goals Of Their Own','https://seekingalpha.com/article/4979458-wall-street-lunch-openai-experiment-takes-bizarre-turn-as-ai-agents-pursue-goals-of-their-own',8),(2,'rani molla','...','2026-12-21',0.42136,'Amazon opens up to outside AI shopping agents â€” as long as they show its ads and leave out rivals','https://ca.finance.yahoo.com/news/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-show-its-ads-and-leave-out-rivals-174800169.html',20),(3,'eric kulisch','\n\nAmazon has tapped Zipline to deliver goods by drone starting in 2027 and augment its own drone delivery service, which has fallen behind the companyâ€™s target rollout schedule to communities nationwi...','2026-12-21',0.09728,'Amazon enlists Zipline for drone delivery amid slow Prime Air rollout','https://www.freightwaves.com/news/amazon-enlists-zipline-for-drone-delivery-amid-slow-prime-air-rollout',40),(4,'steven porrello','Nvidia could have an eventful 2027 -- and not all of the surprises may be bad.\nBy Steven Porrello â€“ Dec 21, 2026 at 11:22AM EST\n10 stocks we like better than Nvidia â€º\nTwo months ago, anyone looking to...','2026-12-21',0.63362,'Should You Wait Until Nvidia Dips Below $120 Again or Buy Now?','https://www.fool.com/investing/2026/12/21/should-you-wait-until-nvidia-dips-below-120-again-or-buy-now/',4),(5,'yahoo finance video','...','2026-12-21',0,'Why nuclear power is the next frontier of the AI boom','https://ca.finance.yahoo.com/video/why-nuclear-power-is-the-next-frontier-of-the-ai-boom-145736301.html',2);
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -469,4 +470,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-21  6:34:04
+-- Dump completed on 2026-12-22  7:08:39

@@ -172,6 +172,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 5ce47231-6ebf-11f1-b124-363d7c5d329b:1-63,
 5d494d69-0d43-11f1-9bf0-c2e960c9aaa4:1-66,
 5f545efe-f34e-11f0-b637-b275f31fbca5:1-66,
+60b2b20e-fdd6-11f1-99ac-aadb0e05f428:1-53,
 60c87aea-8000-11f1-990c-fac789fd9aab:1-58,
 61010cb0-694b-11f1-bea2-565cee605b51:1-60,
 62720616-2021-11f1-9bf6-762e3962f105:1-67,
@@ -446,7 +447,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=10 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -455,7 +456,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
 
 LOCK TABLES `NEWS_MSFT_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'catherine allen','Please enable JS and disable any ad blocker...','2026-12-20',0.06364,'How Micron morphed into one of Americaâ€™s biggest moneymakers â€” in three charts','https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories',4),(2,'adam levy','Custom AI chips could become a huge part of cloud computing next year.\nBy Adam Levy â€“ Dec 20, 2026 at 9:00AM EST\n10 stocks we like better than Alphabet â€º\nThe hyperscaler cloud computing platforms are ...','2026-12-20',0.66858,'Prediction: This Will Be the Largest Cloud Computing Company in the World by the End of 2027','https://www.fool.com/investing/2026/12/20/prediction-this-will-be-the-largest-cloud-computing-company-in-the-world-by-the-end-of-2027/',4),(3,'daniel foelber','Nike makes up just 0.4% of the Dow, and its turnaround could take years to pay off. \nBy Daniel Foelber â€“ Dec 20, 2026 at 8:15AM EST\n10 stocks we like better than Nike â€º\nIn May, I predicted that Alphab...','2026-12-20',0.19992,'Prediction: Nike Will Get Removed From the Dow in 2027. Here Are 3 Stocks That Could Replace It.','https://www.fool.com/investing/2026/12/20/prediction-nike-will-get-removed-from-the-dow-in-2027-here-are-3-stocks-that-could-replace-it/',4),(4,'abmn staff','...','2026-12-20',0.658,'Microsoft (NASDAQ:MSFT) Shares Up 2.9% â€“ Should You Buy?','https://www.americanbankingnews.com/2026/12/20/microsoft-nasdaqmsft-shares-up-2-9-should-you-buy.html',20),(5,'brian sozzi','...','2026-12-20',-0.2368,'Investors need to stop chasing the next hot stock in 2027','https://ca.finance.yahoo.com/news/investors-need-to-stop-chasing-the-next-hot-stock-in-2027-103000242.html',2),(6,'joseph griffin','...','2026-12-20',0,'Microsoft Corporation (NASDAQ:MSFT) Stock Now Rated â€œModerate Buyâ€ by Wall Street Analysts','https://www.tickerreport.com/banking-finance/13699427/microsoft-corporation-nasdaqmsft-stock-now-rated-moderate-buy-by-wall-street-analysts.html',20),(7,'defense world staff','...','2026-12-20',0,'Microsoft Corporation $MSFT Holdings Raised by Bank Julius Baer & Co. Ltd Zurich','https://www.defenseworld.net/2026/12/20/microsoft-corporation-msft-holdings-raised-by-bank-julius-baer-co-ltd-zurich.html',20),(8,'abmn staff','...','2026-12-20',0.25456,'Microsoft Corporation $MSFT Stock: Bank Julius Baer & Co. Ltd Zurich Boosts Holdings','https://www.americanbankingnews.com/2026/12/20/microsoft-corporation-msft-stock-bank-julius-baer-co-ltd-zurich-boosts-holdings.html',20),(9,'defense world staff','...','2026-12-20',0.5364,'2,500 Microsoft Corporation $MSFT Shares Sold by Provident Trust Co.','https://www.defenseworld.net/2026/12/20/2500-microsoft-corporation-msft-shares-sold-by-provident-trust-co.html',20);
+INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'wall street breakfast','...','2026-12-21',-0.25456,'Wall Street Lunch: OpenAI Experiment Takes Bizarre Turn As AI Agents Pursue Goals Of Their Own','https://seekingalpha.com/article/4979458-wall-street-lunch-openai-experiment-takes-bizarre-turn-as-ai-agents-pursue-goals-of-their-own',4),(2,'bhavesh maurya','As 2027 approaches, several established US companies are trading below their historical valuations, presenting potential opportunities for long-term investors. Stocks across technology, healthcare and...','2026-12-21',0.36172,'Top 10 Undervalued Stocks That Deserve Investorsâ€™ Attention Ahead of 2027','https://www.analyticsinsight.net/stocks/top-10-undervalued-stocks-that-deserve-investors-attention-ahead-of-2027',4),(3,'lou whiteman','The simple analysis of what is going on is that now that investors have actual frontier models to invest in, the pick-and-shovel approach has lost its appeal.\nBy Lou Whiteman â€“ Dec 21, 2026 at 10:34AM...','2026-12-21',0.19954,'Is the â€œAI tradeâ€ now just the Anthropic trade?','https://www.fool.com/investing/2026/12/21/is-the-ai-trade-now-just-the-anthropic-trade/',4),(4,'wall street breakfast','...','2026-12-21',0,'Anthropic Hits The Big Leagues','https://seekingalpha.com/article/4979387-anthropic-hits-the-big-leagues',4);
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -469,4 +470,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-21  6:34:05
+-- Dump completed on 2026-12-22  7:08:39

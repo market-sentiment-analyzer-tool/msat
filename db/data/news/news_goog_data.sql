@@ -172,6 +172,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 5ce47231-6ebf-11f1-b124-363d7c5d329b:1-63,
 5d494d69-0d43-11f1-9bf0-c2e960c9aaa4:1-66,
 5f545efe-f34e-11f0-b637-b275f31fbca5:1-66,
+60b2b20e-fdd6-11f1-99ac-aadb0e05f428:1-53,
 60c87aea-8000-11f1-990c-fac789fd9aab:1-58,
 61010cb0-694b-11f1-bea2-565cee605b51:1-60,
 62720616-2021-11f1-9bf6-762e3962f105:1-67,
@@ -446,7 +447,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -455,7 +456,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'adam levy','Custom AI chips could become a huge part of cloud computing next year.\nBy Adam Levy â€“ Dec 20, 2026 at 9:00AM EST\n10 stocks we like better than Alphabet â€º\nThe hyperscaler cloud computing platforms are ...','2026-12-20',0.66858,'Prediction: This Will Be the Largest Cloud Computing Company in the World by the End of 2027','https://www.fool.com/investing/2026/12/20/prediction-this-will-be-the-largest-cloud-computing-company-in-the-world-by-the-end-of-2027/',4),(2,'jennifer saibil','These are excellent companies with broad opportunities that are down due to short-term factors. \nBy Jennifer Saibil â€“ Dec 20, 2026 at 7:00AM EST\n10 stocks we like better than Alphabet â€º\nIs a market cr...','2026-12-20',0.62122,'Why Wait for a Market Crash? 3 Top Stocks Trading at Bargain Prices to Buy Now.','https://www.fool.com/investing/2026/12/20/why-wait-for-a-market-crash-3-top-stocks-trading-at-bargain-prices-to-buy-now/',4);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'daniel howley','...','2026-12-21',0.39512,'OpenAI launches Voyager partner program, giving some organizations early access to its top models','https://ca.finance.yahoo.com/news/openai-launches-voyager-partner-program-giving-some-organizations-early-access-to-its-top-models-165720987.html',2),(2,'danny vena','The recently unveiled Gemini Helium model is gaining altitude.\nBy Danny Vena, CPA â€“ Dec 21, 2026 at 11:20AM EST\n10 stocks we like better than Alphabet â€º\nShares of Alphabet (GOOGL +2.71%) (GOOG +2.61%)...','2026-12-21',0.19914,'Why Alphabet Stock Rallied on Monday','https://www.fool.com/investing/2026/12/21/why-alphabet-stock-rallied-on-monday/',4),(3,'maham fatima','You might already own part of Americaâ€™s biggest companies without ever buying their stock. Picture a teacher in Ohio whose retirement account buys an index fund. The fund buys the shares, and she beco...','2026-12-21',0.19992,'Who Really Owns 10 of Americaâ€™s Biggest Companies?','https://www.insidermonkey.com/news/who-really-owns-10-of-americas-biggest-companies-1879496/',4),(4,'elias mercer','Technology / Investing\nGOOG reached $289.33 before the U.S. market opened Dec. 21. Google introduced Gemini Helium three days earlier for complex tasks and high-volume workloads.\nAlphabet shares rose ...','2026-12-21',0.39814,'Alphabet Shares Rise 3.85% in Premarket Trading as Google Adds AI Model','https://econotimes.com/Alphabet-Shares-Rise-3-85-in-Premarket-Trading-as-Google-Adds-AI-Model-1788459',40),(5,'geoffrey seiler','Here are all the \"Magnificent Seven\" stocks heading into 2027, from best to worst. \nBy Geoffrey Seiler â€“ Dec 20, 2026 at 2:45PM EST\n10 stocks we like better than Nvidia â€º\n2026 was not a great year ove...','2026-12-20',0.78796,'The \"Magnificent Seven\" Ranked: Which Stocks to Buy and Which to Avoid in 2027','https://www.fool.com/investing/2026/12/20/magnificent-seven-ranked-stocks-buy-and-which-avoid-in-2027/',4),(6,'adam levy','Custom AI chips could become a huge part of cloud computing next year.\nBy Adam Levy â€“ Dec 20, 2026 at 9:00AM EST\n10 stocks we like better than Alphabet â€º\nThe hyperscaler cloud computing platforms are ...','2026-12-20',0.66858,'Prediction: This Will Be the Largest Cloud Computing Company in the World by the End of 2027','https://www.fool.com/investing/2026/12/20/prediction-this-will-be-the-largest-cloud-computing-company-in-the-world-by-the-end-of-2027/',4),(7,'jennifer saibil','These are excellent companies with broad opportunities that are down due to short-term factors. \nBy Jennifer Saibil â€“ Dec 20, 2026 at 7:00AM EST\n10 stocks we like better than Alphabet â€º\nIs a market cr...','2026-12-20',0.62122,'Why Wait for a Market Crash? 3 Top Stocks Trading at Bargain Prices to Buy Now.','https://www.fool.com/investing/2026/12/20/why-wait-for-a-market-crash-3-top-stocks-trading-at-bargain-prices-to-buy-now/',4);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -469,4 +470,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-21  6:34:05
+-- Dump completed on 2026-12-22  7:08:39
