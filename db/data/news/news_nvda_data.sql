@@ -373,6 +373,7 @@ e09fc985-af33-11f1-a85a-ae01afa5e0ec:1-59,
 e12f0caf-b3e8-11f1-8ed3-622f6f970566:1-50,
 e1422d40-b85c-11f0-a87b-d2686e313622:1-68,
 e2b58baf-c35c-11f0-b952-6a331cccbd94:1-70,
+e3081f25-fe9b-11f1-9bea-52c1a9c61d2b:1-50,
 e3b955db-0f9e-11f1-a1bb-c215eca60d21:1-66,
 e3e5f22a-cfef-11f0-960c-6abcf00f3eb3:1-67,
 e519ec5c-afb2-11f0-808b-baf6ffc72915:1-224,
@@ -447,7 +448,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -456,7 +457,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
 
 LOCK TABLES `NEWS_NVDA_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'celine provini','Please enable JS and disable any ad blocker...','2026-12-21',0.06364,'Nvidiaâ€™s AI chips could soon face new requirement','https://www.thestreet.com/investing/nvidia-ai-chips-could-soon-face-new-requirement',4),(2,'null','...','2026-12-21',0,'Nvidiaâ€™s Huang Tells Employees â€˜I Let You Downâ€™ - The New York Times','https://news.google.com/rss/articles/CBMijgFBVV95cUxOQUZ5LXlNYVk3VlZYcTExbHg1WElPWG4xUmFLcTJMbmlROXhIWnJGWUFQelRqb2wxbkZFVzk2NGU1VlluVC1ZWlJ4Q3lvQ1ctc3dHZ0xHa2V4WVVRWDFNQTZ5M0ZHX2U5MzdCem5ybTdoRVVSdkxBcnpPS1d3NmJmbVN6WDN2WlctRjYwelRB?oc=5',1),(3,'chris neiger','Nvidia looks like a mess right now.\nBy Chris Neiger â€“ Dec 21, 2026 at 12:52PM EST\n10 stocks we like better than Nvidia â€º\nInvestors are fleeing artificial intelligence stocks as they question whether t...','2026-12-21',0.55126,'Nvidia vs. Broadcom: Which Is the Better AI Chip Stock for 2027?','https://www.fool.com/investing/2026/12/21/nvidia-vs-broadcom-which-is-the-better-ai-chip-stock-for-2027/',40),(4,'bhavesh maurya','As 2027 approaches, several established US companies are trading below their historical valuations, presenting potential opportunities for long-term investors. Stocks across technology, healthcare and...','2026-12-21',0.36172,'Top 10 Undervalued Stocks That Deserve Investorsâ€™ Attention Ahead of 2027','https://www.analyticsinsight.net/stocks/top-10-undervalued-stocks-that-deserve-investors-attention-ahead-of-2027',4),(5,'mitch edgeman','...','2026-12-21',0,'GraniteShares 2x Long NVDA Daily ETF (NASDAQ:NVDL) Sees Unusually-High Trading Volume â€“ Hereâ€™s What Happened','https://www.themarketsdaily.com/2026/12/21/graniteshares-2x-long-nvda-daily-etf-nasdaqnvdl-sees-unusually-high-trading-volume-heres-what-happened.html',20),(6,'caleb silver','\n  If you are a reader experiencing an access issue, please contact\n  support@people.inc. \n  To help us troubleshoot more quickly, you may include your IP address. \n  You can find it by visiting\n  ica...','2026-12-21',0.1725,'Circular Financing, Oil and Warren Buffett: Here Are Investopediaâ€™s 2026 Terms of the Year','https://www.investopedia.com/circular-financing-oil-and-warren-buffett-here-are-investopedia-s-2026-terms-of-the-year-12394073',4),(7,'rick munarriz','Nvidia has the fastest growth and the loudest headlines. The VanEck chip ETF packs it alongside 24 other stocks, though a good chunk of the cushion is still Nvidia. \nBy Rick Munarriz â€“ Dec 21, 2026 at...','2026-12-21',0.63354,'Nvidia or VanEck Semiconductor ETF: Which One Should You Buy in 2027?','https://www.fool.com/investing/2026/12/21/nvidia-or-vaneck-semiconductor-etf-which-one-should-you-buy-in-2027/',40);
+INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'brian sozzi','...','2026-12-22',-0.272,'Mohamed El-Erian has a warning for Jensen Huang as the Nvidia CEO returns to the spotlight','https://ca.finance.yahoo.com/news/mohamed-el-erian-has-a-warning-for-jensen-huang-as-the-nvidia-ceo-returns-to-the-spotlight-182704642.html',20),(2,'john ballard','Three AI chip stocks have tumbled from their previous highs, but their businesses point to a decade of growth.\nBy John Ballard â€“ Dec 22, 2026 at 12:45PM EST\n10 stocks we like better than Arm Holdings ...','2026-12-22',0.70942,'3 AI Chip Stocks to Buy in December and Hold for 10 Years','https://www.fool.com/investing/2026/12/22/artificial-intelligence-ai-chip-stocks-buy-december-hold-for-10-years/',4),(3,'steven porrello','A $1 trillion recovery might be easier than you think. \nBy Steven Porrello â€“ Dec 22, 2026 at 11:41AM EST\n10 stocks we like better than Nvidia â€º\nOn Thursday, Nvidia (NVDA -4.60%) added roughly $349 bil...','2026-12-22',0.50526,'Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go?','https://www.fool.com/investing/2026/12/22/nvidia-just-gained-usd349-billion-in-a-single-day-how-much-higher-could-the-stock-realistically-go/',40);
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -470,4 +471,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-22  7:08:39
+-- Dump completed on 2026-12-23  6:42:32

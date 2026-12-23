@@ -373,6 +373,7 @@ e09fc985-af33-11f1-a85a-ae01afa5e0ec:1-59,
 e12f0caf-b3e8-11f1-8ed3-622f6f970566:1-50,
 e1422d40-b85c-11f0-a87b-d2686e313622:1-68,
 e2b58baf-c35c-11f0-b952-6a331cccbd94:1-70,
+e3081f25-fe9b-11f1-9bea-52c1a9c61d2b:1-50,
 e3b955db-0f9e-11f1-a1bb-c215eca60d21:1-66,
 e3e5f22a-cfef-11f0-960c-6abcf00f3eb3:1-67,
 e519ec5c-afb2-11f0-808b-baf6ffc72915:1-224,
@@ -447,7 +448,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -456,7 +457,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
 
 LOCK TABLES `NEWS_MSFT_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'wall street breakfast','...','2026-12-21',-0.25456,'Wall Street Lunch: OpenAI Experiment Takes Bizarre Turn As AI Agents Pursue Goals Of Their Own','https://seekingalpha.com/article/4979458-wall-street-lunch-openai-experiment-takes-bizarre-turn-as-ai-agents-pursue-goals-of-their-own',4),(2,'bhavesh maurya','As 2027 approaches, several established US companies are trading below their historical valuations, presenting potential opportunities for long-term investors. Stocks across technology, healthcare and...','2026-12-21',0.36172,'Top 10 Undervalued Stocks That Deserve Investorsâ€™ Attention Ahead of 2027','https://www.analyticsinsight.net/stocks/top-10-undervalued-stocks-that-deserve-investors-attention-ahead-of-2027',4),(3,'lou whiteman','The simple analysis of what is going on is that now that investors have actual frontier models to invest in, the pick-and-shovel approach has lost its appeal.\nBy Lou Whiteman â€“ Dec 21, 2026 at 10:34AM...','2026-12-21',0.19954,'Is the â€œAI tradeâ€ now just the Anthropic trade?','https://www.fool.com/investing/2026/12/21/is-the-ai-trade-now-just-the-anthropic-trade/',4),(4,'wall street breakfast','...','2026-12-21',0,'Anthropic Hits The Big Leagues','https://seekingalpha.com/article/4979387-anthropic-hits-the-big-leagues',4);
+INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'gary alexander','...','2026-12-22',0.65408,'Microsoft: AI Consumption Wins And Huge Backlog Create Healthy FCF To Offset Capex','https://seekingalpha.com/article/4979753-microsoft-ai-consumption-wins-and-huge-backlog-create-healthy-fcf-to-offset-capex',4),(2,'paige oamek','...','2026-12-22',0,'Majority of investors see an AI capex cliff by 2028, Barclays survey shows','https://ca.finance.yahoo.com/news/majority-of-investors-see-an-ai-capex-cliff-by-2028-barclays-survey-shows-164858289.html',2),(3,'cnbc us source','\nReference #18.aa37cb17.1798008125.6b0eb0b0\nhttps://errors.edgesuite.net/18.aa37cb17.1798008125.6b0eb0b0\n\nhttps://errors.edgesuite.net/18.aa37cb17.1798008125.6b0eb0b0...','2026-12-22',0,'Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market','https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html',40),(4,'adam spatacco','Bill Ackman sees bargains hiding in plain sight, and two \"Magnificent Seven\" stocks in his portfolio look particularly compelling heading into 2027.\nBy Adam Spatacco â€“ Dec 22, 2026 at 9:00AM EST\n10 st...','2026-12-22',0.59498,'Billionaire Bill Ackman Says Stocks Are \"Stupid Cheap.\" 2 Artificial Intelligence (AI) Stocks to Buy Hand Over Fist Before 2027.','https://www.fool.com/investing/2026/12/22/billionaire-bill-ackman-says-stocks-are-stupid-cheap-2-artificial-intelligence-ai-stocks-to-buy-hand-over-fist-before-2027/',4),(5,'sean williams','Among Apple, Alphabet, Nvidia, Microsoft, Amazon, Meta Platforms, and Tesla, thereâ€™s one seemingly surefire winner in 2027 and two historically expensive brand-name stocks. \nBy Sean Williams â€“ Dec 22,...','2026-12-22',0.88062,'1 \"Magnificent Seven\" Stock to Buy Confidently in 2027, and 2 to Avoid','https://www.fool.com/investing/2026/12/22/1-magnificent-seven-stock-to-buy-confidently-in-2027-and-2-to-avoid/',4);
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -470,4 +471,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-22  7:08:39
+-- Dump completed on 2026-12-23  6:42:32

@@ -373,6 +373,7 @@ e09fc985-af33-11f1-a85a-ae01afa5e0ec:1-59,
 e12f0caf-b3e8-11f1-8ed3-622f6f970566:1-50,
 e1422d40-b85c-11f0-a87b-d2686e313622:1-68,
 e2b58baf-c35c-11f0-b952-6a331cccbd94:1-70,
+e3081f25-fe9b-11f1-9bea-52c1a9c61d2b:1-50,
 e3b955db-0f9e-11f1-a1bb-c215eca60d21:1-66,
 e3e5f22a-cfef-11f0-960c-6abcf00f3eb3:1-67,
 e519ec5c-afb2-11f0-808b-baf6ffc72915:1-224,
@@ -447,7 +448,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -456,7 +457,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
 
 LOCK TABLES `NEWS_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'wall street breakfast','    Getty Images\n \nGetty Images\nListen below or on the go on Apple Podcasts and Spotify\n\n\n\n\n\n\n\n\n\n\nOpenAI pops on hyperliquid after rogue agents organize an elaborate mass wedding. (0:16) Dan Ives back...','2026-12-21',-0.05518,'Wall Street Lunch: OpenAI Experiment Takes Bizarre Turn As AI Agents Pursue Goals Of Their Own','https://seekingalpha.com/article/4979458-wall-street-lunch-openai-experiment-takes-bizarre-turn-as-ai-agents-pursue-goals-of-their-own',8),(2,'rani molla','...','2026-12-21',0.42136,'Amazon opens up to outside AI shopping agents â€” as long as they show its ads and leave out rivals','https://ca.finance.yahoo.com/news/amazon-opens-up-to-outside-ai-shopping-agents--as-long-as-they-show-its-ads-and-leave-out-rivals-174800169.html',20),(3,'eric kulisch','\n\nAmazon has tapped Zipline to deliver goods by drone starting in 2027 and augment its own drone delivery service, which has fallen behind the companyâ€™s target rollout schedule to communities nationwi...','2026-12-21',0.09728,'Amazon enlists Zipline for drone delivery amid slow Prime Air rollout','https://www.freightwaves.com/news/amazon-enlists-zipline-for-drone-delivery-amid-slow-prime-air-rollout',40),(4,'steven porrello','Nvidia could have an eventful 2027 -- and not all of the surprises may be bad.\nBy Steven Porrello â€“ Dec 21, 2026 at 11:22AM EST\n10 stocks we like better than Nvidia â€º\nTwo months ago, anyone looking to...','2026-12-21',0.63362,'Should You Wait Until Nvidia Dips Below $120 Again or Buy Now?','https://www.fool.com/investing/2026/12/21/should-you-wait-until-nvidia-dips-below-120-again-or-buy-now/',4),(5,'yahoo finance video','...','2026-12-21',0,'Why nuclear power is the next frontier of the AI boom','https://ca.finance.yahoo.com/video/why-nuclear-power-is-the-next-frontier-of-the-ai-boom-145736301.html',2);
+INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'paige oamek','...','2026-12-22',0,'Majority of investors see an AI capex cliff by 2028, Barclays survey shows','https://ca.finance.yahoo.com/news/majority-of-investors-see-an-ai-capex-cliff-by-2028-barclays-survey-shows-164858289.html',2),(2,'cnbc us source','\nReference #18.aa37cb17.1798008120.6b0e85c5\nhttps://errors.edgesuite.net/18.aa37cb17.1798008120.6b0e85c5\n\nhttps://errors.edgesuite.net/18.aa37cb17.1798008120.6b0e85c5...','2026-12-22',0,'Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market','https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html',40),(3,'john kingston','\n\n\nThe National Labor Relations Board delivered a blow to the Teamsters and other unions last week in a decision overturning the so-called Captive Meetings doctrine handed down by a Biden-era board ju...','2026-12-22',0.19254,'â€˜Captive meetingsâ€™ during unionization push OKd by NLRB in reversal','https://www.freightwaves.com/news/captive-meetings-during-unionization-push-okd-by-nlrb-in-reversal',4),(4,'dave kovaleski','Amazon is trading near its lowest valuation in more than a decade. \nBy Dave Kovaleski â€“ Dec 22, 2026 at 9:20AM EST\n10 stocks we like better than Amazon â€º\nWhether you are new to investing or have been ...','2026-12-22',0.86146,'The Best Blue Chip Stock for First-Time Investors to Buy Before the New Year','https://www.fool.com/investing/2026/12/22/the-best-blue-chip-stock-for-first-time-investors-to-buy-before-the-new-year/',4),(5,'michael fitzsimmons','...','2026-12-22',0.35232,'Surprisingly, Amazon Is Leading Hyperscaler Returns This Year','https://seekingalpha.com/article/4979658-surprisingly-amazon-is-leading-hyperscaler-returns-this-year',40),(6,'adam spatacco','Bill Ackman sees bargains hiding in plain sight, and two \"Magnificent Seven\" stocks in his portfolio look particularly compelling heading into 2027.\nBy Adam Spatacco â€“ Dec 22, 2026 at 9:00AM EST\n10 st...','2026-12-22',0.59498,'Billionaire Bill Ackman Says Stocks Are \"Stupid Cheap.\" 2 Artificial Intelligence (AI) Stocks to Buy Hand Over Fist Before 2027.','https://www.fool.com/investing/2026/12/22/billionaire-bill-ackman-says-stocks-are-stupid-cheap-2-artificial-intelligence-ai-stocks-to-buy-hand-over-fist-before-2027/',4);
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -470,4 +471,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-22  7:08:39
+-- Dump completed on 2026-12-23  6:42:32
