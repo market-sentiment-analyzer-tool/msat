@@ -172,6 +172,8 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 5ce47231-6ebf-11f1-b124-363d7c5d329b:1-63,
 5d494d69-0d43-11f1-9bf0-c2e960c9aaa4:1-66,
 5f545efe-f34e-11f0-b637-b275f31fbca5:1-66,
+5fbf3c97-fe92-11f1-ac95-4aeda6e9564d:1-368,
+60b2b20e-fdd6-11f1-99ac-aadb0e05f428:1-53,
 60c87aea-8000-11f1-990c-fac789fd9aab:1-58,
 61010cb0-694b-11f1-bea2-565cee605b51:1-60,
 62720616-2021-11f1-9bf6-762e3962f105:1-67,
@@ -230,7 +232,6 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 870d9090-7a81-11f1-8afc-0e1b5be6c51e:1-63,
 878ca563-f02a-11f0-82c5-2a1b0f5aac3f:1-59,
 885316c0-4838-11f1-97cf-6a354d727c3b:1-55,
-886e9d71-fdce-11f1-bc99-3a2524879352:1-36,
 8a29067f-533e-11f1-a089-dadb8309180d:1-55,
 8a3e416e-4772-11f1-8e08-92848a2c0135:1-48,
 8b0abb4f-beee-11f1-b774-f6d1df40b869:1-59,
@@ -447,7 +448,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -456,6 +457,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
 
 LOCK TABLES `REDDIT_AAPL_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` DISABLE KEYS */;
+INSERT INTO `REDDIT_AAPL_DATA` VALUES (1,'AAPL','1yr8fv7','19uiscmw4j6wx','2026-12-22',3,0.7615,'The chiplet design is absolutely not â€œcost cuttingâ€. Itâ€™s a better design that also improves yield, thus reducing costs in the long term. But the price of R&D for this stuff is enormous and we donâ€™t know the true extent of it.'),(2,'AAPL','1yr8fv7','19uiw02b3fg02','2026-12-22',0,0.4738,'haven\'t had a chiplet in a long time.\n\nwho doesn\'t love chiplets?\n\nthose colorful candy-coated chewing-gum thingies?\n\nfun!\n\ndidn\'t realize Apple made them, I\'d figure it\'d be Nabisco or something like that.\n\nðŸ¤”');
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -469,4 +471,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-22  6:12:08
+-- Dump completed on 2026-12-23  5:48:20
