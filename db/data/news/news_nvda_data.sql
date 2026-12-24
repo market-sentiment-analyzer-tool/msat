@@ -248,6 +248,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 917f5838-1f54-11f1-bfd4-9e2c33b442ed:1-58,
 92a4495f-eaaa-11f0-a398-128a5403e979:1-67,
 941ffd14-df33-11f1-b922-86250fa0e6e6:1-49,
+944ad956-ff66-11f1-afda-f64d6dbbd25c:1-51,
 94b429d8-190b-11f1-9624-5a2d6ac1cb02:1-66,
 94db429b-d034-11f1-b495-5a13ee7f3fbd:1-54,
 96be82cc-72af-11f1-9279-4aca45626b8e:1-70,
@@ -448,7 +449,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -457,7 +458,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
 
 LOCK TABLES `NEWS_NVDA_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'brian sozzi','...','2026-12-22',-0.272,'Mohamed El-Erian has a warning for Jensen Huang as the Nvidia CEO returns to the spotlight','https://ca.finance.yahoo.com/news/mohamed-el-erian-has-a-warning-for-jensen-huang-as-the-nvidia-ceo-returns-to-the-spotlight-182704642.html',20),(2,'john ballard','Three AI chip stocks have tumbled from their previous highs, but their businesses point to a decade of growth.\nBy John Ballard â€“ Dec 22, 2026 at 12:45PM EST\n10 stocks we like better than Arm Holdings ...','2026-12-22',0.70942,'3 AI Chip Stocks to Buy in December and Hold for 10 Years','https://www.fool.com/investing/2026/12/22/artificial-intelligence-ai-chip-stocks-buy-december-hold-for-10-years/',4),(3,'steven porrello','A $1 trillion recovery might be easier than you think. \nBy Steven Porrello â€“ Dec 22, 2026 at 11:41AM EST\n10 stocks we like better than Nvidia â€º\nOn Thursday, Nvidia (NVDA -4.60%) added roughly $349 bil...','2026-12-22',0.50526,'Nvidia Just Gained $349 Billion in a Single Day. How Much Higher Could the Stock Realistically Go?','https://www.fool.com/investing/2026/12/22/nvidia-just-gained-usd349-billion-in-a-single-day-how-much-higher-could-the-stock-realistically-go/',40);
+INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'marketbeat','NVIDIA (NASDAQ:NVDA - Get Free Report) had its price objective cut by equities researchers at Tigress Financial  from $425.00 to $360.00 in a report issued on Wednesday, Benzinga reports. The brokerag...','2026-12-23',-0.01856,'NVIDIA (NASDAQ:NVDA) Price Target Cut to $360.00 by Analysts at Tigress Financial','https://www.marketbeat.com/instant-alerts/analyst-nvidia-nasdaq-nvda-price-target-cut-to-36000-by-analysts-at-tigress-financial-2026-12-23/',40),(2,'thestreet staff','Please enable JS and disable any ad blocker...','2026-12-23',-0.20836,'Wall Street veteran issues warning on buying the AI stock dip','https://www.thestreet.com/investing/wall-street-veteran-issues-warning-on-buying-the-ai-stock-dip',4),(3,'emma newbery','On Dec. 23, 2026, stocks gain despite hotter-than-expected inflation as consumer spending remains strong.\nBy Emma Newbery â€“ Dec 23, 2026 at 12:27PM EST\nAs of 11:31 AM ET, the Nasdaq Composite (^IXIC +...','2026-12-23',0.19888,'Stock Market Midday, Dec. 23: Markets Edge Higher, Disney Sets New 52-Week High','https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-midday-dec-23-markets-edge-higher-disney-sets-new-52-week-high/',4),(4,'value capital research','    BING-JHEN HONG/iStock Editorial via Getty Images\n \nBING-JHEN HONG/iStock Editorial via Getty Images\nNvidia Corporation (NVDA) has experienced a significant drop in its stock price amid concerns ar...','2026-12-23',0.4295,'Nvidia: The Valuation Has Collapsed, But The Growth Story Remains Intact','https://seekingalpha.com/article/4979988-nvidia-the-valuation-has-collapsed-but-the-growth-story-remains-intact',8),(5,'harsh chauhan','Micron anticipates server shipments to increase next year, along with a massive spike in high-bandwidth memory (HBM) revenue. \nBy Harsh Chauhan â€“ Dec 23, 2026 at 12:02PM EST\n10 stocks we like better t...','2026-12-23',0.5521,'Prediction: Nvidia Stock Will Skyrocket in 2027 Thanks to This Incredible News From Micron CEO Sanjay Mehrotra','https://www.fool.com/investing/2026/12/23/prediction-nvidia-stock-will-skyrocket-in-2027-thanks-to-this-incredible-news-from-micron-ceo-sanjay-mehrotra/',40),(6,'john','...','2026-12-23',0,'Why AI infrastructure spending could be a bubble that pops in 2027','https://www.cuinsight.com/why-ai-infrastructure-spending-could-be-a-bubble-that-pops-in-2027/',2);
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -471,4 +472,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-23  6:42:32
+-- Dump completed on 2026-12-24  6:53:21

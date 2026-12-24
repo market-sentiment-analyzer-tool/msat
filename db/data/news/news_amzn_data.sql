@@ -248,6 +248,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 917f5838-1f54-11f1-bfd4-9e2c33b442ed:1-58,
 92a4495f-eaaa-11f0-a398-128a5403e979:1-67,
 941ffd14-df33-11f1-b922-86250fa0e6e6:1-49,
+944ad956-ff66-11f1-afda-f64d6dbbd25c:1-51,
 94b429d8-190b-11f1-9624-5a2d6ac1cb02:1-66,
 94db429b-d034-11f1-b495-5a13ee7f3fbd:1-54,
 96be82cc-72af-11f1-9279-4aca45626b8e:1-70,
@@ -448,7 +449,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -457,7 +458,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
 
 LOCK TABLES `NEWS_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'paige oamek','...','2026-12-22',0,'Majority of investors see an AI capex cliff by 2028, Barclays survey shows','https://ca.finance.yahoo.com/news/majority-of-investors-see-an-ai-capex-cliff-by-2028-barclays-survey-shows-164858289.html',2),(2,'cnbc us source','\nReference #18.aa37cb17.1798008120.6b0e85c5\nhttps://errors.edgesuite.net/18.aa37cb17.1798008120.6b0e85c5\n\nhttps://errors.edgesuite.net/18.aa37cb17.1798008120.6b0e85c5...','2026-12-22',0,'Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market','https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html',40),(3,'john kingston','\n\n\nThe National Labor Relations Board delivered a blow to the Teamsters and other unions last week in a decision overturning the so-called Captive Meetings doctrine handed down by a Biden-era board ju...','2026-12-22',0.19254,'â€˜Captive meetingsâ€™ during unionization push OKd by NLRB in reversal','https://www.freightwaves.com/news/captive-meetings-during-unionization-push-okd-by-nlrb-in-reversal',4),(4,'dave kovaleski','Amazon is trading near its lowest valuation in more than a decade. \nBy Dave Kovaleski â€“ Dec 22, 2026 at 9:20AM EST\n10 stocks we like better than Amazon â€º\nWhether you are new to investing or have been ...','2026-12-22',0.86146,'The Best Blue Chip Stock for First-Time Investors to Buy Before the New Year','https://www.fool.com/investing/2026/12/22/the-best-blue-chip-stock-for-first-time-investors-to-buy-before-the-new-year/',4),(5,'michael fitzsimmons','...','2026-12-22',0.35232,'Surprisingly, Amazon Is Leading Hyperscaler Returns This Year','https://seekingalpha.com/article/4979658-surprisingly-amazon-is-leading-hyperscaler-returns-this-year',40),(6,'adam spatacco','Bill Ackman sees bargains hiding in plain sight, and two \"Magnificent Seven\" stocks in his portfolio look particularly compelling heading into 2027.\nBy Adam Spatacco â€“ Dec 22, 2026 at 9:00AM EST\n10 st...','2026-12-22',0.59498,'Billionaire Bill Ackman Says Stocks Are \"Stupid Cheap.\" 2 Artificial Intelligence (AI) Stocks to Buy Hand Over Fist Before 2027.','https://www.fool.com/investing/2026/12/22/billionaire-bill-ackman-says-stocks-are-stupid-cheap-2-artificial-intelligence-ai-stocks-to-buy-hand-over-fist-before-2027/',4);
+INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'thestreet staff','Please enable JS and disable any ad blocker...','2026-12-23',-0.20836,'Wall Street veteran issues warning on buying the AI stock dip','https://www.thestreet.com/investing/wall-street-veteran-issues-warning-on-buying-the-ai-stock-dip',4),(2,'ben werschkul','...','2026-12-23',0,'Two lawmakers â€” one Republican and one Democrat â€” disclose purchases of Anthropic stock','https://ca.finance.yahoo.com/news/two-lawmakers--one-republican-and-one-democrat--disclose-purchases-of-anthropic-stock-171344035.html',2),(3,'adam levy','This company could grow well beyond the $3 trillion club over the next few years. \nBy Adam Levy â€“ Dec 23, 2026 at 12:00PM EST\n10 stocks we like better than Amazon â€º\nThe $3 trillion club is rarefied ai...','2026-12-23',0.52146,'1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club','https://www.fool.com/investing/2026/12/23/1-unstoppable-stock-to-buy-before-it-joins-nvidia-alphabet-in-the-3-trillion-club/',4),(4,'brendan coffey','Fastly posted 22% revenue growth in the 12 months ended Sept. 30, while SentinelOne reported 21% growth over its latest twelve months.\nBy Brendan Coffey â€“ Updated Dec 23, 2026 at 11:26AM EST\n10 stocks...','2026-12-23',0.84972,'Fastly vs. SentinelOne: Which Cloud Tech Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/23/fastly-vs-sentinelone-which-cloud-tech-stock-is-a-better-buy-for-2027/',4),(5,'james brumley','Amazon has underperformed the S&P 500 over the last five years. Is it still a buy?\nBy Keith Noonan â€“ Dec 23, 2026 at 3:44PM EST\n10 stocks we like better than Amazon â€º\nAmazon (AMZN +0.15%) stock has ri...','2026-12-23',0.8362,'Is Now a Good Time to Buy Amazon Stock?','https://www.fool.com/investing/2026/12/23/is-now-a-good-time-to-buy-amazon-stock/',40);
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -471,4 +472,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-23  6:42:32
+-- Dump completed on 2026-12-24  6:53:20

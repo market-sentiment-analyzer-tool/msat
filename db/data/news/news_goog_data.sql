@@ -248,6 +248,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 917f5838-1f54-11f1-bfd4-9e2c33b442ed:1-58,
 92a4495f-eaaa-11f0-a398-128a5403e979:1-67,
 941ffd14-df33-11f1-b922-86250fa0e6e6:1-49,
+944ad956-ff66-11f1-afda-f64d6dbbd25c:1-51,
 94b429d8-190b-11f1-9624-5a2d6ac1cb02:1-66,
 94db429b-d034-11f1-b495-5a13ee7f3fbd:1-54,
 96be82cc-72af-11f1-9279-4aca45626b8e:1-70,
@@ -448,7 +449,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -457,7 +458,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'brian sozzi','...','2026-12-22',0.04128,'AI investors are getting way too comfortable with a spending boom that could go wrong','https://ca.finance.yahoo.com/news/ai-investors-are-getting-way-too-comfortable-with-a-spending-boom-that-could-go-wrong-175227642.html',2),(2,'neil patel','Soaring revenue might be hiding the number that matters most for this space and AI giant.\nBy Neil Patel â€“ Dec 22, 2026 at 8:45AM EST\n10 stocks we like better than Space Exploration Technologies â€º\nSpac...','2026-12-22',0.76724,'SpaceX Will Pay 8.28% Interest to Rent AI Chips. Is the Balance Sheet Strong Enough?','https://www.fool.com/investing/2026/12/22/spacex-will-pay-8-28-interest-to-rent-ai-chips-is-the-balance-sheet-strong-enough/',4),(3,'adria cimino','Both stocks look cheap right now.\nBy Adria Cimino â€“ Dec 22, 2026 at 5:10AM EST\n10 stocks we like better than Nvidia â€º\nArtificial intelligence (AI) stocks roared higher in recent years as investors aim...','2026-12-22',0.6574,'Better Bargain AI Stock For 2027: Nvidia vs. Alphabet','https://www.fool.com/investing/2026/12/22/better-bargain-ai-stock-for-2027-nvidia-vs-alphabet/',4),(4,'daniel howley','...','2026-12-21',0,'Anthropic launches Claude Opus 5.6 and Sonnet 5.6 on the same day OpenAI debuts new model','https://ca.finance.yahoo.com/news/anthropic-launches-claude-opus-56-and-sonnet-56-on-the-same-day-openai-debuts-new-model-214847850.html',2);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'anders bylund','Are beaten-down quantum computing stocks a bargain heading into 2027? Sky-high sales multiples and heavy losses suggest investors should tread carefully.\nBy Anders Bylund â€“ Dec 22, 2026 at 10:23PM EST...','2026-12-23',0.1992,'Quantum Computing Stocks Sold Off. Are They Buys for 2027?','https://www.fool.com/investing/2026/12/22/quantum-computing-stocks-sold-off-are-they-buys-for-2027/',4),(2,'jennifer saibil','A mix of AI, value, growth, and dividend stocks should serve you well next year.\nBy Jennifer Saibil â€“ Dec 22, 2026 at 9:00PM EST\n10 stocks we like better than Broadcom â€º\nIn the last week of the year, ...','2026-12-23',0.71886,'My 10 Top Stocks to Buy in 2027','https://www.fool.com/investing/2026/12/22/my-10-top-stocks-to-buy-in-2027/',4),(3,'prosper junior bakiny','Most Magnificent Seven stocks have lagged this year, but Amazon, Alphabet, and Meta look like buys heading into 2027.\nBy Prosper Junior Bakiny â€“ Dec 22, 2026 at 4:00PM EST\n10 stocks we like better tha...','2026-12-22',0.87844,'My 3 Top Magnificent Seven Stocks to Buy Ahead of 2027','https://www.fool.com/investing/2026/12/22/my-3-top-magnificent-seven-stocks-to-buy-ahead-of-2027/',4),(4,'brian sozzi','...','2026-12-22',0.04128,'AI investors are getting way too comfortable with a spending boom that could go wrong','https://ca.finance.yahoo.com/news/ai-investors-are-getting-way-too-comfortable-with-a-spending-boom-that-could-go-wrong-175227642.html',2),(5,'neil patel','Soaring revenue might be hiding the number that matters most for this space and AI giant.\nBy Neil Patel â€“ Dec 22, 2026 at 8:45AM EST\n10 stocks we like better than Space Exploration Technologies â€º\nSpac...','2026-12-22',0.76724,'SpaceX Will Pay 8.28% Interest to Rent AI Chips. Is the Balance Sheet Strong Enough?','https://www.fool.com/investing/2026/12/22/spacex-will-pay-8-28-interest-to-rent-ai-chips-is-the-balance-sheet-strong-enough/',4);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -471,4 +472,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-23  6:42:32
+-- Dump completed on 2026-12-24  6:53:20
