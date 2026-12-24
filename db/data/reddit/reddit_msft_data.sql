@@ -127,6 +127,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 3dd675bd-e4b7-11f1-a53b-729020f79f7f:1-51,
 3e1e525e-e5f3-11f0-9a9d-6ede5e4d8afe:1-64,
 3e9e652b-4dbb-11f1-b141-76f7c24ac0b2:1-47,
+40153763-ff5c-11f1-8748-baad58e1f6a2:1-155,
 4138df5a-6a11-11f1-853a-225e0ca3e733:1-56,
 42820d3b-e647-11f1-9cab-c6a7c74479ba:1-57,
 432f005b-6ad6-11f1-9cff-72fa8093ff6e:1-66,
@@ -172,7 +173,6 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 5ce47231-6ebf-11f1-b124-363d7c5d329b:1-63,
 5d494d69-0d43-11f1-9bf0-c2e960c9aaa4:1-66,
 5f545efe-f34e-11f0-b637-b275f31fbca5:1-66,
-5fbf3c97-fe92-11f1-ac95-4aeda6e9564d:1-368,
 60b2b20e-fdd6-11f1-99ac-aadb0e05f428:1-53,
 60c87aea-8000-11f1-990c-fac789fd9aab:1-58,
 61010cb0-694b-11f1-bea2-565cee605b51:1-60,
@@ -374,6 +374,7 @@ e09fc985-af33-11f1-a85a-ae01afa5e0ec:1-59,
 e12f0caf-b3e8-11f1-8ed3-622f6f970566:1-50,
 e1422d40-b85c-11f0-a87b-d2686e313622:1-68,
 e2b58baf-c35c-11f0-b952-6a331cccbd94:1-70,
+e3081f25-fe9b-11f1-9bea-52c1a9c61d2b:1-50,
 e3b955db-0f9e-11f1-a1bb-c215eca60d21:1-66,
 e3e5f22a-cfef-11f0-960c-6abcf00f3eb3:1-67,
 e519ec5c-afb2-11f0-808b-baf6ffc72915:1-224,
@@ -448,7 +449,7 @@ CREATE TABLE `REDDIT_MSFT_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=11 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -457,7 +458,6 @@ CREATE TABLE `REDDIT_MSFT_DATA` (
 
 LOCK TABLES `REDDIT_MSFT_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_MSFT_DATA` DISABLE KEYS */;
-INSERT INTO `REDDIT_MSFT_DATA` VALUES (1,'ValueInvesting','1yr7tyf','19uiq0r91ocx1','2026-12-22',8,-0.0649,'This is the part I keep coming back to tbh. Microsoft doesn\'t need headcount to grow if it can charge for the agent doing the work, but that only works if customers actually let it reprice the contract. Enterprise IT will push back hard at renewal. Could be wrong here, they have the distribution, but I wouldn\'t assume seat loss gets neatly replaced.'),(2,'ValueInvesting','1yr7tyf','19uiq62hac3ts','2026-12-22',7,-0.7322,'For every $2,000 MSFT will lose on a license seat reduction the customer company will be saving $150,000+ in salaries. How much of that $150,000+ do you think they are willing to give to MSFT to not have to pay that $150,000+? Will they pay $5,000? $10,000? $50,000? All of those are significantly more than the $2,000 that MSFT would lose from number of seats at current prices. '),(3,'ValueInvesting','1yr7tyf','19uirs7w54oyr','2026-12-22',7,0,'Youâ€™re about a year late to this idea. The stock already fell and recovered based on this exact premise. '),(4,'ValueInvesting','1yr7tyf','19uipxxly6069','2026-12-22',9,0.3612,'youâ€™re like 12 months late to this exact idea'),(5,'ValueInvesting','1yr7tyf','19uiqj9a2ivz7','2026-12-22',2,0,'Each agent is an user, therefore it would also need a license, you can research why that is needed.'),(6,'ValueInvesting','1yr7tyf','19uix9rq82ixu','2026-12-22',2,-0.296,'They have Azure. There is no replacement for hardware.'),(7,'ValueInvesting','1yr7tyf','19uj1x2p9oeht','2026-12-22',2,0.6497,'MSFT will successfully transition around AI, I have no doubt '),(8,'ValueInvesting','1yr7tyf','19uiutn1ze5wg','2026-12-22',1,0.9686,'On the income statement, the numbers already work out in Microsoft\'s favor even if seat growth stalls. In the Q1 FY27 10-Q, consumption-billed Azure ($33.2B, +48% YoY) passed all of Microsoft 365 cloud ($27.8B, +17% YoY), and two-thirds of M365\'s growth came from higher pricing and Copilot usage per user on just 5% seat growth, lifting operating profit 21% to a 50% margin.\n\nThe real catch is on the cash flow statement. Swapping asset-light Office licenses for GPU-heavy Azure compute pushed Q1 CapEx to $39.4B, eating two-thirds of $58.0B in operating cash flow and leaving Free Cash Flow ($18.6B, or $15.5B after stock pay) at less than half of $36.6B GAAP net income.\n\nAzure consumption and per-user upsells are already outrunning seat risk, so seat compression is not what breaks the math. The real bet investors are making today is paying more than double the headline P/E multiple on actual Free Cash Flow, wagering that a $150B+/year data-center buildout eventually tapers off into software-like cash conversion rather than becoming a permanent capital treadmill just to defend the moat.'),(9,'ValueInvesting','1yr7tyf','19uivpw8pmxk0','2026-12-22',1,-0.8903,'I think everyone sees the AI tools and immediately think job loss. Meanwhile I work in corporate and despite having the backing of the CTO and CFO, I canâ€™t get the CRO to sign off on getting frontier AI tools approved cus they are scared our customer service team rep will use Claude and manage to override all internal controls or some shit. \n\nSeeing this I now know humans will be slow to adapt. 10 year transition to job losses imo even if the tools to make it happen exists already today '),(10,'ValueInvesting','1yr7tyf','19uj0okm6mwkl','2026-12-22',1,-0.0369,'SaaS billing is all going to transition to usage instead of subscription.Â  If you have capabilities and/or data that isn\'t easily replicated, you will be more profitable.Â  If your capabilities are easy duplicated, you\'re doomed.Â ');
 /*!40000 ALTER TABLE `REDDIT_MSFT_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -471,4 +471,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-23  5:48:21
+-- Dump completed on 2026-12-24  5:44:10

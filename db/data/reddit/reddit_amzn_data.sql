@@ -127,6 +127,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 3dd675bd-e4b7-11f1-a53b-729020f79f7f:1-51,
 3e1e525e-e5f3-11f0-9a9d-6ede5e4d8afe:1-64,
 3e9e652b-4dbb-11f1-b141-76f7c24ac0b2:1-47,
+40153763-ff5c-11f1-8748-baad58e1f6a2:1-155,
 4138df5a-6a11-11f1-853a-225e0ca3e733:1-56,
 42820d3b-e647-11f1-9cab-c6a7c74479ba:1-57,
 432f005b-6ad6-11f1-9cff-72fa8093ff6e:1-66,
@@ -172,7 +173,6 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 5ce47231-6ebf-11f1-b124-363d7c5d329b:1-63,
 5d494d69-0d43-11f1-9bf0-c2e960c9aaa4:1-66,
 5f545efe-f34e-11f0-b637-b275f31fbca5:1-66,
-5fbf3c97-fe92-11f1-ac95-4aeda6e9564d:1-368,
 60b2b20e-fdd6-11f1-99ac-aadb0e05f428:1-53,
 60c87aea-8000-11f1-990c-fac789fd9aab:1-58,
 61010cb0-694b-11f1-bea2-565cee605b51:1-60,
@@ -374,6 +374,7 @@ e09fc985-af33-11f1-a85a-ae01afa5e0ec:1-59,
 e12f0caf-b3e8-11f1-8ed3-622f6f970566:1-50,
 e1422d40-b85c-11f0-a87b-d2686e313622:1-68,
 e2b58baf-c35c-11f0-b952-6a331cccbd94:1-70,
+e3081f25-fe9b-11f1-9bea-52c1a9c61d2b:1-50,
 e3b955db-0f9e-11f1-a1bb-c215eca60d21:1-66,
 e3e5f22a-cfef-11f0-960c-6abcf00f3eb3:1-67,
 e519ec5c-afb2-11f0-808b-baf6ffc72915:1-224,
@@ -448,7 +449,7 @@ CREATE TABLE `REDDIT_AMZN_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=17 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -457,6 +458,7 @@ CREATE TABLE `REDDIT_AMZN_DATA` (
 
 LOCK TABLES `REDDIT_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_AMZN_DATA` DISABLE KEYS */;
+INSERT INTO `REDDIT_AMZN_DATA` VALUES (1,'ValueInvesting','1ysaomp','19ul30e3ubpur','2026-12-24',86,0.7213,'FYI youâ€™re supposed to answer that question **before** you buy the stock'),(2,'ValueInvesting','1ysaomp','19ul2xtppa4dc','2026-12-24',37,0.9136,'This sub has a hard on for GOOGL for whatever reason so they\'ll probably say GOOGL is a better bet, but I also bought some $AMZN recently. \n\nMind you the P/E is not accurate due to gains in investments like Anthropic, but in general $AMZN is trading at a historically low price while it\'s money generator AWS is experiencing explosive growth. The last time this happened the stock doubled in a year. '),(3,'ValueInvesting','1ysaomp','19ul3sh787mht','2026-12-24',7,0.7003,'Amazon is great.'),(4,'ValueInvesting','1ysaomp','19ul4dlrggz39','2026-12-24',3,0.4588,'Keep buying. AWS will be doing a trillion dollars in revenue in the near future '),(5,'ValueInvesting','1ysaomp','19ul5ht0clmlg','2026-12-24',3,0.6369,'Amazon= always buy'),(6,'ValueInvesting','1ysaomp','19ul2rtvyv6ow','2026-12-24',6,-0.2846,'May be a dumb question, but where is the stock analysis that the flair eludes to? '),(7,'ValueInvesting','1ysaomp','19ul2rv7so71g','2026-12-24',2,0.4019,'Yes'),(8,'ValueInvesting','1ysaomp','19ul4j22jp57o','2026-12-24',2,0.089,'Only 22? Amazon is great company but itâ€™s not value investingÂ '),(9,'ValueInvesting','1ysaomp','19ul3fi2qaj6r','2026-12-24',1,0.4939,'Well, many of my Christmas orders seem to be in the ether so their rollout of AI must be going well. Calls.'),(10,'ValueInvesting','1ysaomp','19ul4sgzf8n1e','2026-12-24',1,0.7298,'It\'s fine in a diversified portfolio to buy a little each year. It is not flashing screaming buy signals like Sprouts Farmers Market right now.'),(11,'ValueInvesting','1ysaomp','19ul68ehwfm3n','2026-12-24',1,0,'Pull the trigger. Ask questions later. '),(12,'ValueInvesting','1ysaomp','19ul76twfys2t','2026-12-24',1,-0.3412,'22x and 18x P/OCF. It\'s a deal just not a good deal. '),(13,'ValueInvesting','1ysaomp','19ul7hfygmftx','2026-12-24',1,0.7783,'Careful, a one-off Anthropic gain flatters that 22x, it doesn\'t inflate it. Strip it out and you\'re paying more for the actual business than the headline multiple admits, which is exactly how \'only 22\' gets people.'),(14,'ValueInvesting','1ysaomp','19ul90ambfyxu','2026-12-24',1,0.6908,'Listen to what Andy Jassy is saying in their latest q3 earnings call. This stock is so cheap that you\'re getting the ecommerce biz for free.'),(15,'ValueInvesting','1ysaomp','19ul309afdhnn','2026-12-24',1,-0.296,'No'),(16,'ValueInvesting','1ysaomp','19ul3v14pxl0k','2026-12-24',0,-0.7028,'It was a better deal in the 180s but people said it was a shit stock then!!!');
 /*!40000 ALTER TABLE `REDDIT_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -470,4 +472,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-23  5:48:21
+-- Dump completed on 2026-12-24  5:44:10

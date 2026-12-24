@@ -127,6 +127,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 3dd675bd-e4b7-11f1-a53b-729020f79f7f:1-51,
 3e1e525e-e5f3-11f0-9a9d-6ede5e4d8afe:1-64,
 3e9e652b-4dbb-11f1-b141-76f7c24ac0b2:1-47,
+40153763-ff5c-11f1-8748-baad58e1f6a2:1-155,
 4138df5a-6a11-11f1-853a-225e0ca3e733:1-56,
 42820d3b-e647-11f1-9cab-c6a7c74479ba:1-57,
 432f005b-6ad6-11f1-9cff-72fa8093ff6e:1-66,
@@ -172,7 +173,6 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 5ce47231-6ebf-11f1-b124-363d7c5d329b:1-63,
 5d494d69-0d43-11f1-9bf0-c2e960c9aaa4:1-66,
 5f545efe-f34e-11f0-b637-b275f31fbca5:1-66,
-5fbf3c97-fe92-11f1-ac95-4aeda6e9564d:1-368,
 60b2b20e-fdd6-11f1-99ac-aadb0e05f428:1-53,
 60c87aea-8000-11f1-990c-fac789fd9aab:1-58,
 61010cb0-694b-11f1-bea2-565cee605b51:1-60,
@@ -374,6 +374,7 @@ e09fc985-af33-11f1-a85a-ae01afa5e0ec:1-59,
 e12f0caf-b3e8-11f1-8ed3-622f6f970566:1-50,
 e1422d40-b85c-11f0-a87b-d2686e313622:1-68,
 e2b58baf-c35c-11f0-b952-6a331cccbd94:1-70,
+e3081f25-fe9b-11f1-9bea-52c1a9c61d2b:1-50,
 e3b955db-0f9e-11f1-a1bb-c215eca60d21:1-66,
 e3e5f22a-cfef-11f0-960c-6abcf00f3eb3:1-67,
 e519ec5c-afb2-11f0-808b-baf6ffc72915:1-224,
@@ -448,7 +449,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -457,7 +458,6 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
 
 LOCK TABLES `REDDIT_AAPL_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` DISABLE KEYS */;
-INSERT INTO `REDDIT_AAPL_DATA` VALUES (1,'AAPL','1yr8fv7','19uiscmw4j6wx','2026-12-22',3,0.7615,'The chiplet design is absolutely not â€œcost cuttingâ€. Itâ€™s a better design that also improves yield, thus reducing costs in the long term. But the price of R&D for this stuff is enormous and we donâ€™t know the true extent of it.'),(2,'AAPL','1yr8fv7','19uiw02b3fg02','2026-12-22',0,0.4738,'haven\'t had a chiplet in a long time.\n\nwho doesn\'t love chiplets?\n\nthose colorful candy-coated chewing-gum thingies?\n\nfun!\n\ndidn\'t realize Apple made them, I\'d figure it\'d be Nabisco or something like that.\n\nðŸ¤”');
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -471,4 +471,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-23  5:48:20
+-- Dump completed on 2026-12-24  5:44:10

@@ -127,6 +127,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 3dd675bd-e4b7-11f1-a53b-729020f79f7f:1-51,
 3e1e525e-e5f3-11f0-9a9d-6ede5e4d8afe:1-64,
 3e9e652b-4dbb-11f1-b141-76f7c24ac0b2:1-47,
+40153763-ff5c-11f1-8748-baad58e1f6a2:1-155,
 4138df5a-6a11-11f1-853a-225e0ca3e733:1-56,
 42820d3b-e647-11f1-9cab-c6a7c74479ba:1-57,
 432f005b-6ad6-11f1-9cff-72fa8093ff6e:1-66,
@@ -172,7 +173,6 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 5ce47231-6ebf-11f1-b124-363d7c5d329b:1-63,
 5d494d69-0d43-11f1-9bf0-c2e960c9aaa4:1-66,
 5f545efe-f34e-11f0-b637-b275f31fbca5:1-66,
-5fbf3c97-fe92-11f1-ac95-4aeda6e9564d:1-368,
 60b2b20e-fdd6-11f1-99ac-aadb0e05f428:1-53,
 60c87aea-8000-11f1-990c-fac789fd9aab:1-58,
 61010cb0-694b-11f1-bea2-565cee605b51:1-60,
@@ -374,6 +374,7 @@ e09fc985-af33-11f1-a85a-ae01afa5e0ec:1-59,
 e12f0caf-b3e8-11f1-8ed3-622f6f970566:1-50,
 e1422d40-b85c-11f0-a87b-d2686e313622:1-68,
 e2b58baf-c35c-11f0-b952-6a331cccbd94:1-70,
+e3081f25-fe9b-11f1-9bea-52c1a9c61d2b:1-50,
 e3b955db-0f9e-11f1-a1bb-c215eca60d21:1-66,
 e3e5f22a-cfef-11f0-960c-6abcf00f3eb3:1-67,
 e519ec5c-afb2-11f0-808b-baf6ffc72915:1-224,
@@ -448,7 +449,7 @@ CREATE TABLE `REDDIT_GOOG_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=12 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -457,6 +458,7 @@ CREATE TABLE `REDDIT_GOOG_DATA` (
 
 LOCK TABLES `REDDIT_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_GOOG_DATA` DISABLE KEYS */;
+INSERT INTO `REDDIT_GOOG_DATA` VALUES (1,'ValueInvesting','1ys6hdg','19ukx7maj2eow','2026-12-24',24,-0.5647,'Google\'s search still grew at 12%.  Search queries are up 5x.  The issue is they haven\'t mastered the AI monetization piece yet but it\'s far from a dying business.  We have...\n\nYoutube which is dominating.  Waymo which is rapidly expanding.  Investments in ANT & SpaceX that are exploding.  Oh yeah, they\'re also growing cloud at 108% YoY which will be almost as big as Search in a few years.\n\nI can\'t imagine why anyone is bearish on Google at 20 forward.'),(2,'ValueInvesting','1ys6hdg','19uktecqdxvc4','2026-12-23',26,-0.1027,'Idk google it.'),(3,'ValueInvesting','1ys6hdg','19ukymujh8d7k','2026-12-24',10,0.7777,'Digital marketer here (20+ years).\n\nEventually, they will move from a CPC model to a CPA model. It won\'t matter if you click or notâ€”they will charge you when a user takes an action after you are mentioned in Gemini.\n\nThe more Gemini grows, the fewer sources of traffic a business sees. Not only will organic search drop, referrals from other websites will drop too. In the end, Gemini will be the only game in town other than sources a business owns, like an email list or direct WhatsApp contacts.\n\nDon\'t forget, Android is installed on 72% of the device out there. I imagine a future where there are no apps (which doesn\'t mean Booking.com will cease to exist, agent will talk with booking.com instead of an apps), and everything starts and ends with Gemini.\n\nLoad up now if you could. Google will be the everyday AI of the future because of the device and platform advantage, and not other company have that. 72% market share is a number that no one can crack, everyone have been trying for years and fail\n\nClearly most of you guy don\'t know much about the whole digital marketing landscape in the year of 2026. I might write a detail look ahead to explain why you should sell stock like criteo, Klayvio, TTD asap and what to invest in (well, quite simple, Google, all in  now)'),(4,'ValueInvesting','1ys6hdg','19ukttj0m9q02','2026-12-23',9,0.6847,'Put the blue link in the summary. Oh you want to know about sustainable clothing? Here are 3 companies that produce xyz\n\nYou are planning a road trip in country xyz? Here are 3 hotels that are on your route and some places to eat\n\nI honestly do not see any reason for concern, quite the contrary. I think AI summaries are so much better to place ads because they are way more targeted and the displayed ad can be adjusted to the context of the inquiry.'),(5,'ValueInvesting','1ys6hdg','19ukuydl1rt9f','2026-12-23',4,0.5106,'Luckily, they have Google Cloud, YouTube, Waymo, and Gemini. The bigger issue is for all the websites that rely on traffic from Google.'),(6,'ValueInvesting','1ys6hdg','19ukub3ij6pk0','2026-12-23',3,0.6369,'Search is still growing revenue, what matters is  keeping user behavior, querey volume is at an all time high ;  sponsored blue links are still growing believe it or not, overview + ai mode ads will roll out , shopping format is also growing. Google Search cooling off to 12% isnâ€™t abnormal by historic norms  sponsored . Blue links will appear above overviews as long as users still click through at a marginally similar rate'),(7,'ValueInvesting','1ys6hdg','19uku1cpt1bkw','2026-12-23',5,0.1531,'Cloud will replace the income. The ceo has known the power of ai since 2012 he has a plan'),(8,'ValueInvesting','1ys6hdg','19ul4h7nzdplu','2026-12-24',2,-0.9638,'Du hast es schon selbst gemerkt, die Suche wird sogar besser! Denn die Monetarisierung des alten Modells versteckt sich nun auch innerhalb vieler verschiedener KI Unterhaltungen. Die Leute fragen nach mehr Themen denn je, geben mehr von sich Preis, wollen mehr verstehen und daher entstehen ganz viele neue MÃ¶glichkeiten fÃ¼r mehr monetarisierbare, hochprÃ¤zise Antworten. Und einen Werbebanner, Link, etc kann man weiterhin darÃ¼ber oder dazwischen platzieren wenn unbedingt nÃ¶tig. \n\nEinziger Haken: Das Quatschen mit der KI verÃ¤ndert das VerhÃ¤ltnis zwischen monetarisierbaren VermittlungsmÃ¶glichkeiten hin zu mehr unproduktiven KI Gerede. Aber die MonetarisierungsmÃ¶glichkeiten wachsen trotzdem und das Problem lÃ¤sst sich zukÃ¼nftig immer besser lÃ¶sen wenn Inferenz zunehmend in der Edge auf dem Client des Nutzers stattfindet zu nah 0 Grenzkosten fÃ¼r Google selbst '),(9,'ValueInvesting','1ys6hdg','19ukycxvmwx5s','2026-12-24',1,-0.631,'There are ways to monetize it but they donâ€™t want to put the ads in the ai summary because they donâ€™t want to risk losing people to ChatGPT.  '),(10,'ValueInvesting','1ys6hdg','19ul0z633tv50','2026-12-24',1,0.7657,'They\'re going to shift monetization to other areas like cloud and AI interactions, gemini will eventually be able to be monetized probably via referring to vendors, advertising or (much smaller) subscription fees\n\nThe data on consumer habits and intent will be monetized\n\nSo long as Alphabet can monetize other revenue streams faster than search revenue is impacted then that\'s the entire gambit as an investment in my view.\n\nIf you think Alphabet can do it, transition from search to the agentic AI era successfully (They own Android, which helps) then this will end up being a great investment in my view - if you don\'t think that they can grow other areas faster than search will get cannibalized then I wouldn\'t bet on them\n\nSearch worries are a totally valid concern but will that mean this ends up a bad investment? I think probably not, no, but we\'ll see'),(11,'ValueInvesting','1ys6hdg','19ulahp12hja9','2026-12-24',1,0,'Youâ€™re still using Google. I think they can figure out how to monetize that, itâ€™s kinda what theyâ€™ve been doing forever.');
 /*!40000 ALTER TABLE `REDDIT_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -470,4 +472,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-23  5:48:21
+-- Dump completed on 2026-12-24  5:44:10
