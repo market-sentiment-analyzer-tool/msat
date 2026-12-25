@@ -76,6 +76,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 1f400565-ebcb-11f1-b3f1-6efc4da19020:1-47,
 1fc0ff7d-20eb-11f1-b779-42a1b6b9df9c:1-64,
 1fdd96e2-95fc-11f1-b95e-3a49634fe4fb:1-52,
+1ff6cff7-0032-11f2-bbbe-3e95e0f9acba:1-40,
 200788ae-de18-11f0-8eae-c636a90bc413:1-66,
 20489412-e3f0-11f1-a56b-2e90db941af0:1-55,
 20c06783-e326-11f1-a99c-aafe46a5cb2e:1-54,
@@ -449,7 +450,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -458,7 +459,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
 
 LOCK TABLES `NEWS_MSFT_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'mark r. hake','...','2026-12-23',0.272,'Unusual Put Option Activity in Microsoft Ahead of Earnings Next Month - Is MSFT Too Cheap Here?','https://www.barchart.com/story/news/9417003/unusual-put-option-activity-in-microsoft-ahead-of-earnings-next-month-is-msft-too-cheap-here',20),(2,'adam levy','This company could grow well beyond the $3 trillion club over the next few years. \nBy Adam Levy â€“ Dec 23, 2026 at 12:00PM EST\n10 stocks we like better than Amazon â€º\nThe $3 trillion club is rarefied ai...','2026-12-23',0.52146,'1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club','https://www.fool.com/investing/2026/12/23/1-unstoppable-stock-to-buy-before-it-joins-nvidia-alphabet-in-the-3-trillion-club/',40),(3,'brendan coffey','Fastly posted 22% revenue growth in the 12 months ended Sept. 30, while SentinelOne reported 21% growth over its latest twelve months.\nBy Brendan Coffey â€“ Updated Dec 23, 2026 at 11:26AM EST\n10 stocks...','2026-12-23',0.84972,'Fastly vs. SentinelOne: Which Cloud Tech Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/23/fastly-vs-sentinelone-which-cloud-tech-stock-is-a-better-buy-for-2027/',4),(4,'yiannis zourmpanos','...','2026-12-23',0,'Microsoft: The Market Is Mispricing Copilot','https://seekingalpha.com/article/4979941-microsoft-the-market-is-mispricing-copilot',4),(5,'jonathan ponciano','Most investors Barclays surveyed think the AI spending boom will top out within about two years. That matters much more for some stocks than others.\nBy Jonathan Ponciano â€“ Dec 23, 2026 at 9:44AM EST\n1...','2026-12-23',-0.16764,'73% of Investors Expect AI Spending to Peak by 2028. Should You Sell Nvidia, Microsoft, or Oracle Stock?','https://www.fool.com/investing/2026/12/23/73-of-investors-expect-ai-spending-to-peak-by-2028-should-you-sell-nvidia-microsoft-or-oracle-stock/',4);
+INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'adam spatacco','Bill Ackman has $4.2 billion invested across Amazon and Microsoft. \nBy Adam Spatacco â€“ Dec 24, 2026 at 9:00AM EST\n10 stocks we like better than Amazon â€º\nBill Ackman is the founder and CEO of Pershing ...','2026-12-24',0.58122,'Billionaire Bill Ackman Has $4.2 Billion Invested in These 2 No-Brainer Artificial Intelligence (AI) Stocks','https://www.fool.com/investing/2026/12/24/billionaire-bill-ackman-has-usd4-2-billion-invested-in-these-2-dirt-cheap-artificial-intelligence-ai-stocks/',4),(2,'future stack investment','...','2026-12-24',0.2,'IREN: AI Revenue Is Scaling, But Cash Flow Is The Real Test (Rating Downgrade)','https://seekingalpha.com/article/4980149-iren-ai-revenue-is-scaling-but-cash-flow-is-the-real-test',4),(3,'jack delaney','BigBear.ai focuses on the defense sector, while SoundHound AI serves companies across multiple sectors. \nBy Jack Delaney â€“ Updated Dec 24, 2026 at 6:00AM EST\n10 stocks we like better than BigBear.ai â€º...','2026-12-24',0.8001,'BigBear.ai vs. SoundHound AI: Which Stock Is the Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/24/bigbear-ai-vs-soundhound-ai-which-stock-is-the-better-buy-for-2027/',4),(4,'keith speights','Nvidia has already made early investors rich. Can a $10,000 stake do it again?\nBy Keith Speights â€“ Dec 24, 2026 at 5:06AM EST\n10 stocks we like better than Nvidia â€º\nNvidia (NVDA +0.72%) is one of the ...','2026-12-24',0.55124,'Could a $10,000 Investment in Nvidia Set You Up for Life?','https://www.fool.com/investing/2026/12/24/could-a-usd10-000-investment-in-nvidia-set-you-up-for-life/',4);
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -472,4 +473,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-24  6:53:21
+-- Dump completed on 2026-12-25  7:10:20

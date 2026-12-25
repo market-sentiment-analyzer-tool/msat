@@ -76,6 +76,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 1f400565-ebcb-11f1-b3f1-6efc4da19020:1-47,
 1fc0ff7d-20eb-11f1-b779-42a1b6b9df9c:1-64,
 1fdd96e2-95fc-11f1-b95e-3a49634fe4fb:1-52,
+1ff6cff7-0032-11f2-bbbe-3e95e0f9acba:1-40,
 200788ae-de18-11f0-8eae-c636a90bc413:1-66,
 20489412-e3f0-11f1-a56b-2e90db941af0:1-55,
 20c06783-e326-11f1-a99c-aafe46a5cb2e:1-54,
@@ -449,7 +450,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -458,7 +459,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
 
 LOCK TABLES `NEWS_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'thestreet staff','Please enable JS and disable any ad blocker...','2026-12-23',-0.20836,'Wall Street veteran issues warning on buying the AI stock dip','https://www.thestreet.com/investing/wall-street-veteran-issues-warning-on-buying-the-ai-stock-dip',4),(2,'ben werschkul','...','2026-12-23',0,'Two lawmakers â€” one Republican and one Democrat â€” disclose purchases of Anthropic stock','https://ca.finance.yahoo.com/news/two-lawmakers--one-republican-and-one-democrat--disclose-purchases-of-anthropic-stock-171344035.html',2),(3,'adam levy','This company could grow well beyond the $3 trillion club over the next few years. \nBy Adam Levy â€“ Dec 23, 2026 at 12:00PM EST\n10 stocks we like better than Amazon â€º\nThe $3 trillion club is rarefied ai...','2026-12-23',0.52146,'1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club','https://www.fool.com/investing/2026/12/23/1-unstoppable-stock-to-buy-before-it-joins-nvidia-alphabet-in-the-3-trillion-club/',4),(4,'brendan coffey','Fastly posted 22% revenue growth in the 12 months ended Sept. 30, while SentinelOne reported 21% growth over its latest twelve months.\nBy Brendan Coffey â€“ Updated Dec 23, 2026 at 11:26AM EST\n10 stocks...','2026-12-23',0.84972,'Fastly vs. SentinelOne: Which Cloud Tech Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/23/fastly-vs-sentinelone-which-cloud-tech-stock-is-a-better-buy-for-2027/',4),(5,'james brumley','Amazon has underperformed the S&P 500 over the last five years. Is it still a buy?\nBy Keith Noonan â€“ Dec 23, 2026 at 3:44PM EST\n10 stocks we like better than Amazon â€º\nAmazon (AMZN +0.15%) stock has ri...','2026-12-23',0.8362,'Is Now a Good Time to Buy Amazon Stock?','https://www.fool.com/investing/2026/12/23/is-now-a-good-time-to-buy-amazon-stock/',40);
+INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'ainvest','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-24',-0.05646,'Santa Claus Rally Gains Momentum as S&P 500 Breaks 7,400, but Options Positioning Raises Reversal Risks','https://www.bundle.app/en/finance/santa-claus-rally-gains-momentum-as-sp-500-breaks-7400-but-options-positioning-raises-reversal-risks-B0E34148-99FD-5A69-9907-3F0DFEBA9252',4),(2,'marketbeat','Representative  (Democratic-Georgia) recently sold shares of Amazon.com, Inc. NASDAQ: AMZN. In a filing disclosed on December 22nd, the Representative disclosed that they had sold between $1,001 and $...','2026-12-24',0.4368,'Rep. Sells Shares of Amazon.com, Inc. (NASDAQ:AMZN)','https://www.marketbeat.com/instant-alerts/congress-rep-sells-shares-of-amazoncom-inc-nasdaq-amzn-2026-12-24/',4),(3,'sarita garza','...','2026-12-24',0,'Amazon.com (NASDAQ:AMZN) Stock Jumps 1.2% â€“ Whatâ€™s Next?','https://www.themarketsdaily.com/2026/12/24/amazon-com-nasdaqamzn-stock-jumps-1-2-whats-next.html',2);
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -472,4 +473,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-24  6:53:20
+-- Dump completed on 2026-12-25  7:10:20

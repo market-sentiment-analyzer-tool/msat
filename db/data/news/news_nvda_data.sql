@@ -76,6 +76,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 1f400565-ebcb-11f1-b3f1-6efc4da19020:1-47,
 1fc0ff7d-20eb-11f1-b779-42a1b6b9df9c:1-64,
 1fdd96e2-95fc-11f1-b95e-3a49634fe4fb:1-52,
+1ff6cff7-0032-11f2-bbbe-3e95e0f9acba:1-40,
 200788ae-de18-11f0-8eae-c636a90bc413:1-66,
 20489412-e3f0-11f1-a56b-2e90db941af0:1-55,
 20c06783-e326-11f1-a99c-aafe46a5cb2e:1-54,
@@ -449,7 +450,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -458,7 +459,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
 
 LOCK TABLES `NEWS_NVDA_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'marketbeat','NVIDIA (NASDAQ:NVDA - Get Free Report) had its price objective cut by equities researchers at Tigress Financial  from $425.00 to $360.00 in a report issued on Wednesday, Benzinga reports. The brokerag...','2026-12-23',-0.01856,'NVIDIA (NASDAQ:NVDA) Price Target Cut to $360.00 by Analysts at Tigress Financial','https://www.marketbeat.com/instant-alerts/analyst-nvidia-nasdaq-nvda-price-target-cut-to-36000-by-analysts-at-tigress-financial-2026-12-23/',40),(2,'thestreet staff','Please enable JS and disable any ad blocker...','2026-12-23',-0.20836,'Wall Street veteran issues warning on buying the AI stock dip','https://www.thestreet.com/investing/wall-street-veteran-issues-warning-on-buying-the-ai-stock-dip',4),(3,'emma newbery','On Dec. 23, 2026, stocks gain despite hotter-than-expected inflation as consumer spending remains strong.\nBy Emma Newbery â€“ Dec 23, 2026 at 12:27PM EST\nAs of 11:31 AM ET, the Nasdaq Composite (^IXIC +...','2026-12-23',0.19888,'Stock Market Midday, Dec. 23: Markets Edge Higher, Disney Sets New 52-Week High','https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-midday-dec-23-markets-edge-higher-disney-sets-new-52-week-high/',4),(4,'value capital research','    BING-JHEN HONG/iStock Editorial via Getty Images\n \nBING-JHEN HONG/iStock Editorial via Getty Images\nNvidia Corporation (NVDA) has experienced a significant drop in its stock price amid concerns ar...','2026-12-23',0.4295,'Nvidia: The Valuation Has Collapsed, But The Growth Story Remains Intact','https://seekingalpha.com/article/4979988-nvidia-the-valuation-has-collapsed-but-the-growth-story-remains-intact',8),(5,'harsh chauhan','Micron anticipates server shipments to increase next year, along with a massive spike in high-bandwidth memory (HBM) revenue. \nBy Harsh Chauhan â€“ Dec 23, 2026 at 12:02PM EST\n10 stocks we like better t...','2026-12-23',0.5521,'Prediction: Nvidia Stock Will Skyrocket in 2027 Thanks to This Incredible News From Micron CEO Sanjay Mehrotra','https://www.fool.com/investing/2026/12/23/prediction-nvidia-stock-will-skyrocket-in-2027-thanks-to-this-incredible-news-from-micron-ceo-sanjay-mehrotra/',40),(6,'john','...','2026-12-23',0,'Why AI infrastructure spending could be a bubble that pops in 2027','https://www.cuinsight.com/why-ai-infrastructure-spending-could-be-a-bubble-that-pops-in-2027/',2);
+INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'the asian investor','    J Studios/DigitalVision via Getty Images\n \nJ Studios/DigitalVision via Getty Images\nThe BlackRock Science and Technology Trust (BST) is a promising fund with a strong technology tilt and exposure ...','2026-12-24',0.18618,'BST: Get Paid A 6.8% Yield By Betting On An AI Recovery In 2027','https://seekingalpha.com/article/4980242-bst-get-paid-a-6-8-percent-yield-by-betting-on-an-ai-recovery-in-2027',8),(2,'hagens berman sobol shapiro llp - (globe newswire)','Post Register\nCopyright 2026 GlobeNewswire, Inc.\nTo view our latest eEdition, click the image on the left.\nThank you for your purchase! You can start using your subscription now.\nYou will receive a re...','2026-12-24',0.41612,'NVDA ALERT: Hagens Berman Updates NVIDIA Corporation (NASDAQ: NVDA) Investors on New Reporting ...','https://www.postregister.com/business/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting/article_3777f6e4-7bed-5807-9c94-1c6d8033eaab.html',40),(3,'bram berkowitz','Most of the news surrounding Nvidia in recent months has been headline-driven and focused on the scandal the company has been embroiled in.\nBy Bram Berkowitz â€“ Dec 24, 2026 at 1:00PM EST\n10 stocks we ...','2026-12-24',-0.508,'Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls)','https://www.fool.com/investing/2026/12/24/nvidia-may-have-a-big-problem-and-no-it-has-nothing-to-do-with-the-jensen-huang-scandal-or-violating-export-controls/',40),(4,'jack delaney','Strong January stock performances by the chipmaker have preceded massive full-year price climbs in the past.\nBy Jack Delaney â€“ Dec 24, 2026 at 12:25PM EST\n10 stocks we like better than Nvidia â€º\nNvidia...','2026-12-24',0.19856,'Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year?','https://www.fool.com/investing/2026/12/24/nvidia-stock-soared-33-in-january-2023-did-the-rally-last-all-year/',40);
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -472,4 +473,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-24  6:53:21
+-- Dump completed on 2026-12-25  7:10:20
