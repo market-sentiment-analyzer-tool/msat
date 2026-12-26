@@ -262,6 +262,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 9af76c55-3a11-11f1-a7d3-864a7512df42:1-66,
 9b44b623-b8a2-11f1-9c33-1af271813d78:1-53,
 9beff6d1-d81d-11f1-a8fa-3eeff9924654:1-53,
+9d3589ee-00f8-11f2-94be-36d338826c00:1-57,
 9de1912a-affd-11f1-a041-b637e3ca01a6:1-57,
 9dfff53a-f086-11f1-999f-2ec21e748036:1-46,
 a0cc006c-5e42-11f1-a9fb-e61bef7c8da9:1-62,
@@ -450,7 +451,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -459,7 +460,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
 
 LOCK TABLES `NEWS_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'ainvest','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-24',-0.05646,'Santa Claus Rally Gains Momentum as S&P 500 Breaks 7,400, but Options Positioning Raises Reversal Risks','https://www.bundle.app/en/finance/santa-claus-rally-gains-momentum-as-sp-500-breaks-7400-but-options-positioning-raises-reversal-risks-B0E34148-99FD-5A69-9907-3F0DFEBA9252',4),(2,'marketbeat','Representative  (Democratic-Georgia) recently sold shares of Amazon.com, Inc. NASDAQ: AMZN. In a filing disclosed on December 22nd, the Representative disclosed that they had sold between $1,001 and $...','2026-12-24',0.4368,'Rep. Sells Shares of Amazon.com, Inc. (NASDAQ:AMZN)','https://www.marketbeat.com/instant-alerts/congress-rep-sells-shares-of-amazoncom-inc-nasdaq-amzn-2026-12-24/',4),(3,'sarita garza','...','2026-12-24',0,'Amazon.com (NASDAQ:AMZN) Stock Jumps 1.2% â€“ Whatâ€™s Next?','https://www.themarketsdaily.com/2026/12/24/amazon-com-nasdaqamzn-stock-jumps-1-2-whats-next.html',2);
+INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'tristan rich','...','2026-12-25',0.35232,'Kurv Yield Premium Strategy Amazon (AMZN) ETF (BATS:AMZP) Share Price Crosses Above Two Hundred Day Moving Average â€“ Whatâ€™s Next?','https://www.themarketsdaily.com/2026/12/25/kurv-yield-premium-strategy-amazon-amzn-etf-batsamzp-share-price-crosses-above-two-hundred-day-moving-average-whats-next.html',20),(2,'robert izquierdo','ServiceNow pairs strong revenue growth with $4.6 billion in annual free cash flow, while Palantir boasts a net margin over 50%.\nBy Robert Izquierdo â€“ Updated Dec 25, 2026 at 11:08AM EST\n10 stocks we l...','2026-12-25',0.55224,'ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?','https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/',4),(3,'chris neiger','Both tech giants are expanding their AI businesses, but one has a big lead in AI models.\nBy Chris Neiger â€“ Dec 25, 2026 at 9:06AM EST\n10 stocks we like better than Alphabet â€º\nAlphabet (GOOG +1.30%) (G...','2026-12-25',0.837,'Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?','https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/',4),(4,'merin rebecca thomas','Amazon, Alphabet, Microsoft and Meta spent nearly $500 billion on property and equipment in the first nine months of 2026, leaving the four technology giants with a combined free cash flow of just $1....','2026-12-25',0.55192,'Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?','https://www.ibtimes.com/big-tech-ai-spending-free-cash-flow-decline-3811203',4),(5,'peter zhang','Price Prediction\nAmazon is trading at $273.82, just above immediate support at $272.91 and below nearby resistance at $275.33. The stock remains above its short-, medium-, and long-term moving average...','2026-12-25',0.62006,'Amazon (AMZN) Stock Price Prediction: Pullback stays orderly as support holds','https://blockchain.news/news/20261225-price-prediction-amzn-pullback-stays-orderly-as-support-holds',40),(6,'investors','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-24',0.63402,'Cisco, Amazon Lead 7 Newcomers To IBD Growth Stock Watchlists','https://www.bundle.app/en/finance/cisco-amazon-lead-7-newcomers-to-ibd-growth-stock-watchlists-A898246B-F7E3-58A0-93AA-37B652460241',40),(7,'geoffrey seiler','The bull thesis for Space Exploration Technologies depends heavily on how much compute it can add, how fast, and how profitably.\nBy Geoffrey Seiler â€“ Dec 24, 2026 at 3:45PM EST\n10 stocks we like bette...','2026-12-24',0.38056,'Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity','https://www.fool.com/investing/2026/12/24/prediction-a-usd10-000-investment-in-spacex-made-now-would-be-worth-this-much-by-year-end-if-it-adds-20-gigawatts-of-compute-capacity/',4);
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -473,4 +474,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-25  7:10:20
+-- Dump completed on 2026-12-26  6:51:00

@@ -262,6 +262,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 9af76c55-3a11-11f1-a7d3-864a7512df42:1-66,
 9b44b623-b8a2-11f1-9c33-1af271813d78:1-53,
 9beff6d1-d81d-11f1-a8fa-3eeff9924654:1-53,
+9d3589ee-00f8-11f2-94be-36d338826c00:1-57,
 9de1912a-affd-11f1-a041-b637e3ca01a6:1-57,
 9dfff53a-f086-11f1-999f-2ec21e748036:1-46,
 a0cc006c-5e42-11f1-a9fb-e61bef7c8da9:1-62,
@@ -450,7 +451,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -459,7 +460,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
 
 LOCK TABLES `NEWS_NVDA_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'the asian investor','    J Studios/DigitalVision via Getty Images\n \nJ Studios/DigitalVision via Getty Images\nThe BlackRock Science and Technology Trust (BST) is a promising fund with a strong technology tilt and exposure ...','2026-12-24',0.18618,'BST: Get Paid A 6.8% Yield By Betting On An AI Recovery In 2027','https://seekingalpha.com/article/4980242-bst-get-paid-a-6-8-percent-yield-by-betting-on-an-ai-recovery-in-2027',8),(2,'hagens berman sobol shapiro llp - (globe newswire)','Post Register\nCopyright 2026 GlobeNewswire, Inc.\nTo view our latest eEdition, click the image on the left.\nThank you for your purchase! You can start using your subscription now.\nYou will receive a re...','2026-12-24',0.41612,'NVDA ALERT: Hagens Berman Updates NVIDIA Corporation (NASDAQ: NVDA) Investors on New Reporting ...','https://www.postregister.com/business/nvda-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting/article_3777f6e4-7bed-5807-9c94-1c6d8033eaab.html',40),(3,'bram berkowitz','Most of the news surrounding Nvidia in recent months has been headline-driven and focused on the scandal the company has been embroiled in.\nBy Bram Berkowitz â€“ Dec 24, 2026 at 1:00PM EST\n10 stocks we ...','2026-12-24',-0.508,'Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls)','https://www.fool.com/investing/2026/12/24/nvidia-may-have-a-big-problem-and-no-it-has-nothing-to-do-with-the-jensen-huang-scandal-or-violating-export-controls/',40),(4,'jack delaney','Strong January stock performances by the chipmaker have preceded massive full-year price climbs in the past.\nBy Jack Delaney â€“ Dec 24, 2026 at 12:25PM EST\n10 stocks we like better than Nvidia â€º\nNvidia...','2026-12-24',0.19856,'Nvidia Stock Soared 33% in January 2023. Did the Rally Last All Year?','https://www.fool.com/investing/2026/12/24/nvidia-stock-soared-33-in-january-2023-did-the-rally-last-all-year/',40);
+INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'keithen drury','The AI trade should come roaring back in 2027.\nBy Keithen Drury â€“ Dec 25, 2026 at 1:29PM EST\n10 stocks we like better than Nvidia â€º\nIn the final few months of 2026, artificial intelligence (AI) stocks...','2026-12-25',0.86144,'The 3 Best Stocks to Buy Before the New Year','https://www.fool.com/investing/2026/12/25/the-3-best-stocks-to-buy-before-the-new-year/',4),(2,'robert izquierdo','ServiceNow pairs strong revenue growth with $4.6 billion in annual free cash flow, while Palantir boasts a net margin over 50%.\nBy Robert Izquierdo â€“ Updated Dec 25, 2026 at 11:08AM EST\n10 stocks we l...','2026-12-25',0.55224,'ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?','https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/',4),(3,'max byerly','...','2026-12-25',0.2368,'Rep. Lucy McBath Acquires Shares of NVIDIA Corporation (NASDAQ:NVDA)','https://www.tickerreport.com/banking-finance/13702845/rep-lucy-mcbath-acquires-shares-of-nvidia-corporation-nasdaqnvda.html',20),(4,'vuk zdinjak','Please enable JS and disable any ad blocker...','2026-12-25',0.06364,'Nvidiaâ€™s biggest bull resets his stock price target for 2027','https://www.thestreet.com/investing/stocks/nvidias-biggest-bull-resets-his-stock-price-target-for-2027',4),(5,'paula ricardo','...','2026-12-25',0,'NVIDIA (NASDAQ:NVDA) Stock Purchased by Rep.','https://www.thelincolnianonline.com/2026/12/25/nvidia-nasdaqnvda-stock-purchased-by-rep.html',20),(6,'anthony miller','...','2026-12-25',-0.50952,'YieldMax Short NVDA Option Income Strategy ETF (NYSEARCA:DIPS) Shares Shorted: Short Interest Down 82.5% in December','https://www.thelincolnianonline.com/2026/12/25/yieldmax-short-nvda-option-income-strategy-etf-nysearcadips-shares-shorted-short-interest-down-82-5-in-december.html',20);
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -473,4 +474,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-25  7:10:20
+-- Dump completed on 2026-12-26  6:51:00

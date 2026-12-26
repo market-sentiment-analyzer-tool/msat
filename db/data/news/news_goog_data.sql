@@ -262,6 +262,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 9af76c55-3a11-11f1-a7d3-864a7512df42:1-66,
 9b44b623-b8a2-11f1-9c33-1af271813d78:1-53,
 9beff6d1-d81d-11f1-a8fa-3eeff9924654:1-53,
+9d3589ee-00f8-11f2-94be-36d338826c00:1-57,
 9de1912a-affd-11f1-a041-b637e3ca01a6:1-57,
 9dfff53a-f086-11f1-999f-2ec21e748036:1-46,
 a0cc006c-5e42-11f1-a9fb-e61bef7c8da9:1-62,
@@ -450,7 +451,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -459,7 +460,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'tim beyers','Locked-down data is a growth lever, even when it frustrates the people shut out.\nBy Tim Beyers â€“ Dec 24, 2026 at 9:16AM EST\n10 stocks we like better than Reddit â€º\nHow are you spending the (occasional)...','2026-12-24',0.39798,'Reddit Plays the Scrooge','https://www.fool.com/investing/2026/12/24/reddit-plays-the-scrooge/',4),(2,'keith speights','Nvidia has already made early investors rich. Can a $10,000 stake do it again?\nBy Keith Speights â€“ Dec 24, 2026 at 5:06AM EST\n10 stocks we like better than Nvidia â€º\nNvidia (NVDA +0.72%) is one of the ...','2026-12-24',0.55124,'Could a $10,000 Investment in Nvidia Set You Up for Life?','https://www.fool.com/investing/2026/12/24/could-a-usd10-000-investment-in-nvidia-set-you-up-for-life/',4),(3,'rebecca mezistrano','Please enable JS and disable any ad blocker...','2026-12-23',-0.15492,'Donâ€™t Panic: Stocks to Buy Aggressively for 2027','https://www.thestreet.com/investing/dont-panic-stocks-to-buy-aggressively-for-2027',4);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'james brumley','Contrary to the common adage, timing isnâ€™t everything, but in some situations, it can certainly be something.\nBy James Brumley â€“ Dec 25, 2026 at 9:26AM EST\n10 stocks we like better than Berkshire Hath...','2026-12-25',0.63356,'Is Berkshire Hathaway Stock a Buy Heading Into 2027?','https://www.fool.com/investing/2026/12/25/is-berkshire-hathaway-stock-a-buy-heading-into-2027/',4),(2,'chris neiger','Both tech giants are expanding their AI businesses, but one has a big lead in AI models.\nBy Chris Neiger â€“ Dec 25, 2026 at 9:06AM EST\n10 stocks we like better than Alphabet â€º\nAlphabet (GOOG +1.30%) (G...','2026-12-25',0.837,'Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?','https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/',4),(3,'tim beyers','Locked-down data is a growth lever, even when it frustrates the people shut out.\nBy Tim Beyers â€“ Dec 24, 2026 at 9:16AM EST\n10 stocks we like better than Reddit â€º\nHow are you spending the (occasional)...','2026-12-24',0.39798,'Reddit Plays the Scrooge','https://www.fool.com/investing/2026/12/24/reddit-plays-the-scrooge/',4),(4,'keith speights','Nvidia has already made early investors rich. Can a $10,000 stake do it again?\nBy Keith Speights â€“ Dec 24, 2026 at 5:06AM EST\n10 stocks we like better than Nvidia â€º\nNvidia (NVDA +0.72%) is one of the ...','2026-12-24',0.55124,'Could a $10,000 Investment in Nvidia Set You Up for Life?','https://www.fool.com/investing/2026/12/24/could-a-usd10-000-investment-in-nvidia-set-you-up-for-life/',4);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -473,4 +474,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-25  7:10:20
+-- Dump completed on 2026-12-26  6:51:00
