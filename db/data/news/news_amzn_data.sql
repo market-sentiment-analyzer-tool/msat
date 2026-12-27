@@ -259,6 +259,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 98f29ee3-ae68-11f1-a1eb-aa6b79eb7fb5:1-63,
 9959add2-9e98-11f1-ac58-dac36ce06065:1-60,
 99cedf59-d8ea-11f1-8542-66d7df44966a:1-48,
+9a83a2df-01c0-11f2-99e1-fa814014ca55:1-49,
 9af76c55-3a11-11f1-a7d3-864a7512df42:1-66,
 9b44b623-b8a2-11f1-9c33-1af271813d78:1-53,
 9beff6d1-d81d-11f1-a8fa-3eeff9924654:1-53,
@@ -451,7 +452,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -460,7 +461,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
 
 LOCK TABLES `NEWS_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'tristan rich','...','2026-12-25',0.35232,'Kurv Yield Premium Strategy Amazon (AMZN) ETF (BATS:AMZP) Share Price Crosses Above Two Hundred Day Moving Average â€“ Whatâ€™s Next?','https://www.themarketsdaily.com/2026/12/25/kurv-yield-premium-strategy-amazon-amzn-etf-batsamzp-share-price-crosses-above-two-hundred-day-moving-average-whats-next.html',20),(2,'robert izquierdo','ServiceNow pairs strong revenue growth with $4.6 billion in annual free cash flow, while Palantir boasts a net margin over 50%.\nBy Robert Izquierdo â€“ Updated Dec 25, 2026 at 11:08AM EST\n10 stocks we l...','2026-12-25',0.55224,'ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?','https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/',4),(3,'chris neiger','Both tech giants are expanding their AI businesses, but one has a big lead in AI models.\nBy Chris Neiger â€“ Dec 25, 2026 at 9:06AM EST\n10 stocks we like better than Alphabet â€º\nAlphabet (GOOG +1.30%) (G...','2026-12-25',0.837,'Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?','https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/',4),(4,'merin rebecca thomas','Amazon, Alphabet, Microsoft and Meta spent nearly $500 billion on property and equipment in the first nine months of 2026, leaving the four technology giants with a combined free cash flow of just $1....','2026-12-25',0.55192,'Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?','https://www.ibtimes.com/big-tech-ai-spending-free-cash-flow-decline-3811203',4),(5,'peter zhang','Price Prediction\nAmazon is trading at $273.82, just above immediate support at $272.91 and below nearby resistance at $275.33. The stock remains above its short-, medium-, and long-term moving average...','2026-12-25',0.62006,'Amazon (AMZN) Stock Price Prediction: Pullback stays orderly as support holds','https://blockchain.news/news/20261225-price-prediction-amzn-pullback-stays-orderly-as-support-holds',40),(6,'investors','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-24',0.63402,'Cisco, Amazon Lead 7 Newcomers To IBD Growth Stock Watchlists','https://www.bundle.app/en/finance/cisco-amazon-lead-7-newcomers-to-ibd-growth-stock-watchlists-A898246B-F7E3-58A0-93AA-37B652460241',40),(7,'geoffrey seiler','The bull thesis for Space Exploration Technologies depends heavily on how much compute it can add, how fast, and how profitably.\nBy Geoffrey Seiler â€“ Dec 24, 2026 at 3:45PM EST\n10 stocks we like bette...','2026-12-24',0.38056,'Prediction: A $10,000 Investment in SpaceX Made Now Would Be Worth This Much by the End of 2027 if It Adds 20 Gigawatts of Compute Capacity','https://www.fool.com/investing/2026/12/24/prediction-a-usd10-000-investment-in-spacex-made-now-would-be-worth-this-much-by-year-end-if-it-adds-20-gigawatts-of-compute-capacity/',4);
+INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'brendan coffey','Coupang generated about $36.2 billion in revenue over the 12 months ended Sept. 30, while Shopify reported $14.2 billion.\nBy Brendan Coffey â€“ Updated Dec 26, 2026 at 12:30PM EST\n10 stocks we like bett...','2026-12-26',0.8004,'Coupang vs. Shopify: Which Retail Platform Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/26/coupang-vs-shopify-which-retail-platform-stock-is-a-better-buy-for-2027/',4),(2,'patrick sanders','Both stocks sit below their highs while the companies behind them keep growing. \nBy Patrick Sanders â€“ Dec 26, 2026 at 7:00AM EST\n10 stocks we like better than Amazon â€º\nThis has been a challenging year...','2026-12-26',0.85,'Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027.','https://www.fool.com/investing/2026/12/26/got-1000-2-magnificent-ai-stocks-to-buy-before-2027/',4),(3,'value capital research','...','2026-12-26',0.69512,'Amazon: Accelerating AWS Growth, Custom Silicon, Improving Retail Margins, And An Attractive Valuation','https://seekingalpha.com/article/4980378-amazon-accelerating-aws-growth-custom-silicon-improving-retail-margins-and-an-attractive-valuation',4),(4,'kim johansen','...','2026-12-26',0,'Amazon.com (NASDAQ:AMZN) Stock Sale Disclosed by Rep. Lucy McBath','https://www.themarketsdaily.com/2026/12/26/amazon-com-nasdaqamzn-stock-sale-disclosed-by-rep-lucy-mcbath.html',2);
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -474,4 +475,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-26  6:51:00
+-- Dump completed on 2026-12-27  6:42:40

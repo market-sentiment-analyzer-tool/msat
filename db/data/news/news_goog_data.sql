@@ -259,6 +259,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 98f29ee3-ae68-11f1-a1eb-aa6b79eb7fb5:1-63,
 9959add2-9e98-11f1-ac58-dac36ce06065:1-60,
 99cedf59-d8ea-11f1-8542-66d7df44966a:1-48,
+9a83a2df-01c0-11f2-99e1-fa814014ca55:1-49,
 9af76c55-3a11-11f1-a7d3-864a7512df42:1-66,
 9b44b623-b8a2-11f1-9c33-1af271813d78:1-53,
 9beff6d1-d81d-11f1-a8fa-3eeff9924654:1-53,
@@ -460,7 +461,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'james brumley','Contrary to the common adage, timing isnâ€™t everything, but in some situations, it can certainly be something.\nBy James Brumley â€“ Dec 25, 2026 at 9:26AM EST\n10 stocks we like better than Berkshire Hath...','2026-12-25',0.63356,'Is Berkshire Hathaway Stock a Buy Heading Into 2027?','https://www.fool.com/investing/2026/12/25/is-berkshire-hathaway-stock-a-buy-heading-into-2027/',4),(2,'chris neiger','Both tech giants are expanding their AI businesses, but one has a big lead in AI models.\nBy Chris Neiger â€“ Dec 25, 2026 at 9:06AM EST\n10 stocks we like better than Alphabet â€º\nAlphabet (GOOG +1.30%) (G...','2026-12-25',0.837,'Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?','https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/',4),(3,'tim beyers','Locked-down data is a growth lever, even when it frustrates the people shut out.\nBy Tim Beyers â€“ Dec 24, 2026 at 9:16AM EST\n10 stocks we like better than Reddit â€º\nHow are you spending the (occasional)...','2026-12-24',0.39798,'Reddit Plays the Scrooge','https://www.fool.com/investing/2026/12/24/reddit-plays-the-scrooge/',4),(4,'keith speights','Nvidia has already made early investors rich. Can a $10,000 stake do it again?\nBy Keith Speights â€“ Dec 24, 2026 at 5:06AM EST\n10 stocks we like better than Nvidia â€º\nNvidia (NVDA +0.72%) is one of the ...','2026-12-24',0.55124,'Could a $10,000 Investment in Nvidia Set You Up for Life?','https://www.fool.com/investing/2026/12/24/could-a-usd10-000-investment-in-nvidia-set-you-up-for-life/',4);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'geoffrey seiler','Alphabet stock looks very undervalued on a sum-of-parts basis. \nBy Geoffrey Seiler â€“ Dec 26, 2026 at 7:30AM EST\n10 stocks we like better than Anthropic â€º\nWith market caps of approximately $2 trillion ...','2026-12-26',0.53678,'If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy','https://www.fool.com/investing/2026/12/26/if-anthropic-broadcom-both-worth-usd2-trillion-alphabet-stock-is-screaming-buy/',4),(2,'adria cimino','The price is right for these stocks.\nBy Adria Cimino â€“ Dec 26, 2026 at 4:02AM EST\n10 stocks we like better than Nvidia â€º\nArtificial intelligence (AI) stocks drove the S&P 500 higher over the past few ...','2026-12-26',0.71882,'My Top 4 AI Stocks to Buy Before the 2027 Rally Begins','https://www.fool.com/investing/2026/12/26/my-top-4-ai-stocks-to-buy-before-the-2027-rally-begins/',4),(3,'james brumley','Contrary to the common adage, timing isnâ€™t everything, but in some situations, it can certainly be something.\nBy James Brumley â€“ Dec 25, 2026 at 9:26AM EST\n10 stocks we like better than Berkshire Hath...','2026-12-25',0.63356,'Is Berkshire Hathaway Stock a Buy Heading Into 2027?','https://www.fool.com/investing/2026/12/25/is-berkshire-hathaway-stock-a-buy-heading-into-2027/',4),(4,'chris neiger','Both tech giants are expanding their AI businesses, but one has a big lead in AI models.\nBy Chris Neiger â€“ Dec 25, 2026 at 9:06AM EST\n10 stocks we like better than Alphabet â€º\nAlphabet (GOOG +1.30%) (G...','2026-12-25',0.837,'Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?','https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/',4);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -474,4 +475,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-26  6:51:00
+-- Dump completed on 2026-12-27  6:42:40

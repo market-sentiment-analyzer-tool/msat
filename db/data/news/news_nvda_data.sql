@@ -259,6 +259,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 98f29ee3-ae68-11f1-a1eb-aa6b79eb7fb5:1-63,
 9959add2-9e98-11f1-ac58-dac36ce06065:1-60,
 99cedf59-d8ea-11f1-8542-66d7df44966a:1-48,
+9a83a2df-01c0-11f2-99e1-fa814014ca55:1-49,
 9af76c55-3a11-11f1-a7d3-864a7512df42:1-66,
 9b44b623-b8a2-11f1-9c33-1af271813d78:1-53,
 9beff6d1-d81d-11f1-a8fa-3eeff9924654:1-53,
@@ -451,7 +452,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -460,7 +461,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
 
 LOCK TABLES `NEWS_NVDA_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'keithen drury','The AI trade should come roaring back in 2027.\nBy Keithen Drury â€“ Dec 25, 2026 at 1:29PM EST\n10 stocks we like better than Nvidia â€º\nIn the final few months of 2026, artificial intelligence (AI) stocks...','2026-12-25',0.86144,'The 3 Best Stocks to Buy Before the New Year','https://www.fool.com/investing/2026/12/25/the-3-best-stocks-to-buy-before-the-new-year/',4),(2,'robert izquierdo','ServiceNow pairs strong revenue growth with $4.6 billion in annual free cash flow, while Palantir boasts a net margin over 50%.\nBy Robert Izquierdo â€“ Updated Dec 25, 2026 at 11:08AM EST\n10 stocks we l...','2026-12-25',0.55224,'ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?','https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/',4),(3,'max byerly','...','2026-12-25',0.2368,'Rep. Lucy McBath Acquires Shares of NVIDIA Corporation (NASDAQ:NVDA)','https://www.tickerreport.com/banking-finance/13702845/rep-lucy-mcbath-acquires-shares-of-nvidia-corporation-nasdaqnvda.html',20),(4,'vuk zdinjak','Please enable JS and disable any ad blocker...','2026-12-25',0.06364,'Nvidiaâ€™s biggest bull resets his stock price target for 2027','https://www.thestreet.com/investing/stocks/nvidias-biggest-bull-resets-his-stock-price-target-for-2027',4),(5,'paula ricardo','...','2026-12-25',0,'NVIDIA (NASDAQ:NVDA) Stock Purchased by Rep.','https://www.thelincolnianonline.com/2026/12/25/nvidia-nasdaqnvda-stock-purchased-by-rep.html',20),(6,'anthony miller','...','2026-12-25',-0.50952,'YieldMax Short NVDA Option Income Strategy ETF (NYSEARCA:DIPS) Shares Shorted: Short Interest Down 82.5% in December','https://www.thelincolnianonline.com/2026/12/25/yieldmax-short-nvda-option-income-strategy-etf-nysearcadips-shares-shorted-short-interest-down-82-5-in-december.html',20);
+INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'geoffrey seiler','Nvidia stock has the potential to double by the end of 2027. \nBy Geoffrey Seiler â€“ Dec 26, 2026 at 12:01PM EST\n10 stocks we like better than Nvidia â€º\nNvidia (NVDA +0.72%) has unquestionably been the b...','2026-12-26',0.3809,'Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now','https://www.fool.com/investing/2026/12/26/prediction-a-usd3-000-investment-in-nvidia-made-today-will-be-worth-this-much-12-months-from-now/',40),(2,'abmn staff','...','2026-12-26',0,'NVIDIA Corporation $NVDA Stock Sold by BRITISH COLUMBIA INVESTMENT MANAGEMENT Corp','https://www.americanbankingnews.com/2026/12/26/nvidia-corporation-nvda-stock-sold-by-british-columbia-investment-management-corp.html',20),(3,'defense world staff','...','2026-12-26',0.2368,'NVIDIA Corporation $NVDA Shares Sold by BRITISH COLUMBIA INVESTMENT MANAGEMENT Corp','https://www.defenseworld.net/2026/12/26/nvidia-corporation-nvda-shares-sold-by-british-columbia-investment-management-corp.html',20),(4,'alex carchidi','Neither is profitable, but both have lucrative contracts with the U.S. government. \nBy Alex Carchidi â€“ Dec 26, 2026 at 8:08AM EST\n10 stocks we like better than Quantinuum â€º\nQuantum computing could eve...','2026-12-26',0.80028,'Quantinuum vs. IonQ: Which Quantum Computing Stock Is the Better Buy?','https://www.fool.com/investing/2026/12/26/quantinuum-vs-ionq-which-quantum-computing-stock-is-the-better-buy/',4),(5,'emily bary','Please enable JS and disable any ad blocker...','2026-12-26',0.62388,'The S&P 500â€™s earnings growth runs through Nvidia and Micron â€” for now','https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories',40);
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -474,4 +475,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-26  6:51:00
+-- Dump completed on 2026-12-27  6:42:40

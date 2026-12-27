@@ -259,6 +259,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 98f29ee3-ae68-11f1-a1eb-aa6b79eb7fb5:1-63,
 9959add2-9e98-11f1-ac58-dac36ce06065:1-60,
 99cedf59-d8ea-11f1-8542-66d7df44966a:1-48,
+9a83a2df-01c0-11f2-99e1-fa814014ca55:1-49,
 9af76c55-3a11-11f1-a7d3-864a7512df42:1-66,
 9b44b623-b8a2-11f1-9c33-1af271813d78:1-53,
 9beff6d1-d81d-11f1-a8fa-3eeff9924654:1-53,
@@ -451,7 +452,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=10 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -460,7 +461,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
 
 LOCK TABLES `NEWS_MSFT_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'robert izquierdo','ServiceNow pairs strong revenue growth with $4.6 billion in annual free cash flow, while Palantir boasts a net margin over 50%.\nBy Robert Izquierdo â€“ Updated Dec 25, 2026 at 11:08AM EST\n10 stocks we l...','2026-12-25',0.55224,'ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?','https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/',4),(2,'merin rebecca thomas','Amazon, Alphabet, Microsoft and Meta spent nearly $500 billion on property and equipment in the first nine months of 2026, leaving the four technology giants with a combined free cash flow of just $1....','2026-12-25',0.55192,'Big Tech Nearly Doubled Its Capital Spending In 2026. Was The AI Gold Rush Worth It?','https://www.ibtimes.com/big-tech-ai-spending-free-cash-flow-decline-3811203',4),(3,'defense world staff','...','2026-12-25',0.47952,'Microsoft Corporation $MSFT Stock Sold by StrongBox Wealth LLC','https://www.defenseworld.net/2026/12/25/microsoft-corporation-msft-stock-sold-by-strongbox-wealth-llc.html',20),(4,'merin rebecca thomas','A person who deposited $10,000 into a U.S. savings account paying the national average interest rate at the beginning of 2026 would have earned an estimated $37 through Dec. 21. Yet that modest return...','2026-12-25',0.3994,'$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.','https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217',4),(5,'defense world staff','...','2026-12-25',0.52776,'Ullmann Wealth Partners Group LLC Buys 1,759 Shares of Microsoft Corporation $MSFT','https://www.defenseworld.net/2026/12/25/ullmann-wealth-partners-group-llc-buys-1759-shares-of-microsoft-corporation-msft.html',20),(6,'abmn staff','...','2026-12-25',0.47952,'Microsoft Corporation $MSFT Stock: StrongBox Wealth LLC Trims Position','https://www.americanbankingnews.com/2026/12/25/microsoft-corporation-msft-stock-strongbox-wealth-llc-trims-position.html',20),(7,'abmn staff','...','2026-12-25',0.52776,'1,759 Microsoft Corporation $MSFT Shares Bought by Ullmann Wealth Partners Group LLC','https://www.americanbankingnews.com/2026/12/25/1759-microsoft-corporation-msft-shares-bought-by-ullmann-wealth-partners-group-llc.html',20),(8,'defense world staff','...','2026-12-25',0.39512,'Microsoft Corporation $MSFT Stock Position Lifted by Principle Wealth Partners LLC','https://www.defenseworld.net/2026/12/25/microsoft-corporation-msft-stock-position-lifted-by-principle-wealth-partners-llc.html',20),(9,'abmn staff','...','2026-12-25',0.39512,'Microsoft Corporation $MSFT Stock Holdings Raised by Principle Wealth Partners LLC','https://www.americanbankingnews.com/2026/12/25/microsoft-corporation-msft-stock-holdings-raised-by-principle-wealth-partners-llc.html',20);
+INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'defense world staff','...','2026-12-26',0.2368,'Microsoft Corporation $MSFT Shares Acquired by Waycross Partners LLC','https://www.defenseworld.net/2026/12/26/microsoft-corporation-msft-shares-acquired-by-waycross-partners-llc.html',20),(2,'abmn staff','...','2026-12-26',0,'Microsoft Corporation $MSFT Stock Position Lifted by Waycross Partners LLC','https://www.americanbankingnews.com/2026/12/26/microsoft-corporation-msft-stock-position-lifted-by-waycross-partners-llc.html',20),(3,'defense world staff','...','2026-12-26',0.40848,'Microsoft Corporation $MSFT Stock Sold by Providence First Trust Co','https://www.defenseworld.net/2026/12/26/microsoft-corporation-msft-stock-sold-by-providence-first-trust-co.html',20),(4,'abmn staff','...','2026-12-26',0.40848,'Microsoft Corporation $MSFT Stake Decreased by Providence First Trust Co','https://www.americanbankingnews.com/2026/12/26/microsoft-corporation-msft-stake-decreased-by-providence-first-trust-co.html',20),(5,'abmn staff','...','2026-12-26',0.2368,'Microsoft Corporation $MSFT Shares Bought by Allegiance Financial Group Advisory Services LLC','https://www.americanbankingnews.com/2026/12/26/microsoft-corporation-msft-shares-bought-by-allegiance-financial-group-advisory-services-llc.html',20),(6,'defense world staff','...','2026-12-26',0,'Microsoft Corporation $MSFT Stock Sold by Alps Advisors Inc.','https://www.defenseworld.net/2026/12/26/microsoft-corporation-msft-stock-sold-by-alps-advisors-inc.html',20),(7,'defense world staff','...','2026-12-26',0.2368,'Alta Advisers Ltd Purchases 24,357 Shares of Microsoft Corporation $MSFT','https://www.defenseworld.net/2026/12/26/alta-advisers-ltd-purchases-24357-shares-of-microsoft-corporation-msft.html',20);
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -474,4 +475,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-26  6:51:00
+-- Dump completed on 2026-12-27  6:42:40
