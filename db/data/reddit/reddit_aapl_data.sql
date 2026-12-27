@@ -159,7 +159,6 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 575286de-7698-11f1-86eb-d60012c7fed1:1-57,
 576818cb-e9e3-11f0-8278-ea908f6530ef:1-62,
 5893488d-03d3-11f1-950b-02d2e61d2f2c:1-61,
-590c27c0-00ec-11f2-865a-eed23def8f6b:1-75,
 590fb2d0-d182-11f0-841e-225f6ad14cba:1-66,
 5922b22a-5018-11f1-9dc2-e633070405d7:1-61,
 59f85302-737a-11f1-9054-16636e789c5d:1-64,
@@ -263,6 +262,8 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 9af76c55-3a11-11f1-a7d3-864a7512df42:1-66,
 9b44b623-b8a2-11f1-9c33-1af271813d78:1-53,
 9beff6d1-d81d-11f1-a8fa-3eeff9924654:1-53,
+9c9a32e6-01b3-11f2-bc27-cef44bbe38d6:1-69,
+9d3589ee-00f8-11f2-94be-36d338826c00:1-57,
 9de1912a-affd-11f1-a041-b637e3ca01a6:1-57,
 9dfff53a-f086-11f1-999f-2ec21e748036:1-46,
 a0cc006c-5e42-11f1-a9fb-e61bef7c8da9:1-62,
@@ -451,7 +452,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -460,6 +461,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
 
 LOCK TABLES `REDDIT_AAPL_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` DISABLE KEYS */;
+INSERT INTO `REDDIT_AAPL_DATA` VALUES (1,'AAPL','1yu4s57','19upqkqhq24wx','2026-12-26',2,0,'the next leap is with an apple robot. \n\nan \"agent\" with a face and personality. \n\nAn R2D2.\n\nA WALL-E. \n\nthat\'s the holy grail. '),(2,'AAPL','1yu4s57','19upt69ge5zz4','2026-12-26',2,0.6486,'Breaking release will be the HomePod with arms that can surf the internet and move around like a robot feeding your pets and operate as home security. Am I over thinking ðŸ¤”. Unfortunately it will probably take a decade for this feature under Cook but under John hopefully quicker.'),(3,'AAPL','1yu4s57','19upv09ta5k6c','2026-12-26',1,0.9485,'Jokes aside, I still think growing revenue  of the services area is the best short-term way to increase the stock price. \n\nI donâ€™t see any major new hardware innovations in the pipeline that look like game changers (I hope that I am incorrect about this).'),(4,'AAPL','1yu4s57','19uq020qud5k2','2026-12-26',1,-0.5719,'If they would simply sell the \"Big Screen\" part of the Apple Vision Pro - they\'d sell a billion of them.  Almost everyone on the planet would want one and it would be (apple\'s version of) affordable.  It\'s time for something regarding the avp... we\'ll find out what it is this coming year I think. '),(5,'AAPL','1yu4s57','19uq2zqj3b691','2026-12-26',1,0.831,'I think the next hardware blitz is already underway.... I think it is starting with refreshes to keep things rolling. Personally I would like to see a general innovation a bit more risk taking in the iphone line up - just pushing harder to add new features, more power, better battery etc.');
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -473,4 +475,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-26  5:23:27
+-- Dump completed on 2026-12-27  5:10:03
