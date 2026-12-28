@@ -365,6 +365,7 @@ dd5a9c6b-acd7-11f1-81b6-de4a73e60784:1-56,
 ddab01c1-1c2f-11f1-ac78-9e81d0b8e41d:1-60,
 de0b268b-0632-11f1-8080-5a8e819522a2:1-64,
 de0c09cf-dc0d-11f1-b7c6-f635349febcc:1-60,
+de46b8d2-0290-11f2-a493-eed9d7d57044:1-44,
 de514f5b-c790-11f1-8393-5a406e766c4a:1-60,
 de8e1383-984d-11f1-aa46-f26fd0d78bd7:1-60,
 deaa959a-f419-11f0-b030-b6eb66098df2:1-65,
@@ -461,7 +462,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'geoffrey seiler','Alphabet stock looks very undervalued on a sum-of-parts basis. \nBy Geoffrey Seiler â€“ Dec 26, 2026 at 7:30AM EST\n10 stocks we like better than Anthropic â€º\nWith market caps of approximately $2 trillion ...','2026-12-26',0.53678,'If Anthropic and Broadcom Are Both Worth $2 Trillion, Alphabet Stock Is a Screaming Buy','https://www.fool.com/investing/2026/12/26/if-anthropic-broadcom-both-worth-usd2-trillion-alphabet-stock-is-screaming-buy/',4),(2,'adria cimino','The price is right for these stocks.\nBy Adria Cimino â€“ Dec 26, 2026 at 4:02AM EST\n10 stocks we like better than Nvidia â€º\nArtificial intelligence (AI) stocks drove the S&P 500 higher over the past few ...','2026-12-26',0.71882,'My Top 4 AI Stocks to Buy Before the 2027 Rally Begins','https://www.fool.com/investing/2026/12/26/my-top-4-ai-stocks-to-buy-before-the-2027-rally-begins/',4),(3,'james brumley','Contrary to the common adage, timing isnâ€™t everything, but in some situations, it can certainly be something.\nBy James Brumley â€“ Dec 25, 2026 at 9:26AM EST\n10 stocks we like better than Berkshire Hath...','2026-12-25',0.63356,'Is Berkshire Hathaway Stock a Buy Heading Into 2027?','https://www.fool.com/investing/2026/12/25/is-berkshire-hathaway-stock-a-buy-heading-into-2027/',4),(4,'chris neiger','Both tech giants are expanding their AI businesses, but one has a big lead in AI models.\nBy Chris Neiger â€“ Dec 25, 2026 at 9:06AM EST\n10 stocks we like better than Alphabet â€º\nAlphabet (GOOG +1.30%) (G...','2026-12-25',0.837,'Alphabet vs. Amazon: Which AI Giant Is the Better Buy for 2027?','https://www.fool.com/investing/2026/12/25/alphabet-vs-amazon-which-ai-giant-is-the-better-buy-for-2027/',4);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'lawrence nga','Buying Alphabet stock at todayâ€™s price seems like a great idea. Or is it?\nBy Lawrence Nga â€“ Dec 27, 2026 at 8:02AM EST\n10 stocks we like better than Alphabet â€º\nAlphabet (GOOGL +1.21%) (GOOG +1.30%) ha...','2026-12-27',0.87526,'Is It a Good Idea to Buy Alphabet Stock Before 2027? Yes and No.','https://www.fool.com/investing/2026/12/27/good-idea-buy-alphabet-stock-before-2027-yes-and-no/',4),(2,'keith speights','The S&P 500 is set for a ho-hum 2026. These three stocks could leave it in the dust next year.\nBy Keith Speights â€“ Dec 27, 2026 at 5:25AM EST\n10 stocks we like better than UnitedHealth Group â€º\nThe bar...','2026-12-27',0.1998,'Prediction: These 3 Stocks Will Beat the S&P 500 in 2027','https://www.fool.com/investing/2026/12/27/prediction-these-3-stocks-will-beat-the-sp-500-in-2027/',4),(3,'mark hake','Not too many people realize that bothÂ GoogleÂ (GOOG,Â GOOGL) andÂ FacebookÂ (FB) make some of the largest stock buyers in the market. They both have massive share repurchase programs that influence their ...','2026-12-27',0.84144,'Facebook and Google Love Stock Buybacks â€” DataDrivenInvestor','https://www.datadriveninvestor.com/articles/facebook-and-google-love-stock-buybacks',40),(4,'morningstar','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-26',0.1341,'It pays to book your spring-break flight now','https://www.bundle.app/en/finance/it-pays-to-book-your-spring-break-flight-now-9BA7F947-00FF-56B7-A228-BE597FEB0421',4);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -475,4 +476,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-27  6:42:40
+-- Dump completed on 2026-12-28  7:33:32

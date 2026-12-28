@@ -365,6 +365,7 @@ dd5a9c6b-acd7-11f1-81b6-de4a73e60784:1-56,
 ddab01c1-1c2f-11f1-ac78-9e81d0b8e41d:1-60,
 de0b268b-0632-11f1-8080-5a8e819522a2:1-64,
 de0c09cf-dc0d-11f1-b7c6-f635349febcc:1-60,
+de46b8d2-0290-11f2-a493-eed9d7d57044:1-44,
 de514f5b-c790-11f1-8393-5a406e766c4a:1-60,
 de8e1383-984d-11f1-aa46-f26fd0d78bd7:1-60,
 deaa959a-f419-11f0-b030-b6eb66098df2:1-65,
@@ -452,7 +453,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -461,7 +462,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
 
 LOCK TABLES `NEWS_NVDA_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'geoffrey seiler','Nvidia stock has the potential to double by the end of 2027. \nBy Geoffrey Seiler â€“ Dec 26, 2026 at 12:01PM EST\n10 stocks we like better than Nvidia â€º\nNvidia (NVDA +0.72%) has unquestionably been the b...','2026-12-26',0.3809,'Prediction: A $3,000 Investment in Nvidia Made Today Will Be Worth This Much 12 Months From Now','https://www.fool.com/investing/2026/12/26/prediction-a-usd3-000-investment-in-nvidia-made-today-will-be-worth-this-much-12-months-from-now/',40),(2,'abmn staff','...','2026-12-26',0,'NVIDIA Corporation $NVDA Stock Sold by BRITISH COLUMBIA INVESTMENT MANAGEMENT Corp','https://www.americanbankingnews.com/2026/12/26/nvidia-corporation-nvda-stock-sold-by-british-columbia-investment-management-corp.html',20),(3,'defense world staff','...','2026-12-26',0.2368,'NVIDIA Corporation $NVDA Shares Sold by BRITISH COLUMBIA INVESTMENT MANAGEMENT Corp','https://www.defenseworld.net/2026/12/26/nvidia-corporation-nvda-shares-sold-by-british-columbia-investment-management-corp.html',20),(4,'alex carchidi','Neither is profitable, but both have lucrative contracts with the U.S. government. \nBy Alex Carchidi â€“ Dec 26, 2026 at 8:08AM EST\n10 stocks we like better than Quantinuum â€º\nQuantum computing could eve...','2026-12-26',0.80028,'Quantinuum vs. IonQ: Which Quantum Computing Stock Is the Better Buy?','https://www.fool.com/investing/2026/12/26/quantinuum-vs-ionq-which-quantum-computing-stock-is-the-better-buy/',4),(5,'emily bary','Please enable JS and disable any ad blocker...','2026-12-26',0.62388,'The S&P 500â€™s earnings growth runs through Nvidia and Micron â€” for now','https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories',40);
+INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'hagens berman sobol shapiro llp - (globe newswire)','...','2026-12-27',0.42552,'NVDA INVESTOR ALERT: NVIDIA Corporation Investors with Substantial Losses Encouraged to Contact ...','https://www.enidnews.com/region/nvda-investor-alert-nvidia-corporation-investors-with-substantial-losses-encouraged-to-contact/article_76a0ddfa-9d1d-5c41-a744-64ceadf8d0d8.html',20),(2,'dave kovaleski','No AI stocks have the competitive advantages that ASML has. \nBy Dave Kovaleski â€“ Dec 27, 2026 at 12:30PM EST\n10 stocks we like better than ASML â€º\nThere is one company within the AI universe that has a...','2026-12-27',0.19928,'Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip.','https://www.fool.com/investing/2026/12/27/not-nvidia-not-taiwan-semi-this-dutch-company-controls-the-machines-behind-every-ai-chip/',4),(3,'geoffrey seiler','While some investors are expecting a market crash, I would not bet on it.\nBy Geoffrey Seiler â€“ Dec 27, 2026 at 11:45AM EST\n10 stocks we like better than S&P 500 Index â€º\nWhile it looked touch-and-go th...','2026-12-27',-0.12236,'Will the Stock Market Crash in 2027? What History Says.','https://www.fool.com/investing/2026/12/27/will-the-stock-market-crash-in-2027-what-history-says/',4);
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -475,4 +476,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-27  6:42:40
+-- Dump completed on 2026-12-28  7:33:32
