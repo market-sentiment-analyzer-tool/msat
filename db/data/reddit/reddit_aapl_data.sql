@@ -140,6 +140,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 471ce1cd-1dc3-11f1-86c6-02c6ad400461:1-62,
 489e4616-f8c1-11f1-bbd8-8a49bcd679f6:1-48,
 48de075f-b57e-11f1-8dad-2e891b47d40c:1-58,
+490ce7d0-0281-11f2-894b-d6c037ade946:1-43,
 4938fb50-33c6-11f1-9f72-a2d98e4266c3:1-62,
 4980d32d-c920-11f1-9d1c-4a902c91f4c1:1-60,
 498f82fe-45dd-11f1-bdc6-8ac30c7292b1:1-56,
@@ -259,10 +260,10 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 98f29ee3-ae68-11f1-a1eb-aa6b79eb7fb5:1-63,
 9959add2-9e98-11f1-ac58-dac36ce06065:1-60,
 99cedf59-d8ea-11f1-8542-66d7df44966a:1-48,
+9a83a2df-01c0-11f2-99e1-fa814014ca55:1-49,
 9af76c55-3a11-11f1-a7d3-864a7512df42:1-66,
 9b44b623-b8a2-11f1-9c33-1af271813d78:1-53,
 9beff6d1-d81d-11f1-a8fa-3eeff9924654:1-53,
-9c9a32e6-01b3-11f2-bc27-cef44bbe38d6:1-69,
 9d3589ee-00f8-11f2-94be-36d338826c00:1-57,
 9de1912a-affd-11f1-a041-b637e3ca01a6:1-57,
 9dfff53a-f086-11f1-999f-2ec21e748036:1-46,
@@ -452,7 +453,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=14 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -461,7 +462,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
 
 LOCK TABLES `REDDIT_AAPL_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` DISABLE KEYS */;
-INSERT INTO `REDDIT_AAPL_DATA` VALUES (1,'AAPL','1yu4s57','19upqkqhq24wx','2026-12-26',2,0,'the next leap is with an apple robot. \n\nan \"agent\" with a face and personality. \n\nAn R2D2.\n\nA WALL-E. \n\nthat\'s the holy grail. '),(2,'AAPL','1yu4s57','19upt69ge5zz4','2026-12-26',2,0.6486,'Breaking release will be the HomePod with arms that can surf the internet and move around like a robot feeding your pets and operate as home security. Am I over thinking ðŸ¤”. Unfortunately it will probably take a decade for this feature under Cook but under John hopefully quicker.'),(3,'AAPL','1yu4s57','19upv09ta5k6c','2026-12-26',1,0.9485,'Jokes aside, I still think growing revenue  of the services area is the best short-term way to increase the stock price. \n\nI donâ€™t see any major new hardware innovations in the pipeline that look like game changers (I hope that I am incorrect about this).'),(4,'AAPL','1yu4s57','19uq020qud5k2','2026-12-26',1,-0.5719,'If they would simply sell the \"Big Screen\" part of the Apple Vision Pro - they\'d sell a billion of them.  Almost everyone on the planet would want one and it would be (apple\'s version of) affordable.  It\'s time for something regarding the avp... we\'ll find out what it is this coming year I think. '),(5,'AAPL','1yu4s57','19uq2zqj3b691','2026-12-26',1,0.831,'I think the next hardware blitz is already underway.... I think it is starting with refreshes to keep things rolling. Personally I would like to see a general innovation a bit more risk taking in the iphone line up - just pushing harder to add new features, more power, better battery etc.');
+INSERT INTO `REDDIT_AAPL_DATA` VALUES (1,'stocks','1yuvosd','19urgbi1lvarl','2026-12-27',13,0,'https://www.reddit.com/r/stocks/s/JGqJ9q2FYk\n\n$40 wasnâ€™t the floor and neither is $33. See you at $25, OP. '),(2,'stocks','1yuvosd','19urgjbivygxw','2026-12-27',9,-0.7269,'I mean at least research Nike before making the post. You arenâ€™t a contrarian for just looking at 3 different prices and performance arbitrarily, youâ€™re a fool. Contrarians have evidence, fools have beliefs.'),(3,'stocks','1yuvosd','19urhkoausf2d','2026-12-27',6,0.4019,'Nike should be paying this dude. Gotta appreciate the persistence.'),(4,'stocks','1yuvosd','19urfrlcgo5dv','2026-12-27',20,-0.3182,'Nike lost its blue chip status years ago'),(5,'stocks','1yuvosd','19urraag1qoub','2026-12-27',5,-0.296,'Bro stop trolling the community.  Show us some verified proof of your position.'),(6,'stocks','1yuvosd','19urgiy5wic01','2026-12-27',3,-0.2755,'I donâ€™t think your advice is great. It has a lot of risk. One thing is to base your decision on facts. What facts make you think Nike is going up. What facts make you think the others are going down. Your philosophy is following a tactical strategy that some people have followed doing it with three stocks is not something Iâ€™d recommend. Get into index funds.'),(7,'stocks','1yuvosd','19urfz330xwzn','2026-12-27',5,0.1779,'Apparel companies are subject to the whims of shifting trends. A few years ago, all my students were wearing Jordans and wanted the latest Nike products for Christmas. Now, only the hardcore shoe collectors care about Jordans and Nike. It won\'t be long until Nike is completely tied to a dated era and the kids are *embarrassed* to be caught with Nike products.'),(8,'stocks','1yuvosd','19urjjbs6gnk4','2026-12-27',2,-0.5719,'the part that\'d bug me is selling the two that worked to go all-in on the one down 40% just cause it was in the original basket. that\'s not really sticking with a thesis anymore, that\'s a whole new bet that Nike turns it around'),(9,'stocks','1yuvosd','19urg8pjpond0','2026-12-27',3,-0.4588,'I would sell everything and rotate into broad index funds '),(10,'stocks','1yuvosd','19urgwnsqmv5t','2026-12-27',3,-0.7964,'This is a dumb thesis. So you are saying stocks that are way down will outperform, and stocks up will go down?  Nike is down because it is a bad  company. Better strategy; wait for pullbacks in good companies. '),(11,'stocks','1yuvosd','19urhzgfvbg3k','2026-12-27',1,-0.4854,'Nikeâ€™s ceo fucked up. He stopped innovating and milked the retro collection. Pulled out most inventory from retailers stores to focus on their website. They were winning but they just stopped trying. Nike wonâ€™t ever get their market share back. '),(12,'stocks','1yuvosd','19urn952oxt1c','2026-12-27',1,-0.2641,'hmmmm ok you got a point on the blue chip label meaning less than people think. But trimming winners to feed the loser only works if you actually know why it\'s down, and tbh Nike\'s problem looks like customers drifting away, not just the market being impatient. I\'d be way more comfortable just rebalancing a bit and leaving it there.'),(13,'stocks','1yuvosd','19urwve2conk1','2026-12-27',1,-0.024,'> Of course thatâ€™s a completely useless idea if in fact Disney and Apple keep on outperforming Nike for years and years. \n\nare you approaching acceptance');
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -475,4 +476,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-27  5:10:03
+-- Dump completed on 2026-12-28  5:41:49
