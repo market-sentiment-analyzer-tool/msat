@@ -140,7 +140,6 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 471ce1cd-1dc3-11f1-86c6-02c6ad400461:1-62,
 489e4616-f8c1-11f1-bbd8-8a49bcd679f6:1-48,
 48de075f-b57e-11f1-8dad-2e891b47d40c:1-58,
-490ce7d0-0281-11f2-894b-d6c037ade946:1-43,
 4938fb50-33c6-11f1-9f72-a2d98e4266c3:1-62,
 4980d32d-c920-11f1-9d1c-4a902c91f4c1:1-60,
 498f82fe-45dd-11f1-bdc6-8ac30c7292b1:1-56,
@@ -319,6 +318,7 @@ c0b97c20-151f-11f1-98b8-6692b1f263c7:1-66,
 c18fe19a-978e-11f1-8a24-ae491ea6b9d2:1-57,
 c3af7800-5989-11f1-b11d-a2471fd12bae:1-61,
 c3b87b52-1778-11f1-85a0-b6ae855d4b2c:1-62,
+c3c4b3ae-0352-11f2-8cf5-2612ae680553:1-27,
 c418b3d7-914a-11f1-ad3b-06a3680cf3f9:1-54,
 c431a193-2f0e-11f1-adc6-06212b971ab9:1-64,
 c59f6303-b3a4-11f0-bc3d-3a2225d2e71c:1-64,
@@ -366,6 +366,7 @@ dd5a9c6b-acd7-11f1-81b6-de4a73e60784:1-56,
 ddab01c1-1c2f-11f1-ac78-9e81d0b8e41d:1-60,
 de0b268b-0632-11f1-8080-5a8e819522a2:1-64,
 de0c09cf-dc0d-11f1-b7c6-f635349febcc:1-60,
+de46b8d2-0290-11f2-a493-eed9d7d57044:1-44,
 de514f5b-c790-11f1-8393-5a406e766c4a:1-60,
 de8e1383-984d-11f1-aa46-f26fd0d78bd7:1-60,
 deaa959a-f419-11f0-b030-b6eb66098df2:1-65,
@@ -453,7 +454,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=14 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -462,7 +463,6 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
 
 LOCK TABLES `REDDIT_AAPL_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` DISABLE KEYS */;
-INSERT INTO `REDDIT_AAPL_DATA` VALUES (1,'stocks','1yuvosd','19urgbi1lvarl','2026-12-27',13,0,'https://www.reddit.com/r/stocks/s/JGqJ9q2FYk\n\n$40 wasnâ€™t the floor and neither is $33. See you at $25, OP. '),(2,'stocks','1yuvosd','19urgjbivygxw','2026-12-27',9,-0.7269,'I mean at least research Nike before making the post. You arenâ€™t a contrarian for just looking at 3 different prices and performance arbitrarily, youâ€™re a fool. Contrarians have evidence, fools have beliefs.'),(3,'stocks','1yuvosd','19urhkoausf2d','2026-12-27',6,0.4019,'Nike should be paying this dude. Gotta appreciate the persistence.'),(4,'stocks','1yuvosd','19urfrlcgo5dv','2026-12-27',20,-0.3182,'Nike lost its blue chip status years ago'),(5,'stocks','1yuvosd','19urraag1qoub','2026-12-27',5,-0.296,'Bro stop trolling the community.  Show us some verified proof of your position.'),(6,'stocks','1yuvosd','19urgiy5wic01','2026-12-27',3,-0.2755,'I donâ€™t think your advice is great. It has a lot of risk. One thing is to base your decision on facts. What facts make you think Nike is going up. What facts make you think the others are going down. Your philosophy is following a tactical strategy that some people have followed doing it with three stocks is not something Iâ€™d recommend. Get into index funds.'),(7,'stocks','1yuvosd','19urfz330xwzn','2026-12-27',5,0.1779,'Apparel companies are subject to the whims of shifting trends. A few years ago, all my students were wearing Jordans and wanted the latest Nike products for Christmas. Now, only the hardcore shoe collectors care about Jordans and Nike. It won\'t be long until Nike is completely tied to a dated era and the kids are *embarrassed* to be caught with Nike products.'),(8,'stocks','1yuvosd','19urjjbs6gnk4','2026-12-27',2,-0.5719,'the part that\'d bug me is selling the two that worked to go all-in on the one down 40% just cause it was in the original basket. that\'s not really sticking with a thesis anymore, that\'s a whole new bet that Nike turns it around'),(9,'stocks','1yuvosd','19urg8pjpond0','2026-12-27',3,-0.4588,'I would sell everything and rotate into broad index funds '),(10,'stocks','1yuvosd','19urgwnsqmv5t','2026-12-27',3,-0.7964,'This is a dumb thesis. So you are saying stocks that are way down will outperform, and stocks up will go down?  Nike is down because it is a bad  company. Better strategy; wait for pullbacks in good companies. '),(11,'stocks','1yuvosd','19urhzgfvbg3k','2026-12-27',1,-0.4854,'Nikeâ€™s ceo fucked up. He stopped innovating and milked the retro collection. Pulled out most inventory from retailers stores to focus on their website. They were winning but they just stopped trying. Nike wonâ€™t ever get their market share back. '),(12,'stocks','1yuvosd','19urn952oxt1c','2026-12-27',1,-0.2641,'hmmmm ok you got a point on the blue chip label meaning less than people think. But trimming winners to feed the loser only works if you actually know why it\'s down, and tbh Nike\'s problem looks like customers drifting away, not just the market being impatient. I\'d be way more comfortable just rebalancing a bit and leaving it there.'),(13,'stocks','1yuvosd','19urwve2conk1','2026-12-27',1,-0.024,'> Of course thatâ€™s a completely useless idea if in fact Disney and Apple keep on outperforming Nike for years and years. \n\nare you approaching acceptance');
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -476,4 +476,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-28  5:41:49
+-- Dump completed on 2026-12-29  6:41:18
