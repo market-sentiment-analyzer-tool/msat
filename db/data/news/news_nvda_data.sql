@@ -37,6 +37,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 09d76395-a438-11f1-b26e-325f5f0cf259:1-59,
 0a5fe9df-4c2a-11f1-9fb3-e6013d40c5e9:1-58,
 0aa05697-d961-11f0-bfdf-7a873155c414:1-65,
+0b299d5f-035c-11f2-bd91-fee99b596058:1-45,
 0bf5faf5-67b1-11f1-82e1-0a728dbd0572:1-65,
 0da3cd2f-07c4-11f1-aee6-ee82c2f0579b:1-59,
 0eb27143-8193-11f1-86ec-ea0a9d083a16:1-55,
@@ -453,7 +454,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -462,7 +463,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
 
 LOCK TABLES `NEWS_NVDA_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'hagens berman sobol shapiro llp - (globe newswire)','...','2026-12-27',0.42552,'NVDA INVESTOR ALERT: NVIDIA Corporation Investors with Substantial Losses Encouraged to Contact ...','https://www.enidnews.com/region/nvda-investor-alert-nvidia-corporation-investors-with-substantial-losses-encouraged-to-contact/article_76a0ddfa-9d1d-5c41-a744-64ceadf8d0d8.html',20),(2,'dave kovaleski','No AI stocks have the competitive advantages that ASML has. \nBy Dave Kovaleski â€“ Dec 27, 2026 at 12:30PM EST\n10 stocks we like better than ASML â€º\nThere is one company within the AI universe that has a...','2026-12-27',0.19928,'Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip.','https://www.fool.com/investing/2026/12/27/not-nvidia-not-taiwan-semi-this-dutch-company-controls-the-machines-behind-every-ai-chip/',4),(3,'geoffrey seiler','While some investors are expecting a market crash, I would not bet on it.\nBy Geoffrey Seiler â€“ Dec 27, 2026 at 11:45AM EST\n10 stocks we like better than S&P 500 Index â€º\nWhile it looked touch-and-go th...','2026-12-27',-0.12236,'Will the Stock Market Crash in 2027? What History Says.','https://www.fool.com/investing/2026/12/27/will-the-stock-market-crash-in-2027-what-history-says/',4);
+INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'the arora report','This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i...','2026-12-28',0.4228,'Why New Export Controls Strengthen The Case For A Small, Long-Term China Allocation','https://www.benzinga.com/opinion/26/12/64464178/why-new-export-controls-strengthen-the-case-for-a-small-long-term-china-allocation',8),(2,'yr research','    Tara Moore/DigitalVision via Getty Images\n \nTara Moore/DigitalVision via Getty Images\nNvidia Corporation (NVDA) shares are down 40% from all-time highs, trading slightly above its level before the...','2026-12-28',0.28752,'Nvidia: The Importance Of Having An Edge In Investing (Rating Downgrade)','https://seekingalpha.com/article/4980638-nvidia-the-importance-of-having-an-edge-in-investing-rating-downgrade',8),(3,'yahoo finance video','...','2026-12-28',0.03096,'Anthropic, Nvidia soar â€” but OpenAI growth stalls and AI risk warnings mount','https://ca.finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html',20),(4,'tobi opeyemi amure','Please enable JS and disable any ad blocker...','2026-12-28',-0.25788,'Nvidiaâ€™s Jensen Huang backup plan has a $273 million problem','https://www.thestreet.com/investing/nvidias-jensen-huang-backup-plan-has-a-273-million-problem',4),(5,'defense world staff','...','2026-12-28',-0.16184,'GraniteShares 2x Long NVDA Daily ETF (NASDAQ:NVDL) Shares Gap Down â€“ Hereâ€™s What Happened','https://www.defenseworld.net/2026/12/28/graniteshares-2x-long-nvda-daily-etf-nasdaqnvdl-shares-gap-down-heres-what-happened.html',20);
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -476,4 +477,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-28  7:33:32
+-- Dump completed on 2026-12-29  7:47:49

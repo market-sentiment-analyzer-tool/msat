@@ -37,6 +37,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 09d76395-a438-11f1-b26e-325f5f0cf259:1-59,
 0a5fe9df-4c2a-11f1-9fb3-e6013d40c5e9:1-58,
 0aa05697-d961-11f0-bfdf-7a873155c414:1-65,
+0b299d5f-035c-11f2-bd91-fee99b596058:1-45,
 0bf5faf5-67b1-11f1-82e1-0a728dbd0572:1-65,
 0da3cd2f-07c4-11f1-aee6-ee82c2f0579b:1-59,
 0eb27143-8193-11f1-86ec-ea0a9d083a16:1-55,
@@ -453,7 +454,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -462,7 +463,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'lawrence nga','Buying Alphabet stock at todayâ€™s price seems like a great idea. Or is it?\nBy Lawrence Nga â€“ Dec 27, 2026 at 8:02AM EST\n10 stocks we like better than Alphabet â€º\nAlphabet (GOOGL +1.21%) (GOOG +1.30%) ha...','2026-12-27',0.87526,'Is It a Good Idea to Buy Alphabet Stock Before 2027? Yes and No.','https://www.fool.com/investing/2026/12/27/good-idea-buy-alphabet-stock-before-2027-yes-and-no/',4),(2,'keith speights','The S&P 500 is set for a ho-hum 2026. These three stocks could leave it in the dust next year.\nBy Keith Speights â€“ Dec 27, 2026 at 5:25AM EST\n10 stocks we like better than UnitedHealth Group â€º\nThe bar...','2026-12-27',0.1998,'Prediction: These 3 Stocks Will Beat the S&P 500 in 2027','https://www.fool.com/investing/2026/12/27/prediction-these-3-stocks-will-beat-the-sp-500-in-2027/',4),(3,'mark hake','Not too many people realize that bothÂ GoogleÂ (GOOG,Â GOOGL) andÂ FacebookÂ (FB) make some of the largest stock buyers in the market. They both have massive share repurchase programs that influence their ...','2026-12-27',0.84144,'Facebook and Google Love Stock Buybacks â€” DataDrivenInvestor','https://www.datadriveninvestor.com/articles/facebook-and-google-love-stock-buybacks',40),(4,'morningstar','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-26',0.1341,'It pays to book your spring-break flight now','https://www.bundle.app/en/finance/it-pays-to-book-your-spring-break-flight-now-9BA7F947-00FF-56B7-A228-BE597FEB0421',4);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'micah zimmerman','Pure-play quantum stocks can swing wildly, but I think $500 in Alphabet buys a stake in a leading quantum research effort backed by one of the most profitable businesses in tech.\nBy Micah Zimmerman â€“ ...','2026-12-28',0.86142,'The Best Quantum Computing Stock to Buy With $500 Right Now','https://www.fool.com/investing/2026/12/28/the-best-quantum-computing-stock-to-buy-with-500-right-now/',4),(2,'keithen drury','The AI trade will come back into style in 2027. \nBy Keithen Drury â€“ Dec 28, 2026 at 6:00AM EST\n10 stocks we like better than Apple â€º\nThe Magnificent Seven group of stocks has been a popular group to i...','2026-12-28',0.78788,'3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid)','https://www.fool.com/investing/2026/12/28/3-magnificent-seven-stocks-to-buy-before-2027-and-1-to-avoid/',4);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -476,4 +477,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-28  7:33:32
+-- Dump completed on 2026-12-29  7:47:49
