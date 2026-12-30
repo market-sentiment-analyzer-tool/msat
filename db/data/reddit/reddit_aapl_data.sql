@@ -37,6 +37,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 09d76395-a438-11f1-b26e-325f5f0cf259:1-59,
 0a5fe9df-4c2a-11f1-9fb3-e6013d40c5e9:1-58,
 0aa05697-d961-11f0-bfdf-7a873155c414:1-65,
+0b299d5f-035c-11f2-bd91-fee99b596058:1-45,
 0bf5faf5-67b1-11f1-82e1-0a728dbd0572:1-65,
 0da3cd2f-07c4-11f1-aee6-ee82c2f0579b:1-59,
 0eb27143-8193-11f1-86ec-ea0a9d083a16:1-55,
@@ -115,6 +116,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 366f641e-faa8-11f1-aaae-9aed894c00a0:1-55,
 36a4a873-49cd-11f1-a0da-26761bdc245f:1-55,
 379c3cdf-2fd6-11f1-8565-22bc7831ff10:1-65,
+37a503f1-0414-11f2-9c46-de28f918741a:1-169,
 3a581ed4-f9e5-11f1-80cf-eaa456ac3d38:1-44,
 3ab76f08-559a-11f1-ada9-c2cf0ca40106:1-60,
 3afa5389-d298-11f1-97c7-3a10c237d93b:1-53,
@@ -318,7 +320,6 @@ c0b97c20-151f-11f1-98b8-6692b1f263c7:1-66,
 c18fe19a-978e-11f1-8a24-ae491ea6b9d2:1-57,
 c3af7800-5989-11f1-b11d-a2471fd12bae:1-61,
 c3b87b52-1778-11f1-85a0-b6ae855d4b2c:1-62,
-c3c4b3ae-0352-11f2-8cf5-2612ae680553:1-27,
 c418b3d7-914a-11f1-ad3b-06a3680cf3f9:1-54,
 c431a193-2f0e-11f1-adc6-06212b971ab9:1-64,
 c59f6303-b3a4-11f0-bc3d-3a2225d2e71c:1-64,
@@ -454,7 +455,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=9 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -463,6 +464,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
 
 LOCK TABLES `REDDIT_AAPL_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` DISABLE KEYS */;
+INSERT INTO `REDDIT_AAPL_DATA` VALUES (1,'AAPL','1ywrnp6','19uvjeo6xudkz','2026-12-29',2,0,'Get this AI slop out of here. '),(2,'ValueInvesting','1ywqyj8','19uvdfgttxcat','2026-12-29',6,-0.5267,'IMO Apple underinvesting in AI will hurt them in the long run. '),(3,'ValueInvesting','1ywqyj8','19uvfp0kqtcas','2026-12-29',3,0.3182,'Apple is a hardware company, and not a software company. I mean, Siri is shit, and I can run gpt or Claude already on my phone.Â \n\nPeople chose Apple products for the integration and hardware, not for the AI.Â \n\nSo it depends on if android can integrate AI into the phone as to make it so completing as people want to switch? And if that happens, they can always help openAI or Claude integrate into their products better. Â '),(4,'ValueInvesting','1ywqyj8','19uvizvwjsbr9','2026-12-29',1,0.2516,'The raise of hardware price is actually good for Apple\n\nThose Chinese phone make will face much bigger pricing pressure because their margin is low to begin with, they will have to raise price more agreeive and made it less worth to switch or make some people switching back to Apple '),(5,'ValueInvesting','1ywqyj8','19uvmg36zlfnl','2026-12-30',1,-0.5267,'The first one is what I\'d actually watch closely. Memory makers are shifting so much wafer capacity toward high-margin HBM and enterprise SSDs for AI data centers that mobile DRAM and NAND are getting squeezed too. Apple usually has the scale to lean hard on suppliers over pricing, so seeing them explicitly flag worsening memory costs in the 10-K says a lot about how tight supply is right now.'),(6,'ValueInvesting','1ywqyj8','19uvvx71n0ps4','2026-12-30',1,0.2406,'Are you often look at the length of the risk section or other sections? Have you notice any interesting results regarding changes in lengths of some sections? '),(7,'ValueInvesting','1ywqyj8','19uvgi81bdoqo','2026-12-29',1,0.2297,'Comparing this year\'s company financial documents with last year\'s is such a smart way to see what\'s changing. To see whether higher chip and memory costs are really hurting Apple, I\'d watch gross margin over the next few quarters, which is the share of each sale Apple keeps after paying to make the product. If it stays steady, Apple is passing those costs on to customers, but if it keeps falling, Apple is eating them, which usually means less profit for shareholders.'),(8,'ValueInvesting','1ywqyj8','19uvl9vmw19c3','2026-12-29',0,-0.7269,'The 23% longer risk section does not change my valuation by itself. What would is your point 2, relying on a small number of outside cloud providers while chip and memory costs rise. I read that as margin pressure arriving from two directions at once, and I would watch gross margin before I touched the multiple.');
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -476,4 +478,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-29  6:41:18
+-- Dump completed on 2026-12-30  5:47:58
