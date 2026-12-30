@@ -188,6 +188,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 64eb1790-0c7a-11f1-ae37-cef80a0c0938:1-63,
 65b324fa-1a9e-11f1-935d-1a82e74799c0:1-58,
 672017ad-2a56-11f1-91bb-7609b1e75cb0:1-63,
+6767d7ac-0422-11f2-8f6e-56692a67b5fd:1-56,
 67cac193-fd08-11f1-8b1d-da438c54f99e:1-53,
 67ee559b-46a9-11f1-a322-eaa6ea373a64:1-57,
 68b656f6-57f8-11f1-a63c-aa289e2b73e7:1-56,
@@ -454,7 +455,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -463,7 +464,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
 
 LOCK TABLES `NEWS_MSFT_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'the arora report','This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i...','2026-12-28',0.4228,'Why New Export Controls Strengthen The Case For A Small, Long-Term China Allocation','https://www.benzinga.com/opinion/26/12/64464178/why-new-export-controls-strengthen-the-case-for-a-small-long-term-china-allocation',8),(2,'andrew hecht','...','2026-12-28',-0.3372,'Using MSFU During Price Weakness In 2027','https://seekingalpha.com/article/4980648-using-msfu-during-price-weakness-in-2027',4),(3,'yahoo finance video','...','2026-12-28',0.03096,'Anthropic, Nvidia soar â€” but OpenAI growth stalls and AI risk warnings mount','https://ca.finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html',2),(4,'dave kovaleski','The seven megacaps have not been so magnificent lately, but these two should outperform in 2027. \nBy Dave Kovaleski â€“ Dec 28, 2026 at 12:15PM EST\n10 stocks we like better than Amazon â€º\nBack in 2023 wh...','2026-12-28',0.85002,'2 \"Magnificent Seven\" Stocks to Buy Hand Over Fist in 2027','https://www.fool.com/investing/2026/12/28/2-magnificent-seven-stocks-to-buy-hand-over-fist-in-2027/',4),(5,'reuters','...','2026-12-28',-0.60632,'Trump hit Cuba and Wall Street got jittery â€” but some strategists are telling clients to ignore the strikes. Would you ride it out?','https://moneywise.com/news/top-stories/trump-cuba-strikes-stocks-market-impact',2);
+INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'michael walen','...','2026-12-29',0.28896,'Direxion Daily MSFT Bull 2X ETF (NASDAQ:MSFU) Shareholders Set to Receive $0.12 Quarterly Dividend','https://www.themarketsdaily.com/2026/12/29/direxion-daily-msft-bull-2x-etf-nasdaqmsfu-shareholders-set-to-receive-0-12-quarterly-dividend.html',20),(2,'abmn staff','...','2026-12-29',0.40848,'Direxion Daily MSFT Bull 2X ETF (NASDAQ:MSFU) Shares Will Pay Quarterly Dividend of $0.12','https://www.americanbankingnews.com/2026/12/29/direxion-daily-msft-bull-2x-etf-nasdaqmsfu-shares-will-pay-quarterly-dividend-of-0-12.html',20),(3,'bram berkowitz','The artificial intelligence-driven \"Magnificent Seven\" struggled in the final few months of 2026.\nBy Bram Berkowitz â€“ Dec 29, 2026 at 10:05AM EST\n10 stocks we like better than Microsoft â€º\nFew investor...','2026-12-29',0.6794,'Prediction: This Will Be the Best-Performing \"Magnificent Seven\" Stock in 2027','https://www.fool.com/investing/2026/12/29/prediction-this-will-be-the-best-performing-magnificent-seven-stock-in-2027/',4),(4,'ainvest','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-29',-0.12046,'Stock Market Today: Rising Global Bond Yields Put Santa Claus Rally at Risk as Tech Stocks Face Renewed Pressure','https://www.bundle.app/en/finance/stock-market-today-rising-global-bond-yields-put-santa-claus-rally-at-risk-as-tech-stocks-face-renewed-pressure-54D9DB8B-C323-5DEC-B7AF-790564FD6AC3',4),(5,'tristan rich','...','2026-12-29',0,'Direxion Daily MSFT Bull 2X ETF (NASDAQ:MSFU) Stock Sees Heavy Call Option Buying','https://www.themarketsdaily.com/2026/12/29/direxion-daily-msft-bull-2x-etf-nasdaqmsfu-stock-sees-heavy-call-option-buying.html',20),(6,'laura rodini','Please enable JS and disable any ad blocker...','2026-12-29',-0.25788,'Investor names Palantir his top AI stock, but issues a warning','https://www.thestreet.com/investing/investor-names-palantir-his-top-ai-stock-but-issues-a-warning',4),(7,'wall street breakfast','...','2026-12-29',0.02064,'The Best (And Worst) Investments Of 2026','https://seekingalpha.com/article/4980806-the-best-and-worst-investments-of-2026',4);
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -477,4 +478,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-29  7:47:49
+-- Dump completed on 2026-12-30  7:27:41

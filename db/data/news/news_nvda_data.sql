@@ -188,6 +188,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 64eb1790-0c7a-11f1-ae37-cef80a0c0938:1-63,
 65b324fa-1a9e-11f1-935d-1a82e74799c0:1-58,
 672017ad-2a56-11f1-91bb-7609b1e75cb0:1-63,
+6767d7ac-0422-11f2-8f6e-56692a67b5fd:1-56,
 67cac193-fd08-11f1-8b1d-da438c54f99e:1-53,
 67ee559b-46a9-11f1-a322-eaa6ea373a64:1-57,
 68b656f6-57f8-11f1-a63c-aa289e2b73e7:1-56,
@@ -454,7 +455,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -463,7 +464,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
 
 LOCK TABLES `NEWS_NVDA_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'the arora report','This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i...','2026-12-28',0.4228,'Why New Export Controls Strengthen The Case For A Small, Long-Term China Allocation','https://www.benzinga.com/opinion/26/12/64464178/why-new-export-controls-strengthen-the-case-for-a-small-long-term-china-allocation',8),(2,'yr research','    Tara Moore/DigitalVision via Getty Images\n \nTara Moore/DigitalVision via Getty Images\nNvidia Corporation (NVDA) shares are down 40% from all-time highs, trading slightly above its level before the...','2026-12-28',0.28752,'Nvidia: The Importance Of Having An Edge In Investing (Rating Downgrade)','https://seekingalpha.com/article/4980638-nvidia-the-importance-of-having-an-edge-in-investing-rating-downgrade',8),(3,'yahoo finance video','...','2026-12-28',0.03096,'Anthropic, Nvidia soar â€” but OpenAI growth stalls and AI risk warnings mount','https://ca.finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html',20),(4,'tobi opeyemi amure','Please enable JS and disable any ad blocker...','2026-12-28',-0.25788,'Nvidiaâ€™s Jensen Huang backup plan has a $273 million problem','https://www.thestreet.com/investing/nvidias-jensen-huang-backup-plan-has-a-273-million-problem',4),(5,'defense world staff','...','2026-12-28',-0.16184,'GraniteShares 2x Long NVDA Daily ETF (NASDAQ:NVDL) Shares Gap Down â€“ Hereâ€™s What Happened','https://www.defenseworld.net/2026/12/28/graniteshares-2x-long-nvda-daily-etf-nasdaqnvdl-shares-gap-down-heres-what-happened.html',20);
+INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'david dierking','The next phase of the AI revolution could create a new set of semiconductor winners in 2027.\nBy David Dierking â€“ Dec 29, 2026 at 2:00PM EST\n10 stocks we like better than VanEck ETF Trust - VanEck Semi...','2026-12-29',0.70942,'The 5 Best Semiconductor ETFs for 2027','https://www.fool.com/investing/2026/12/29/5-best-semiconductor-etfs-for-2027/',4),(2,'danny vena','The chipmaker has fallen on hard times, but things might be looking up.\nBy Danny Vena, CPA â€“ Dec 29, 2026 at 1:36PM EST\n10 stocks we like better than Nvidia â€º\nThis year has been a challenging one for ...','2026-12-29',0.64574,'SpaceX CEO Elon Musk Just Delivered Fantastic News for Nvidia Shareholders for 2027','https://www.fool.com/investing/2026/12/29/spacex-ceo-elon-musk-just-delivered-fantastic-news-for-nvidia-shareholders/',40),(3,'jared blikre','...','2026-12-29',0.14232,'Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026','https://ca.finance.yahoo.com/news/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html',20),(4,'nicole kennedy','...','2026-12-29',-0.36704,'GraniteShares 2x Long NVDA Daily ETF (NASDAQ:NVDL) Stock Falls 3.4% â€“ Time to Sell?','https://www.watchlistnews.com/graniteshares-2x-long-nvda-daily-etf-nasdaqnvdl-stock-falls-3-4-time-to-sell/11352831.html',20),(5,'benzinga insights','This website is using a security service to protect itself from online attacks. The action you just performed triggered the security solution. There are several actions that could trigger this block i...','2026-12-29',0.52056,'Rep. Lucy McBath Adds To Apple Position Again, Buying Up To $50,000','https://www.benzinga.com/news/politics/26/12/64482499/rep-lucy-mcbath-adds-to-apple-position-again-buying-up-to-50000',8),(6,'markets desk','IonQâ€™s planned S&P MidCap 400 entry lifts a stock trading at 37.3 times sales, while Xeroxâ€™s losses complicate enthusiasm for traditional data storage.\nIonQ shares rose 10.99% as the company prepared ...','2026-12-29',0.75658,'IonQâ€™s Index Entry Lifts Shares at a Rich Sales Valuation','https://equity-insider.com/ionq-index-entry-lifts-shares-rich-sales-valuation/',4);
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -477,4 +478,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-29  7:47:49
+-- Dump completed on 2026-12-30  7:27:41

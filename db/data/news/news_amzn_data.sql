@@ -188,6 +188,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 64eb1790-0c7a-11f1-ae37-cef80a0c0938:1-63,
 65b324fa-1a9e-11f1-935d-1a82e74799c0:1-58,
 672017ad-2a56-11f1-91bb-7609b1e75cb0:1-63,
+6767d7ac-0422-11f2-8f6e-56692a67b5fd:1-56,
 67cac193-fd08-11f1-8b1d-da438c54f99e:1-53,
 67ee559b-46a9-11f1-a322-eaa6ea373a64:1-57,
 68b656f6-57f8-11f1-a63c-aa289e2b73e7:1-56,
@@ -454,7 +455,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -463,7 +464,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
 
 LOCK TABLES `NEWS_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'rich smith','Amazon has launched 18 rockets to orbit carrying Leo satellites. 18 down, 285 to go. \nBy Rich Smith â€“ Dec 28, 2026 at 1:45PM EST\n10 stocks we like better than Amazon â€º\nSpace Exploration Technologies o...','2026-12-28',0.34166,'Amazon Has 285 Ways to Get to Orbit','https://www.fool.com/investing/2026/12/28/amazon-has-285-ways-to-get-to-orbit/',40),(2,'dave kovaleski','The seven megacaps have not been so magnificent lately, but these two should outperform in 2027. \nBy Dave Kovaleski â€“ Dec 28, 2026 at 12:15PM EST\n10 stocks we like better than Amazon â€º\nBack in 2023 wh...','2026-12-28',0.85002,'2 \"Magnificent Seven\" Stocks to Buy Hand Over Fist in 2027','https://www.fool.com/investing/2026/12/28/2-magnificent-seven-stocks-to-buy-hand-over-fist-in-2027/',4),(3,'rani molla','...','2026-12-28',0.08216,'Amazon AI health assistant flaw could have exposed patient data, FT reports','https://ca.finance.yahoo.com/news/amazon-ai-health-assistant-flaw-could-have-exposed-patient-data-ft-reports-160309821.html',20),(4,'ben gran','Investing in the S&P 500 index with VOO can be one of the best ways to buy stocks. But beware of the risks and know your time horizon.\nBy Ben Gran â€“ Dec 28, 2026 at 8:43AM EST\n10 stocks we like better...','2026-12-28',0.19994,'Thinking of Buying VOO in 2027? Here Are 5 Questions to Ask First.','https://www.fool.com/investing/2026/12/28/thinking-of-buying-voo-in-2027-here-are-5-questions-to-ask-first/',4),(5,'rani molla','...','2026-12-28',0.40848,'Musk says newly claimed Trump Accounts will get free SpaceX stock soon','https://finance.yahoo.com/technology/article/musk-says-millions-of-newly-claimed-trump-accounts-will-get-free-spacex-stock-as-soon-as-possible-133437178.html',20);
+INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'marketbeat','...','2026-12-29',0.16184,'Top Retail Stocks To Watch Today - December 29th','https://www.marketbeat.com/instant-alerts/list-top-retail-stocks-to-watch-today-december-29th-2026-12-29/',2),(2,'brian sozzi','...','2026-12-29',0,'The AI trade has swallowed the stock market. Investors are barely noticing â€” yet.','https://ca.finance.yahoo.com/news/the-ai-trade-has-swallowed-the-stock-market-investors-are-barely-noticing--yet-190000167.html',2),(3,'tristan rich','...','2026-12-29',0.45752,'Direxion Daily AMZN Bull 2X ETF (NASDAQ:AMZU) Increases Dividend to $0.25 Per Share','https://www.themarketsdaily.com/2026/12/29/direxion-daily-amzn-bull-2x-etf-nasdaqamzu-increases-dividend-to-0-25-per-share.html',20),(4,'abmn staff','...','2026-12-29',-0.1024,'Direxion Daily AMZN Bear 1X ETF (NASDAQ:AMZD) Stock Short Interest Report for December','https://www.americanbankingnews.com/2026/12/29/direxion-daily-amzn-bear-1x-etf-nasdaqamzd-stock-short-interest-report-for-december.html',20),(5,'keithen drury','Nvidia, Amazon, and Anthropic all are interconnected. \nBy Keithen Drury â€“ Dec 29, 2026 at 9:00AM EST\n10 stocks we like better than Nvidia â€º\n2027 is nearly here, and investors need to have a game plan ...','2026-12-29',0.86156,'The Best Stocks to Buy With $10,000 for 2027','https://www.fool.com/investing/2026/12/29/the-best-stocks-to-buy-with-usd10-000-for-2027/',4),(6,'rani molla','...','2026-12-29',0,'4 million newly claimed Trump Accounts will receive SpaceX stock tomorrow','https://finance.yahoo.com/technology/article/treasury-secretary-4-million-newly-claimed-trump-accounts-will-receive-spacex-stock-wednesday-123936788.html',20),(7,'laura rodini','Please enable JS and disable any ad blocker...','2026-12-29',-0.25788,'Investor names Palantir his top AI stock, but issues a warning','https://www.thestreet.com/investing/investor-names-palantir-his-top-ai-stock-but-issues-a-warning',4);
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -477,4 +478,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-29  7:47:49
+-- Dump completed on 2026-12-30  7:27:40

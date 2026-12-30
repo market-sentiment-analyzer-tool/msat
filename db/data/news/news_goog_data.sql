@@ -188,6 +188,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 64eb1790-0c7a-11f1-ae37-cef80a0c0938:1-63,
 65b324fa-1a9e-11f1-935d-1a82e74799c0:1-58,
 672017ad-2a56-11f1-91bb-7609b1e75cb0:1-63,
+6767d7ac-0422-11f2-8f6e-56692a67b5fd:1-56,
 67cac193-fd08-11f1-8b1d-da438c54f99e:1-53,
 67ee559b-46a9-11f1-a322-eaa6ea373a64:1-57,
 68b656f6-57f8-11f1-a63c-aa289e2b73e7:1-56,
@@ -454,7 +455,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -463,7 +464,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'micah zimmerman','Pure-play quantum stocks can swing wildly, but I think $500 in Alphabet buys a stake in a leading quantum research effort backed by one of the most profitable businesses in tech.\nBy Micah Zimmerman â€“ ...','2026-12-28',0.86142,'The Best Quantum Computing Stock to Buy With $500 Right Now','https://www.fool.com/investing/2026/12/28/the-best-quantum-computing-stock-to-buy-with-500-right-now/',4),(2,'keithen drury','The AI trade will come back into style in 2027. \nBy Keithen Drury â€“ Dec 28, 2026 at 6:00AM EST\n10 stocks we like better than Apple â€º\nThe Magnificent Seven group of stocks has been a popular group to i...','2026-12-28',0.78788,'3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid)','https://www.fool.com/investing/2026/12/28/3-magnificent-seven-stocks-to-buy-before-2027-and-1-to-avoid/',4);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'patrick sanders','One of these stocks trades at nearly twice the earnings multiple of the other, even though its revenue is growing far more slowly.\nBy Patrick Sanders â€“ Dec 29, 2026 at 12:30PM EST\n10 stocks we like be...','2026-12-29',0.80042,'Alphabet vs. Apple: Which AI Stock Is the Better Buy for 2027 and Beyond?','https://www.fool.com/investing/2026/12/29/alphabet-vs-apple-which-ai-stock-is-the-better-buy-for-2027-and-beyond/',4),(2,'adam spatacco','Quantum computing could become the next megatrend in AI, but investors should be careful about how they choose to gain exposure to the opportunity.\nBy Adam Spatacco â€“ Dec 29, 2026 at 8:00AM EST\n10 sto...','2026-12-29',0.30224,'1 Quantum Computing Stock to Buy in 2027, and 1 to Sell','https://www.fool.com/investing/2026/12/29/1-quantum-computing-stock-to-buy-in-2027-and-1-to-sell/',4),(3,'abmn staff','...','2026-12-29',0.2368,'Alphabet (NASDAQ:GOOG) Shares Cross Below Fifty Day Moving Average â€“ Hereâ€™s What Happened','https://www.americanbankingnews.com/2026/12/29/alphabet-nasdaqgoog-shares-cross-below-fifty-day-moving-average-heres-what-happened.html',2),(4,'lee bailey','Amazonâ€™s homegrown processors could help it earn more from AI workloads that donâ€™t require GPUs.\nBy Lee Bailey â€“ Dec 28, 2026 at 7:01PM EST\n10 stocks we like better than Amazon â€º\nMost of the buzz arou...','2026-12-29',0.5214,'Forget GPUs for a Moment. Amazon Has Another Way to Profit From the AI Boom.','https://www.fool.com/investing/2026/12/28/forget-gpus-for-a-moment-amazon-has-another-way-to-profit-from-the-ai-boom/',4),(5,'micah zimmerman','Pure-play quantum stocks can swing wildly, but I think $500 in Alphabet buys a stake in a leading quantum research effort backed by one of the most profitable businesses in tech.\nBy Micah Zimmerman â€“ ...','2026-12-28',0.86142,'The Best Quantum Computing Stock to Buy With $500 Right Now','https://www.fool.com/investing/2026/12/28/the-best-quantum-computing-stock-to-buy-with-500-right-now/',4),(6,'keithen drury','The AI trade will come back into style in 2027. \nBy Keithen Drury â€“ Dec 28, 2026 at 6:00AM EST\n10 stocks we like better than Apple â€º\nThe Magnificent Seven group of stocks has been a popular group to i...','2026-12-28',0.78788,'3 Magnificent Seven Stocks to Buy Before 2027 (And 1 to Avoid)','https://www.fool.com/investing/2026/12/28/3-magnificent-seven-stocks-to-buy-before-2027-and-1-to-avoid/',4);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -477,4 +478,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-29  7:47:49
+-- Dump completed on 2026-12-30  7:27:41
