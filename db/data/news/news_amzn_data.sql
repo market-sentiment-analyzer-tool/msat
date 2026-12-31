@@ -52,6 +52,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 1339cb9c-9918-11f1-9fe8-728839851b48:1-62,
 134f9f2f-bb02-11f1-9ede-d22304aa37ad:1-50,
 1479504d-04a1-11f1-bffc-2ac52c41f950:1-62,
+150ef61f-04ec-11f2-84cf-52ddfcbccb9e:1-54,
 16898804-a81f-11f1-99a7-029547650963:1-49,
 176bed3d-cdda-11f1-9b27-321341f5fcde:1-61,
 176f76e9-bc49-11f0-b398-3ac28be51465:1-71,
@@ -455,7 +456,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -464,7 +465,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
 
 LOCK TABLES `NEWS_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'marketbeat','...','2026-12-29',0.16184,'Top Retail Stocks To Watch Today - December 29th','https://www.marketbeat.com/instant-alerts/list-top-retail-stocks-to-watch-today-december-29th-2026-12-29/',2),(2,'brian sozzi','...','2026-12-29',0,'The AI trade has swallowed the stock market. Investors are barely noticing â€” yet.','https://ca.finance.yahoo.com/news/the-ai-trade-has-swallowed-the-stock-market-investors-are-barely-noticing--yet-190000167.html',2),(3,'tristan rich','...','2026-12-29',0.45752,'Direxion Daily AMZN Bull 2X ETF (NASDAQ:AMZU) Increases Dividend to $0.25 Per Share','https://www.themarketsdaily.com/2026/12/29/direxion-daily-amzn-bull-2x-etf-nasdaqamzu-increases-dividend-to-0-25-per-share.html',20),(4,'abmn staff','...','2026-12-29',-0.1024,'Direxion Daily AMZN Bear 1X ETF (NASDAQ:AMZD) Stock Short Interest Report for December','https://www.americanbankingnews.com/2026/12/29/direxion-daily-amzn-bear-1x-etf-nasdaqamzd-stock-short-interest-report-for-december.html',20),(5,'keithen drury','Nvidia, Amazon, and Anthropic all are interconnected. \nBy Keithen Drury â€“ Dec 29, 2026 at 9:00AM EST\n10 stocks we like better than Nvidia â€º\n2027 is nearly here, and investors need to have a game plan ...','2026-12-29',0.86156,'The Best Stocks to Buy With $10,000 for 2027','https://www.fool.com/investing/2026/12/29/the-best-stocks-to-buy-with-usd10-000-for-2027/',4),(6,'rani molla','...','2026-12-29',0,'4 million newly claimed Trump Accounts will receive SpaceX stock tomorrow','https://finance.yahoo.com/technology/article/treasury-secretary-4-million-newly-claimed-trump-accounts-will-receive-spacex-stock-wednesday-123936788.html',20),(7,'laura rodini','Please enable JS and disable any ad blocker...','2026-12-29',-0.25788,'Investor names Palantir his top AI stock, but issues a warning','https://www.thestreet.com/investing/investor-names-palantir-his-top-ai-stock-but-issues-a-warning',4);
+INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'neil patel','One of this yearâ€™s megacap winners appears to have a more repeatable source of growth than the other.\nBy Neil Patel â€“ Dec 30, 2026 at 11:00AM EST\n10 stocks we like better than Apple â€º\nWith 2026 almost...','2026-12-30',0.30202,'Apple and Amazon Went From Worst to First in the \"Magnificent Seven\"','https://www.fool.com/investing/2026/12/30/apple-and-amazon-went-from-worst-to-first-in-the-magnificent-seven/',40),(2,'the asian investor','    MF3d/iStock via Getty Images\n \nMF3d/iStock via Getty Images\nAmazon (AMZN) is a leading hyperscaler set to spend $220 billion on a full-year basis in 2026 and even more in 2027, as AI infrastructur...','2026-12-30',0.55306,'Amazon: Low Execution Risk In 2027 As Free Cash Flow Could Improve','https://seekingalpha.com/article/4981082-amazon-low-execution-risk-in-2027',8),(3,'neil patel','Buybacks can lift per-share profits, but a premium valuation takes some of the punch out of them.\nBy Neil Patel â€“ Dec 30, 2026 at 9:15AM EST\n10 stocks we like better than Apple â€º\nWhile other tech gian...','2026-12-30',0.19986,'Apple Handed Shareholders $102.1 Billion in Fiscal 2026','https://www.fool.com/investing/2026/12/30/apple-handed-shareholders-usd102-1-billion-in-fiscal-2026/',4),(4,'james brumley','CEO Andy Jassy has been dropping unofficial hints about its reach into the artificial intelligence business. And as it turns out, it isnâ€™t all that deep.\nBy James Brumley â€“ Dec 30, 2026 at 7:20AM EST\n...','2026-12-30',0.34192,'Think Amazon Is an AI Company? Not So Fast.','https://www.fool.com/investing/2026/12/30/think-amazon-is-an-ai-company-not-so-fast/',40),(5,'alvin lang','Price Prediction\nAmazon (AMZN) is trading at $274.43, just above its pivot point and below immediate resistance at $275.47. The broader setup is still constructive on trend, but short-term derivatives...','2026-12-30',0.03672,'Amazon (AMZN) Stock Price Prediction: $274.43 tests resistance as bullish moving averages meet aggressive selling pressure','https://blockchain.news/news/20261230-price-prediction-amzn-27443-tests-resistance-as-bullish-moving',40),(6,'neil patel','Electricity might be turning into the scarcest resource in the race to build AI data centers.\nBy Neil Patel â€“ Dec 30, 2026 at 3:13AM EST\n10 stocks we like better than Amazon â€º\nThe artificial intellige...','2026-12-30',0.64572,'Amazon Just Signed Up for 20 Years of Nuclear Power','https://www.fool.com/investing/2026/12/30/amazon-just-signed-up-for-20-years-of-nuclear-power/',40);
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -478,4 +479,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-30  7:27:40
+-- Dump completed on 2026-12-31  7:31:39

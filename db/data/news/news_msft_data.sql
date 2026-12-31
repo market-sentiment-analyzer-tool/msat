@@ -52,6 +52,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 1339cb9c-9918-11f1-9fe8-728839851b48:1-62,
 134f9f2f-bb02-11f1-9ede-d22304aa37ad:1-50,
 1479504d-04a1-11f1-bffc-2ac52c41f950:1-62,
+150ef61f-04ec-11f2-84cf-52ddfcbccb9e:1-54,
 16898804-a81f-11f1-99a7-029547650963:1-49,
 176bed3d-cdda-11f1-9b27-321341f5fcde:1-61,
 176f76e9-bc49-11f0-b398-3ac28be51465:1-71,
@@ -455,7 +456,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=8 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -464,7 +465,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
 
 LOCK TABLES `NEWS_MSFT_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'michael walen','...','2026-12-29',0.28896,'Direxion Daily MSFT Bull 2X ETF (NASDAQ:MSFU) Shareholders Set to Receive $0.12 Quarterly Dividend','https://www.themarketsdaily.com/2026/12/29/direxion-daily-msft-bull-2x-etf-nasdaqmsfu-shareholders-set-to-receive-0-12-quarterly-dividend.html',20),(2,'abmn staff','...','2026-12-29',0.40848,'Direxion Daily MSFT Bull 2X ETF (NASDAQ:MSFU) Shares Will Pay Quarterly Dividend of $0.12','https://www.americanbankingnews.com/2026/12/29/direxion-daily-msft-bull-2x-etf-nasdaqmsfu-shares-will-pay-quarterly-dividend-of-0-12.html',20),(3,'bram berkowitz','The artificial intelligence-driven \"Magnificent Seven\" struggled in the final few months of 2026.\nBy Bram Berkowitz â€“ Dec 29, 2026 at 10:05AM EST\n10 stocks we like better than Microsoft â€º\nFew investor...','2026-12-29',0.6794,'Prediction: This Will Be the Best-Performing \"Magnificent Seven\" Stock in 2027','https://www.fool.com/investing/2026/12/29/prediction-this-will-be-the-best-performing-magnificent-seven-stock-in-2027/',4),(4,'ainvest','Looking for a smarter, easier and faster experience?\nBundle Teknoloji A.Åž. Kandilli mah. Rasathane cad. Kandilli Rasathanesi Afet HazÄ±rlÄ±k BinasÄ± no:104/12 Ä°Ã§ kapÄ± no: 22 ÃœskÃ¼dar Ä°stanbul\nBack\n\n\nFinan...','2026-12-29',-0.12046,'Stock Market Today: Rising Global Bond Yields Put Santa Claus Rally at Risk as Tech Stocks Face Renewed Pressure','https://www.bundle.app/en/finance/stock-market-today-rising-global-bond-yields-put-santa-claus-rally-at-risk-as-tech-stocks-face-renewed-pressure-54D9DB8B-C323-5DEC-B7AF-790564FD6AC3',4),(5,'tristan rich','...','2026-12-29',0,'Direxion Daily MSFT Bull 2X ETF (NASDAQ:MSFU) Stock Sees Heavy Call Option Buying','https://www.themarketsdaily.com/2026/12/29/direxion-daily-msft-bull-2x-etf-nasdaqmsfu-stock-sees-heavy-call-option-buying.html',20),(6,'laura rodini','Please enable JS and disable any ad blocker...','2026-12-29',-0.25788,'Investor names Palantir his top AI stock, but issues a warning','https://www.thestreet.com/investing/investor-names-palantir-his-top-ai-stock-but-issues-a-warning',4),(7,'wall street breakfast','...','2026-12-29',0.02064,'The Best (And Worst) Investments Of 2026','https://seekingalpha.com/article/4980806-the-best-and-worst-investments-of-2026',4);
+INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'paige oamek','...','2026-12-30',-0.3372,'AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher','https://ca.finance.yahoo.com/news/ai-threats-send-crowdstrike-okta-and-other-cybersecurity-stocks-higher-191155957.html',2),(2,'opeyemi babalola','Please enable JS and disable any ad blocker...','2026-12-30',-0.20836,'CrowdStrike sent an early warning before four state emergencies','https://www.thestreet.com/investing/crowdstrike-warning-wyoming-cyberattack-machine-keys',4),(3,'defense world staff','...','2026-12-30',0,'Direxion Daily MSFT Bull 2X ETF (MSFU) To Go Ex-Dividend on December 29th','https://www.defenseworld.net/2026/12/30/direxion-daily-msft-bull-2x-etf-msfu-to-go-ex-dividend-on-december-29th.html',20),(4,'defense world staff','...','2026-12-30',0,'Direxion Daily MSFT Bear 1X ETF (MSFD) To Go Ex-Dividend on December 29th','https://www.defenseworld.net/2026/12/30/direxion-daily-msft-bear-1x-etf-msfd-to-go-ex-dividend-on-december-29th.html',20),(5,'abmn staff','...','2026-12-30',0,'Head-To-Head Comparison: Microsoft (MSFT) versus Its Competitors','https://www.americanbankingnews.com/2026/12/30/head-to-head-comparison-microsoft-msft-versus-its-competitors.html',20);
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -478,4 +479,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-30  7:27:41
+-- Dump completed on 2026-12-31  7:31:39
