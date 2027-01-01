@@ -122,6 +122,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 3afa5389-d298-11f1-97c7-3a10c237d93b:1-53,
 3b41130b-21b1-11f1-bda9-324ebe87096c:1-62,
 3b9256c4-27fb-11f1-8f92-ca6453a1a84f:1-51,
+3b988653-05b7-11f2-8ff2-fead73cd9893:1-45,
 3c29fdda-fb2c-11f0-98e8-f642e5aa07e6:1-68,
 3c467b2d-7b50-11f1-95a7-9e03efdf431c:1-57,
 3c4f8e9d-f73e-11f0-90fd-be0176a293a4:1-64,
@@ -456,7 +457,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -465,7 +466,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
 
 LOCK TABLES `NEWS_MSFT_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'paige oamek','...','2026-12-30',-0.3372,'AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher','https://ca.finance.yahoo.com/news/ai-threats-send-crowdstrike-okta-and-other-cybersecurity-stocks-higher-191155957.html',2),(2,'opeyemi babalola','Please enable JS and disable any ad blocker...','2026-12-30',-0.20836,'CrowdStrike sent an early warning before four state emergencies','https://www.thestreet.com/investing/crowdstrike-warning-wyoming-cyberattack-machine-keys',4),(3,'defense world staff','...','2026-12-30',0,'Direxion Daily MSFT Bull 2X ETF (MSFU) To Go Ex-Dividend on December 29th','https://www.defenseworld.net/2026/12/30/direxion-daily-msft-bull-2x-etf-msfu-to-go-ex-dividend-on-december-29th.html',20),(4,'defense world staff','...','2026-12-30',0,'Direxion Daily MSFT Bear 1X ETF (MSFD) To Go Ex-Dividend on December 29th','https://www.defenseworld.net/2026/12/30/direxion-daily-msft-bear-1x-etf-msfd-to-go-ex-dividend-on-december-29th.html',20),(5,'abmn staff','...','2026-12-30',0,'Head-To-Head Comparison: Microsoft (MSFT) versus Its Competitors','https://www.americanbankingnews.com/2026/12/30/head-to-head-comparison-microsoft-msft-versus-its-competitors.html',20);
+INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'reuters','...','2026-12-31',-0.49992,'S&P 500 set for weakest year since 2022 as some tech stocks slide, Fed hikes rates. Check your portfolio before the new year','https://moneywise.com/investing/stocks/sp-500-weakest-year-2022-nvda-stock-fed-rate-hikes',2),(2,'brendan coffey','Datadog grew revenue about 33% in the 12 months ended Sept. 30, while Synopsys generated about $3 billion in free cash flow in its latest fiscal year.\nBy Brendan Coffey â€“ Updated Dec 31, 2026 at 12:25...','2026-12-31',0.84996,'Datadog vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/31/datadog-vs-synopsys-which-tech-stock-is-a-better-buy-for-2027/',4);
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -479,4 +480,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-31  7:31:39
+-- Dump completed on 2027-01-01  7:45:39

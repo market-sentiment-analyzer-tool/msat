@@ -122,6 +122,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 3afa5389-d298-11f1-97c7-3a10c237d93b:1-53,
 3b41130b-21b1-11f1-bda9-324ebe87096c:1-62,
 3b9256c4-27fb-11f1-8f92-ca6453a1a84f:1-51,
+3b988653-05b7-11f2-8ff2-fead73cd9893:1-45,
 3c29fdda-fb2c-11f0-98e8-f642e5aa07e6:1-68,
 3c467b2d-7b50-11f1-95a7-9e03efdf431c:1-57,
 3c4f8e9d-f73e-11f0-90fd-be0176a293a4:1-64,
@@ -456,7 +457,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -465,7 +466,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
 
 LOCK TABLES `NEWS_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'neil patel','One of this yearâ€™s megacap winners appears to have a more repeatable source of growth than the other.\nBy Neil Patel â€“ Dec 30, 2026 at 11:00AM EST\n10 stocks we like better than Apple â€º\nWith 2026 almost...','2026-12-30',0.30202,'Apple and Amazon Went From Worst to First in the \"Magnificent Seven\"','https://www.fool.com/investing/2026/12/30/apple-and-amazon-went-from-worst-to-first-in-the-magnificent-seven/',40),(2,'the asian investor','    MF3d/iStock via Getty Images\n \nMF3d/iStock via Getty Images\nAmazon (AMZN) is a leading hyperscaler set to spend $220 billion on a full-year basis in 2026 and even more in 2027, as AI infrastructur...','2026-12-30',0.55306,'Amazon: Low Execution Risk In 2027 As Free Cash Flow Could Improve','https://seekingalpha.com/article/4981082-amazon-low-execution-risk-in-2027',8),(3,'neil patel','Buybacks can lift per-share profits, but a premium valuation takes some of the punch out of them.\nBy Neil Patel â€“ Dec 30, 2026 at 9:15AM EST\n10 stocks we like better than Apple â€º\nWhile other tech gian...','2026-12-30',0.19986,'Apple Handed Shareholders $102.1 Billion in Fiscal 2026','https://www.fool.com/investing/2026/12/30/apple-handed-shareholders-usd102-1-billion-in-fiscal-2026/',4),(4,'james brumley','CEO Andy Jassy has been dropping unofficial hints about its reach into the artificial intelligence business. And as it turns out, it isnâ€™t all that deep.\nBy James Brumley â€“ Dec 30, 2026 at 7:20AM EST\n...','2026-12-30',0.34192,'Think Amazon Is an AI Company? Not So Fast.','https://www.fool.com/investing/2026/12/30/think-amazon-is-an-ai-company-not-so-fast/',40),(5,'alvin lang','Price Prediction\nAmazon (AMZN) is trading at $274.43, just above its pivot point and below immediate resistance at $275.47. The broader setup is still constructive on trend, but short-term derivatives...','2026-12-30',0.03672,'Amazon (AMZN) Stock Price Prediction: $274.43 tests resistance as bullish moving averages meet aggressive selling pressure','https://blockchain.news/news/20261230-price-prediction-amzn-27443-tests-resistance-as-bullish-moving',40),(6,'neil patel','Electricity might be turning into the scarcest resource in the race to build AI data centers.\nBy Neil Patel â€“ Dec 30, 2026 at 3:13AM EST\n10 stocks we like better than Amazon â€º\nThe artificial intellige...','2026-12-30',0.64572,'Amazon Just Signed Up for 20 Years of Nuclear Power','https://www.fool.com/investing/2026/12/30/amazon-just-signed-up-for-20-years-of-nuclear-power/',40);
+INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'brendan coffey','Datadog grew revenue about 33% in the 12 months ended Sept. 30, while Synopsys generated about $3 billion in free cash flow in its latest fiscal year.\nBy Brendan Coffey â€“ Updated Dec 31, 2026 at 12:25...','2026-12-31',0.84996,'Datadog vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/31/datadog-vs-synopsys-which-tech-stock-is-a-better-buy-for-2027/',4),(2,'prosper junior bakiny','This stock hasnâ€™t disappointed long-term shareholders, and it isnâ€™t about to start. \nBy Prosper Junior Bakiny â€“ Dec 31, 2026 at 12:10PM EST\n10 stocks we like better than Amazon â€º\nThere are many ways t...','2026-12-31',0.48886,'Not Nvidia. Not Alphabet. This Stock Is My Top Holding for the AI Era','https://www.fool.com/investing/2026/12/31/not-nvidia-not-alphabet-this-stock-is-my-top-holding-for-the-ai-era/',4),(3,'geoffrey seiler','Cerebras, SentinelOne, and GitLab are three under-the-radar stocks that could have big years in 2027. \nBy Geoffrey Seiler â€“ Dec 31, 2026 at 11:01AM EST\n10 stocks we like better than Cerebras Systems â€º...','2026-12-31',0.36176,'My Top 3 Under-the-Radar AI Stocks for 2027','https://www.fool.com/investing/2026/12/31/my-top-3-under-the-radar-ai-stocks-for-2027/',4),(4,'yahoo finance video','...','2026-12-31',0.14232,'Amazon is outperforming its hyperscaler rivals: 3 things to watch in 2027','https://ca.finance.yahoo.com/video/amazon-is-outperforming-its-hyperscaler-rivals-3-things-to-watch-in-2027-145848266.html',20);
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -479,4 +480,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-12-31  7:31:39
+-- Dump completed on 2027-01-01  7:45:39
