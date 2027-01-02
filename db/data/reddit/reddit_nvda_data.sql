@@ -122,6 +122,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 3afa5389-d298-11f1-97c7-3a10c237d93b:1-53,
 3b41130b-21b1-11f1-bda9-324ebe87096c:1-62,
 3b9256c4-27fb-11f1-8f92-ca6453a1a84f:1-51,
+3b988653-05b7-11f2-8ff2-fead73cd9893:1-45,
 3c29fdda-fb2c-11f0-98e8-f642e5aa07e6:1-68,
 3c467b2d-7b50-11f1-95a7-9e03efdf431c:1-57,
 3c4f8e9d-f73e-11f0-90fd-be0176a293a4:1-64,
@@ -277,6 +278,7 @@ a4afabc4-63bf-11f1-bc9f-127066ed37e2:1-55,
 a5f538fa-e977-11f1-8785-7edcf10cc71e:1-58,
 a6182a4d-fd8a-11f0-a095-26efd5cfe332:1-63,
 a6509fc6-750b-11f1-ac59-4a0beac2bdd2:1-57,
+a665d432-066e-11f2-942a-7679c6f6492a:1-37,
 a881b65b-d9b3-11f1-ac6c-4e826f60b3d2:1-46,
 a8d50815-d4f3-11f1-bfa0-4adb8d36038b:1-55,
 a9b8493d-d1c9-11f1-bec4-baf5600171d8:1-58,
@@ -296,7 +298,6 @@ b097d7d3-bd13-11f0-9402-66b64fa706e4:1-71,
 b12e4da5-3623-11f1-aecb-2e5737ba007c:1-64,
 b47792e5-444c-11f1-85a9-56a611f4f04e:1-60,
 b4c4d098-ef82-11f1-a4aa-7a5c38d6776f:1-52,
-b695fd4a-05a9-11f2-9da5-3200fed04ab0:1-31,
 b78f627f-be29-11f1-b249-8e2c944af315:1-51,
 b797a802-78f7-11f1-93a0-8a31b549f707:1-57,
 b846faed-cab2-11f1-8cbf-b289668d31b3:1-68,
@@ -457,7 +458,7 @@ CREATE TABLE `REDDIT_NVDA_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=10 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=12 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -466,7 +467,7 @@ CREATE TABLE `REDDIT_NVDA_DATA` (
 
 LOCK TABLES `REDDIT_NVDA_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_NVDA_DATA` DISABLE KEYS */;
-INSERT INTO `REDDIT_NVDA_DATA` VALUES (1,'stocks','1yyef1g','19uz26li70tk3','2026-12-31',45,0.765,'everyone wants sovereign ai until the gpu invoice shows up lol. nvidia wins either way'),(2,'stocks','1yyef1g','19uz0as5v4qzl','2026-12-31',11,0,'What is this? An AI company for ants? '),(3,'stocks','1yyef1g','19uz9mm6cuzs1','2027-01-01',3,-0.8548,'by now no company or country should be under the delusion that the prompts they send to any AI company will be protected. there are plenty of evidence that Anthropic not only trained with customâ€™s data, but they built models and harness from learning what their customers do and develop products to compete with their customers. i would not be surprised if Anthropic was spying on individual users and companies. \n\nthe only reason countries, universities, and companies donâ€™t all have their own sovereign AI is because no bodyâ€™s got enough semiconductor capacity: HBM, DRAM, SRAM, Flash memory, CoWos, any CPU/GPU/ASIC on SOTA nodes. and cloud providers, able to keep their AI servers utilization high, can afford to buy price inflated AI compute. e.g my own personal AI compute stay idle most nights so the ROI is very low and iâ€™d save money using cloud AI. \n\ni bought 2 DGX Sparks for just over $9K. itâ€™s the most expensive computer i ever bought for person use. Less than a year later, I can sell them used for more than $11K. AI compute demand is crazy high and going crazier. '),(4,'stocks','1yyef1g','19uz98isa46n4','2027-01-01',2,0.7351,'I find it hilarious how people and companies attempt to enter the model space and slap on the word â€œfrontierâ€ to their effort. Until youâ€™ve built a model thatâ€™s better than or comparable with the leading pack, you are not a â€œfrontierâ€ lab.'),(5,'stocks','1yyef1g','19uz9ok450iw2','2027-01-01',1,0,'sovereign? just nvidia marketing fluff lol'),(6,'stocks','1yyef1g','19uzfs2p2jkit','2027-01-01',1,0,'nvidia gets paid regardless of who builds it'),(7,'stocks','1yyef1g','19uzhu545t8dh','2027-01-01',1,0.5719,'Everyone loves sovereign AI until the hardware invoice arrives.'),(8,'stocks','1yyef1g','19uyyyzlz79ut','2026-12-31',1,0,'I wonder what the Canadians are doing amid all this buzz'),(9,'NVDA_Stock','1yyb3y9','19uz4rp0oqhr6','2026-12-31',2,0.4199,'[Open weight FTW!](https://x.com/ibab/status/2138700042487873969)  Just a wee bit [too big](https://huggingface.co/riverai-org/River-1-Base) to run at home. ðŸ˜…');
+INSERT INTO `REDDIT_NVDA_DATA` VALUES (1,'NVDA_Stock','1yyxdl2','19v0diljv6lc5','2027-01-01',8,-0.8126,'What I donâ€™t understand if there is all the fear and uncertainty in Ai how is AMD maintaining its price? When NVDA had a crazy evaluation in 2022 it crashed hard '),(2,'NVDA_Stock','1yyxdl2','19v0m9olx8qdf','2027-01-01',3,0.8934,'Wall Street is still a very superstitious bunch.  As an engineer I am constantly bewildered at how such an uneducated bunch runs our countryâ€™s finances.  \n\nLook up George Sorosâ€™ book, â€œThe Alchemy of Financeâ€.  What we are witnessing is called weaponized reflexivity.  I also joke about how we are living in James Bondâ€™s, â€œTomorrow Never Diesâ€.  \n\nI have heard far too many say they cannot keep betting on black (reference to roulette in regard to investing in NVDA) and expect to keep winning.  I continue to hear folks on Wall Street tell me, â€œI wish they would just miss on guidance so we can get a correction and pile back in.â€ \n\nPut all this together and everything starts to make sense.  '),(3,'NVDA_Stock','1yyxdl2','19v0nta82mcua','2027-01-01',2,0,'25% is still huge'),(4,'NVDA_Stock','1yyxdl2','19v0uea6r4j2b','2027-01-01',2,0.5574,'The market is front running that 75% YoY revenue growth guidance collapsing 1 year from now. a major part of that is law of large numbers. The denominator is simply so large now that is is impossibly difficult to grow. Some of it is macro i.e. rates, liquidity etc.'),(5,'NVDA_Stock','1yyxdl2','19v0gakb8tzes','2027-01-01',1,-0.4588,'Valuation is where I start too. I spent 5 years in equity research and PE, so I compare P/E and price to sales with similar companies and with the stock\'s own history. I only get into leaps in a correction, and even then I sell puts first and convert if it gets there.'),(6,'NVDA_Stock','1yyxdl2','19v0ldarpk22o','2027-01-01',-1,-0.3818,'It\'s not about 27 it\'s about 28. 28 is when jalepeno, etc will ramp. If Nvidia doesn\'t get a LLM capable of designing a GPU operational with frontier capacities then it\'s in possible trouble. AGI is expected in 27 and there will be widespread disruption in the economy going into 28. What you saw last year in coding and this/next year in 3d/gaming will be coming to everything in 28.'),(7,'NVDA_Stock','1yyxdl2','19v0enj2zck8w','2027-01-01',0,0,'[deleted]'),(8,'NVDA_Stock','1yyxdl2','19v0t8bdjijyc','2027-01-01',0,-0.4168,'Maybe youâ€™re right, still I think I will wait and watch and see if technically the river starts to reverse trend. Once it has done so and is confirmed then and only then would I consider diving back in again.  \nRegardless of the fundamentals the market is not rewarding that analysis .'),(9,'NVDA_Stock','1yyxdl2','19v0czgp4qjd0','2027-01-01',-9,0.0516,'There\'s no point in analyzing Nvidia revenue in this manner now. The published numbers are puffed up and using that as a basis for making any kind of investment decision is a bad idea. The numbers need to be clarified first. The current price level reflects this. '),(10,'NVDA_Stock','1yyxdl2','19v0es71f2c1x','2027-01-01',-7,-0.9073,'You can\'t trust that fucking shifty eyed fucker. The shitty thing I\'m also in SMCI and between the two of them 2027 is looking more of the same. I hope I\'m wrong!'),(11,'NVDA_Stock','1yyxdl2','19v0kb5dwc5tu','2027-01-01',-5,-0.872,'Then your model is wrong, dumb ass ');
 /*!40000 ALTER TABLE `REDDIT_NVDA_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -480,4 +481,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2027-01-01  6:08:48
+-- Dump completed on 2027-01-02  5:38:42

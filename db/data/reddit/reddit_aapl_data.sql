@@ -122,6 +122,7 @@ SET @@GLOBAL.GTID_PURGED=/*!80000 '+'*/ '01eca3d3-f2fa-11f1-addd-42615a03110e:1-
 3afa5389-d298-11f1-97c7-3a10c237d93b:1-53,
 3b41130b-21b1-11f1-bda9-324ebe87096c:1-62,
 3b9256c4-27fb-11f1-8f92-ca6453a1a84f:1-51,
+3b988653-05b7-11f2-8ff2-fead73cd9893:1-45,
 3c29fdda-fb2c-11f0-98e8-f642e5aa07e6:1-68,
 3c467b2d-7b50-11f1-95a7-9e03efdf431c:1-57,
 3c4f8e9d-f73e-11f0-90fd-be0176a293a4:1-64,
@@ -277,6 +278,7 @@ a4afabc4-63bf-11f1-bc9f-127066ed37e2:1-55,
 a5f538fa-e977-11f1-8785-7edcf10cc71e:1-58,
 a6182a4d-fd8a-11f0-a095-26efd5cfe332:1-63,
 a6509fc6-750b-11f1-ac59-4a0beac2bdd2:1-57,
+a665d432-066e-11f2-942a-7679c6f6492a:1-37,
 a881b65b-d9b3-11f1-ac6c-4e826f60b3d2:1-46,
 a8d50815-d4f3-11f1-bfa0-4adb8d36038b:1-55,
 a9b8493d-d1c9-11f1-bec4-baf5600171d8:1-58,
@@ -296,7 +298,6 @@ b097d7d3-bd13-11f0-9402-66b64fa706e4:1-71,
 b12e4da5-3623-11f1-aecb-2e5737ba007c:1-64,
 b47792e5-444c-11f1-85a9-56a611f4f04e:1-60,
 b4c4d098-ef82-11f1-a4aa-7a5c38d6776f:1-52,
-b695fd4a-05a9-11f2-9da5-3200fed04ab0:1-31,
 b78f627f-be29-11f1-b249-8e2c944af315:1-51,
 b797a802-78f7-11f1-93a0-8a31b549f707:1-57,
 b846faed-cab2-11f1-8cbf-b289668d31b3:1-68,
@@ -457,7 +458,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
   `sentiment` float DEFAULT NULL,
   `p_description` text,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -466,6 +467,7 @@ CREATE TABLE `REDDIT_AAPL_DATA` (
 
 LOCK TABLES `REDDIT_AAPL_DATA` WRITE;
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` DISABLE KEYS */;
+INSERT INTO `REDDIT_AAPL_DATA` VALUES (1,'AAPL','1yyx4yc','19v0ckhnusls5','2027-01-01',3,0.8074,'Well Michael Dell. If you can read this or if AI can tell you at some point, go fuck yourself. Also please keep grifting with \"free shares\" for kids. Thanks ðŸ™ðŸ¼.'),(2,'AAPL','1yyx4yc','19v0crnsbb7sw','2027-01-01',2,0,'Note Steve Jobs was OUT of Apple at the time, returning in September 2097. \n\nI knew people at Apple in \'96. It was a shambles/s show. \n\nJobs returned and 4 years later, the iPod debuted. '),(3,'AAPL','1yyx4yc','19v0qsi9ketz9','2027-01-01',2,-0.8965,'They should shut down Dell. I have never had a good product experience nor good return experience. Nightmare of a company. SHUT DELL DOWN!'),(4,'AAPL','1yyx4yc','19v0cda8efrk2','2027-01-01',2,0,'And a Dell ad is the next post in my feed. Lol');
 /*!40000 ALTER TABLE `REDDIT_AAPL_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -479,4 +481,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2027-01-01  6:08:48
+-- Dump completed on 2027-01-02  5:38:41
