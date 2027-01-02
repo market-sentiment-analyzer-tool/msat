@@ -347,6 +347,7 @@ d0b12e89-84b9-11f1-b059-a6580cef1b97:1-56,
 d0d4bc3d-622f-11f1-baff-623a96e0057c:1-57,
 d1749966-ada0-11f1-9237-7a52368f7064:1-59,
 d28195a7-bbcd-11f1-85a4-02b1c331172f:1-48,
+d2a6ea03-067c-11f2-a046-f663b3e4b9f6:1-45,
 d2edcbb2-f0f4-11f0-b4f5-4ec4ef580748:1-64,
 d431a5cf-bfbc-11f1-8006-deb74967f25c:1-61,
 d539e7e3-a2da-11f1-87bf-929f1404fb3f:1-66,
@@ -457,7 +458,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -466,7 +467,7 @@ CREATE TABLE `NEWS_MSFT_DATA` (
 
 LOCK TABLES `NEWS_MSFT_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'reuters','...','2026-12-31',-0.49992,'S&P 500 set for weakest year since 2022 as some tech stocks slide, Fed hikes rates. Check your portfolio before the new year','https://moneywise.com/investing/stocks/sp-500-weakest-year-2022-nvda-stock-fed-rate-hikes',2),(2,'brendan coffey','Datadog grew revenue about 33% in the 12 months ended Sept. 30, while Synopsys generated about $3 billion in free cash flow in its latest fiscal year.\nBy Brendan Coffey â€“ Updated Dec 31, 2026 at 12:25...','2026-12-31',0.84996,'Datadog vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/31/datadog-vs-synopsys-which-tech-stock-is-a-better-buy-for-2027/',4);
+INSERT INTO `NEWS_MSFT_DATA` VALUES (1,'passage research','...','2027-01-01',0.38136,'Year Ahead 2027: Upgrading SPY To Buy, Lower Rates, And Three Top Picks','https://seekingalpha.com/article/4981446-year-ahead-2027-upgrading-spy-to-buy-lower-rates-and-3-top-picks',4),(2,'mitch edgeman','...','2027-01-01',-0.1024,'Direxion Daily MSFT Bull 2X ETF (NASDAQ:MSFU) Stock Short Interest Drops 38.5%','https://www.themarketsdaily.com/2027/01/01/direxion-daily-msft-bull-2x-etf-nasdaqmsfu-stock-short-interest-drops-38-5.html',20),(3,'mei tan','By\nNew Yorkâ€™s Responsible AI Safety and Education Act took effect on January 1, 2027, activating duties for frontier AI developers operating in the state to report critical safety incidents and publis...','2027-01-01',-0.15172,'New Yorkâ€™s RAISE Act Takes Effect for Frontier AI Developers','https://www.securities.io/new-yorks-raise-act-takes-effect-for-frontier-ai-developers/',4),(4,'future stack investment','...','2027-01-01',0,'Microsoft: The AI Payoff Is Starting To Show (Rating Upgrade)','https://seekingalpha.com/article/4981433-microsoft-the-ai-payoff-is-starting-to-show-rating-upgrade',4),(5,'anthony di pizio','Despite some recent speed bumps, technology stocks continue to outperform the broader market. \nBy Anthony Di Pizio â€“ Jan 1, 2027 at 7:31AM EST\n10 stocks we like better than Vanguard Information Techno...','2027-01-01',0.0379,'Meet the Unstoppable Vanguard ETF With 44.8% of Its Portfolio Parked in Apple, Nvidia, and Microsoft','https://www.fool.com/investing/2027/01/01/meet-unstoppable-vanguard-etf-44-8-portfolio-parked-apple-nvidia-microsoft/',40),(6,'passage research','...','2027-01-01',0.16184,'Microsoft: My Top Pick For 2027','https://seekingalpha.com/article/4981420-microsoft-my-top-pick-for-2027',4);
 /*!40000 ALTER TABLE `NEWS_MSFT_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -480,4 +481,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2027-01-01  7:45:39
+-- Dump completed on 2027-01-02  7:20:09

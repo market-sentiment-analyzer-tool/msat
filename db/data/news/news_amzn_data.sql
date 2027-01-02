@@ -347,6 +347,7 @@ d0b12e89-84b9-11f1-b059-a6580cef1b97:1-56,
 d0d4bc3d-622f-11f1-baff-623a96e0057c:1-57,
 d1749966-ada0-11f1-9237-7a52368f7064:1-59,
 d28195a7-bbcd-11f1-85a4-02b1c331172f:1-48,
+d2a6ea03-067c-11f2-a046-f663b3e4b9f6:1-45,
 d2edcbb2-f0f4-11f0-b4f5-4ec4ef580748:1-64,
 d431a5cf-bfbc-11f1-8006-deb74967f25c:1-61,
 d539e7e3-a2da-11f1-87bf-929f1404fb3f:1-66,
@@ -457,7 +458,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -466,7 +467,7 @@ CREATE TABLE `NEWS_AMZN_DATA` (
 
 LOCK TABLES `NEWS_AMZN_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'brendan coffey','Datadog grew revenue about 33% in the 12 months ended Sept. 30, while Synopsys generated about $3 billion in free cash flow in its latest fiscal year.\nBy Brendan Coffey â€“ Updated Dec 31, 2026 at 12:25...','2026-12-31',0.84996,'Datadog vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/31/datadog-vs-synopsys-which-tech-stock-is-a-better-buy-for-2027/',4),(2,'prosper junior bakiny','This stock hasnâ€™t disappointed long-term shareholders, and it isnâ€™t about to start. \nBy Prosper Junior Bakiny â€“ Dec 31, 2026 at 12:10PM EST\n10 stocks we like better than Amazon â€º\nThere are many ways t...','2026-12-31',0.48886,'Not Nvidia. Not Alphabet. This Stock Is My Top Holding for the AI Era','https://www.fool.com/investing/2026/12/31/not-nvidia-not-alphabet-this-stock-is-my-top-holding-for-the-ai-era/',4),(3,'geoffrey seiler','Cerebras, SentinelOne, and GitLab are three under-the-radar stocks that could have big years in 2027. \nBy Geoffrey Seiler â€“ Dec 31, 2026 at 11:01AM EST\n10 stocks we like better than Cerebras Systems â€º...','2026-12-31',0.36176,'My Top 3 Under-the-Radar AI Stocks for 2027','https://www.fool.com/investing/2026/12/31/my-top-3-under-the-radar-ai-stocks-for-2027/',4),(4,'yahoo finance video','...','2026-12-31',0.14232,'Amazon is outperforming its hyperscaler rivals: 3 things to watch in 2027','https://ca.finance.yahoo.com/video/amazon-is-outperforming-its-hyperscaler-rivals-3-things-to-watch-in-2027-145848266.html',20);
+INSERT INTO `NEWS_AMZN_DATA` VALUES (1,'anand chokkavelu','Same revenue Amazon had in 2010, faster growth -- and the stock is down over 40% from its high. Hereâ€™s what the market is getting wrong.\nBy Anand Chokkavelu â€“ Jan 1, 2027 at 5:16AM EST\n10 stocks we li...','2027-01-01',0.34166,'The Next Amazon Is Already Here in 2027. And Itâ€™s Trading for a Massive Discount','https://www.fool.com/investing/2027/01/01/the-next-amazon-is-already-here-in-2027-and-it-s-trading-for-a-massive-discount/',40),(2,'peter zhang','Price Prediction\nAmazon (AMZN) is trading at $270.52, just above its $270.30 pivot and well above the 20-day and 50-day moving averages. The latest Q3 2026 results showed accelerating AWS growth, reco...','2027-01-01',0.82178,'Amazon (AMZN) Stock Price Prediction: $270.52 holds above key support as AWS growth and capex keep the setup constructive','https://blockchain.news/news/20270101-price-prediction-amzn-27052-holds-above-key-support-as',40),(3,'mitch edgeman','...','2027-01-01',0.43384,'Bango (LON:BGO) Stock Jumps 0.5% â€“ Should You Buy?','https://www.themarketsdaily.com/2027/01/01/bango-lonbgo-stock-jumps-0-5-should-you-buy.html',2);
 /*!40000 ALTER TABLE `NEWS_AMZN_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -480,4 +481,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2027-01-01  7:45:39
+-- Dump completed on 2027-01-02  7:20:09

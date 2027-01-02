@@ -347,6 +347,7 @@ d0b12e89-84b9-11f1-b059-a6580cef1b97:1-56,
 d0d4bc3d-622f-11f1-baff-623a96e0057c:1-57,
 d1749966-ada0-11f1-9237-7a52368f7064:1-59,
 d28195a7-bbcd-11f1-85a4-02b1c331172f:1-48,
+d2a6ea03-067c-11f2-a046-f663b3e4b9f6:1-45,
 d2edcbb2-f0f4-11f0-b4f5-4ec4ef580748:1-64,
 d431a5cf-bfbc-11f1-8006-deb74967f25c:1-61,
 d539e7e3-a2da-11f1-87bf-929f1404fb3f:1-66,
@@ -457,7 +458,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -466,7 +467,7 @@ CREATE TABLE `NEWS_GOOG_DATA` (
 
 LOCK TABLES `NEWS_GOOG_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'keithen drury','Cloud computing is a driving force behind all three. \nBy Keithen Drury â€“ Dec 31, 2026 at 7:25AM EST\n10 stocks we like better than Alphabet â€º\nTech giants Alphabet (GOOG -0.26%) (GOOGL -0.28%), Amazon (...','2026-12-31',0.76756,'Amazon, Alphabet, or Microsoft: Which Is the Best Pick for 2027?','https://www.fool.com/investing/2026/12/31/amazon-alphabet-or-microsoft-which-is-the-best-pick-for-2027/',4),(2,'anand chokkavelu','Two chatbots, one assignment, four identical picks. \nBy Anand Chokkavelu â€“ Dec 31, 2026 at 5:11AM EST\n10 stocks we like better than Alphabet â€º\nAI is amazing as a tool for stock research, but every so ...','2026-12-31',-0.05476,'I Asked AI to Pick 7 Stocks for 2027. Surprisingly, the Results Werenâ€™t Half Bad','https://www.fool.com/investing/2026/12/31/i-asked-ai-to-pick-7-stocks-for-2027-surprisingly-the-results-weren-t-half-bad/',4),(3,'neil patel','The technology many investors feared most could be strengthening this internet giantâ€™s most important business.\nBy Neil Patel â€“ Dec 31, 2026 at 4:45AM EST\n10 stocks we like better than Alphabet â€º\nWhen...','2026-12-31',0.62118,'AI Was Supposed to Shrink Google Search. Instead, Query Growth Hit a 5-Year High.','https://www.fool.com/investing/2026/12/31/ai-was-supposed-to-shrink-google-search-instead-query-growth-hit-a-5-year-high/',40),(4,'daniel sparks','The pace at which Google is improving its AI models gives investors a bigger concern than the break-in.\nBy Daniel Sparks â€“ Dec 30, 2026 at 11:08PM EST\n10 stocks we like better than Alphabet â€º\nWhen Alp...','2026-12-31',-0.41796,'Should You Sell Alphabet Stock After an Attacker Copied Code From 2 Gemini Models?','https://www.fool.com/investing/2026/12/30/should-you-sell-alphabet-stock-after-an-attacker-copied-code-from-2-gemini-models/',4),(5,'eric volkman','It rode a wave of investor popularity in its sector.\nBy Eric Volkman â€“ Dec 30, 2026 at 8:26PM EST\n10 stocks we like better than Akamai Technologies â€º\nAkamai Technologies (AKAM -2.15%) stock looked set...','2026-12-31',0.66742,'Why Akamai Technologies Stock Was a Winner on Wednesday','https://www.fool.com/investing/2026/12/30/why-akamai-technologies-stock-was-a-winner-on-wednesday/',4),(6,'eric volkman','Following news of hacking attempts on AI models, investors rushed to buy shares of cybersecurity companies.\nBy Eric Volkman â€“ Dec 30, 2026 at 7:17PM EST\n10 stocks we like better than Rubrik â€º\nWednesda...','2026-12-31',-0.13832,'Why Rubrik Stock Crushed the Market on Wednesday','https://www.fool.com/investing/2026/12/30/why-rubrik-stock-crushed-the-market-on-wednesday/',4);
+INSERT INTO `NEWS_GOOG_DATA` VALUES (1,'patrick sanders','Cloud demand is booming for both, but only one of these businesses is funding its AI build-out from strength. \nBy Patrick Sanders â€“ Jan 1, 2027 at 2:00PM EST\n10 stocks we like better than Alphabet â€º\nA...','2027-01-01',0.55218,'Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?','https://www.fool.com/investing/2027/01/01/oracle-vs-alphabet-which-is-the-better-ai-cloud-stock-to-own-for-the-next-3-years/',4),(2,'sean williams','Investing isnâ€™t about reliving the past -- itâ€™s about looking to the future.\nBy Sean Williams â€“ Jan 1, 2027 at 6:31AM EST\n10 stocks we like better than Dow Jones Industrial Average â€º\nAlthough 2026 was...','2027-01-01',0.19994,'10 Stock Market Predictions for 2027','https://www.fool.com/investing/2027/01/01/10-stock-market-predictions-for-2027/',4),(3,'cfa','The energy sector offers contrasting investment opportunities heading into 2027.\nBy Manali Pradhan, CFA â€“ Jan 1, 2027 at 6:02AM EST\n10 stocks we like better than Chevron â€º\nBrent crude oil prices have ...','2027-01-01',0.7445,'Oil Whipsawed in 2026. Is It Time to Buy Energy Stocks for 2027?','https://www.fool.com/investing/2027/01/01/oil-whipsawed-in-2026-is-it-time-to-buy-energy-stocks-for-2027/',4);
 /*!40000 ALTER TABLE `NEWS_GOOG_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -480,4 +481,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2027-01-01  7:45:39
+-- Dump completed on 2027-01-02  7:20:09

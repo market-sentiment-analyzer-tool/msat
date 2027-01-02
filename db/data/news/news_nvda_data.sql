@@ -347,6 +347,7 @@ d0b12e89-84b9-11f1-b059-a6580cef1b97:1-56,
 d0d4bc3d-622f-11f1-baff-623a96e0057c:1-57,
 d1749966-ada0-11f1-9237-7a52368f7064:1-59,
 d28195a7-bbcd-11f1-85a4-02b1c331172f:1-48,
+d2a6ea03-067c-11f2-a046-f663b3e4b9f6:1-45,
 d2edcbb2-f0f4-11f0-b4f5-4ec4ef580748:1-64,
 d431a5cf-bfbc-11f1-8006-deb74967f25c:1-61,
 d539e7e3-a2da-11f1-87bf-929f1404fb3f:1-66,
@@ -457,7 +458,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
   `n_url` varchar(255) DEFAULT NULL,
   `n_weight` int DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB AUTO_INCREMENT=7 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=6 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -466,7 +467,7 @@ CREATE TABLE `NEWS_NVDA_DATA` (
 
 LOCK TABLES `NEWS_NVDA_DATA` WRITE;
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` DISABLE KEYS */;
-INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'financialcontent','Bragar Eagel & Squire, P.C.Â Litigation PartnerÂ Brandon WalkerÂ Encourages Investors Who Suffered Losses In NVIDIA (NVDA) To Contact Him Directly To Discuss Their Options\nClick here to participate in th...','2026-12-31',-0.3674,'NVDA CLASS ACTION NOTICE: Bragar Eagel & Squire, P.C. Announces The Filing Of A Class Action Lawsuit Against NVIDIA Corporation On Behalf Of NVIDIA Investors','https://www.financialcontent.com/article/gnwcq-2026-12-31-nvda-class-action-notice-bragar-eagel-and-squire-pc-announces-the-filing-of-a-class-action-lawsuit-against-nvidia-corporation-on-behalf-of-nvidia-investors',40),(2,'reuters','...','2026-12-31',-0.49992,'S&P 500 set for weakest year since 2022 as some tech stocks slide, Fed hikes rates. Check your portfolio before the new year','https://moneywise.com/investing/stocks/sp-500-weakest-year-2022-nvda-stock-fed-rate-hikes',2),(3,'harsh chauhan','The chip giant may be mired in controversy right now, but it continues to push the envelope in AI.\nBy Harsh Chauhan â€“ Dec 31, 2026 at 1:35PM EST\nThis is a question that investors have probably been as...','2026-12-31',0.7092,'Is Nvidia Still the Best AI Stock to Own?','https://www.fool.com/investing/2026/12/31/is-nvidia-still-the-best-ai-stock-to-own/',40),(4,'bhavesh maurya','The rapid expansion of artificial intelligence (AI) is driving large volumes of investment in data centres. Technology companies are increasing computing capacity to support generative AI, cloud servi...','2026-12-31',0.19976,'AI Data Centre Boom: 7 Stocks Benefiting from Rising Infrastructure Spending','https://www.analyticsinsight.net/artificial-intelligence/ai-data-centre-boom-7-stocks-benefiting-from-rising-infrastructure-spending',4),(5,'prakhar agarwal','...','2026-12-31',0,'Nvidia: The Center Of The AI Trade Going Into 2027','https://seekingalpha.com/article/4981346-nvidia-the-centre-of-the-ai-trade-going-into-2027',4),(6,'brendan coffey','Datadog grew revenue about 33% in the 12 months ended Sept. 30, while Synopsys generated about $3 billion in free cash flow in its latest fiscal year.\nBy Brendan Coffey â€“ Updated Dec 31, 2026 at 12:25...','2026-12-31',0.84996,'Datadog vs. Synopsys: Which Tech Stock Is a Better Buy for 2027?','https://www.fool.com/coverage/better-buy/2026/12/31/datadog-vs-synopsys-which-tech-stock-is-a-better-buy-for-2027/',4);
+INSERT INTO `NEWS_NVDA_DATA` VALUES (1,'patrick sanders','Cloud demand is booming for both, but only one of these businesses is funding its AI build-out from strength. \nBy Patrick Sanders â€“ Jan 1, 2027 at 2:00PM EST\n10 stocks we like better than Alphabet â€º\nA...','2027-01-01',0.55218,'Oracle vs. Alphabet: Which Is the Better AI Cloud Stock to Own for the Next 3 Years?','https://www.fool.com/investing/2027/01/01/oracle-vs-alphabet-which-is-the-better-ai-cloud-stock-to-own-for-the-next-3-years/',4),(2,'keithen drury','AI will be a top growth sector to invest in during 2027. \nBy Keithen Drury â€“ Jan 1, 2027 at 1:30PM EST\n10 stocks we like better than Nvidia â€º\nIf you have $5,000 ready to deploy in the market for 2027 ...','2027-01-01',0.92166,'The Best Growth Stocks to Buy in 2027 With $1,000','https://www.fool.com/investing/2027/01/01/the-best-growth-stocks-to-buy-in-2027-with-usd1-000/',4),(3,'shane hupp','...','2027-01-01',-0.45752,'YieldMax Short NVDA Option Income Strategy ETF (NYSEARCA:DIPS) Shares Break Above 50-Day Moving Average â€“ Time to Sell?','https://www.tickerreport.com/banking-finance/13706350/yieldmax-short-nvda-option-income-strategy-etf-nysearcadips-shares-break-above-50-day-moving-average-time-to-sell.html',20),(4,'abmn staff','...','2027-01-01',-0.36704,'NVIDIA (NASDAQ:NVDA) Stock Falls 2.5% â€“ Time to Sell?','https://www.americanbankingnews.com/2027/01/01/nvidia-nasdaqnvda-stock-falls-2-5-time-to-sell.html',20),(5,'cision pr newswire','\n\n\n\nSearching for your content...\nIn-Language News\n\nContact Us\n\n\n 888-776-0942\n\nfrom 8 AM - 10 PM ET\n\n\n\n\n\nSearching for your content...\nJan 01, 2027, 09:00 ET\nShare this article\nSAN FRANCISCO, Jan. 1,...','2027-01-01',0.69926,'NVDA 8-DAY DEADLINE ALERT: Hagens Berman Updates NVIDIA Corporation (NASDAQ: NVDA) Investors on New Reporting Regarding Extended Payment Terms Amid Securities Class Action and Regulatory Scrutiny','https://www.prnewswire.com/news-releases/nvda-8-day-deadline-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny-302976726.html',40);
 /*!40000 ALTER TABLE `NEWS_NVDA_DATA` ENABLE KEYS */;
 UNLOCK TABLES;
 SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
@@ -480,4 +481,4 @@ SET @@SESSION.SQL_LOG_BIN = @MYSQLDUMP_TEMP_LOG_BIN;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2027-01-01  7:45:39
+-- Dump completed on 2027-01-02  7:20:09
